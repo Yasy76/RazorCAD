@@ -3714,9 +3714,9 @@ export class UI {
       }
     }
     node({
-      icon: 'material', label: mat ? mat.name : 'Material <not specified>', depth: 1,
+      icon: 'material', label: mat ? mat.name : 'Matériau <non spécifié>', depth: 1,
       onDbl: () => this.showMaterial(),
-      menu: () => [{ label: 'Edit Material…', icon: 'material', action: () => this.showMaterial() }],
+      menu: () => [{ label: 'Modifier le matériau...', icon: 'material', action: () => this.showMaterial() }],
     });
     for (const key of Object.keys(STD_PLANES)) {
       node({
