@@ -3837,7 +3837,7 @@ export class UI {
     if (!barDone && doc.features.length) barNode();
     if (!doc.features.length) {
       root.appendChild(el('div', { class: 'pm-hint', style: 'padding:10px 14px' },
-        'Start by selecting a plane (e.g. <b>Top Plane</b>) and clicking <b>Sketch</b>, or open <b>File ▸ Open Sample Part</b>.'));
+        'Commencez par sélectionner un plan (par ex. <b>Plan de dessus</b>) et cliquez sur <b>Esquisse</b>, ou ouvrez <b>Fichier ▸ Ouvrir la pièce exemple</b>.'));
     }
     this.wireTreeDrop(root);
     this.drawRefArrows(root);
