@@ -1837,3 +1837,265 @@ Dowels
 Dowel diameter
 Hole depth each side
 Clearance each side (empty: the profile’s snug fit)
+Teardrop (45°)
+Teardrop cut flat at the top of the hole
+Holes within this of level
+Every hole lying on its side, up the part’s build direction (3D Print ▸ Place on Bed). Or click the holes to change only those.
+A skin over the hole (drill it out)
+Steps (a slot, then a square)
+Layer height (empty: the print profile’s)
+Direction of the first step
+Click the flat face round the hole, facing down as it prints (a counterbore’s floor printed upside down).
+Every edge of the faces on the bed, in the part’s build orientation (3D Print ▸ Place on Bed), against the first layer spreading.
+Rounds whose axis is within this of level
+Rounds facing down (up the part’s build direction) turned into 45° chamfers of the same size, which print without support.
+Nut
+Nut (ISO 4032)
+Clearance (each side; empty: the print profile’s)
+Pocket depth (empty: the nut’s height + clearance)
+Turn the flats by
+Captive slot (below the face, running out sideways)
+Slot below the face
+Slot direction
+The screw’s clearance hole through
+Click points on a face for them, or (for exact places) select a sketch on the face with points or circles: each point / circle centre gets one.
+Hole diameter (empty: the table’s)
+Insert length (empty: the table’s)
+Relief below it
+Lead-in chamfer
+Pilot hole (empty: 0.85 × the screw’s size)
+Head
+Slot width
+Slot length (between the ends’ centres)
+Slot angle
+Counterdrill diameter
+Counterdrill depth
+Counterdrill point angle
+Drilled at the tap drill size (major diameter − pitch), with the thread kept for callouts. For a modelled thread, add Thread Cut on the hole afterwards.
+Your own sizes.
+Far-side countersink (where it comes out)
+Far-side countersink diameter
+Far-side countersink angle
+Up To Next: each hole goes until its axis first comes out of the material (through the wall it starts in).
+Boss
+Click points on a flat face for the bosses, or select a sketch on the face with points or circles: each gets one.
+Outer diameter
+Draft on the outside
+Hole diameter (0: none)
+Hole depth (empty: the height)
+Ribs
+Ribs (0: none)
+Rib width
+Rib length (out from the boss)
+Rib height
+Click points on a flat face for the snap hooks, or select a sketch on the face with points.
+Hook
+Sketch or 3D sketch (points)
+Hook faces (° from the face’s X)
+Beam and Hook
+Beam length
+Beam thickness
+Hook overhang
+Lead-in angle (from the beam)
+Catch angle (90: square)
+Rim Face
+The flat face along the open edge of a shelled part, where its two halves meet.
+Lip / Groove
+Groove (sunk)
+Lip (raised)
+The inner edge
+The outer edge
+For a matching pair: a lip on one half, and on the other a groove a little wider and deeper (the clearance).
+Mould
+Pull direction (the cavity side)
+A parting surface (a surface body)
+A plane at a height up the part
+A plane at the largest section
+Parting
+Parting surface
+Height (from the part’s lowest point)
+Block margin (round the part)
+Shrinkage
+Keep the part as a body too
+A block round the part is split into a core and a cavity at a parting plane square to the pull direction, the part (grown by the shrinkage) taken out of both. Check the part first with Draft Analysis and Undercut Check: undercuts need side actions this does not make.
+Click the faces of the undercut on the part (a side hole, a catch).
+Undercut
+Side Core
+Pulled
+The other way
+Margin round the faces
+A block round the faces, from the part out past the mould block, taken out of the core and cavity as a side core (a slide) of its own.
+Runners
+Sketch on the parting plane, or a 3D sketch (lines)
+Runner diameter
+Sprue diameter (at the runner)
+Sprue taper (each side)
+Round runners along the lines (half in the core, half in the cavity, a gate where they meet the part) and a tapered sprue from the cavity’s back down to the first line’s start.
+Boundary
+Sketch (a closed outline on the face)
+Bar width (between slots)
+Margin from the outline
+A smooth curve through every point (e.g. a cable or hose).
+Straight runs between the points, each corner rounded at the bend radius (0: sharp corners) — e.g. a pipe or duct route. Sweep a circle or a sketch profile along it.
+The sketch is projected along its normal onto the face (flat or curved) and raised or sunk by the depth.
+Start offset
+Start surface
+Draft outward (wider away from the profile)
+Second side drafted on its own
+Second side draft angle
+Second side drafted outward
+References and Relations
+Flip offset direction
+Distance along the edge
+Angle round the cylinder
+Move along its normal
+Turn its axes in the plane
+Reverse its normal
+Placement transforms the constructed plane after solving its reference relations. Reverse changes its orientation; Turn changes the axes of sketches attached to it.
+Route
+Sketch or 3D sketch (straight lines)
+Pipe
+Size (Schedule 40)
+Tube: outside diameter and wall
+Bends (one bent tube)
+Elbows (fittings)
+Bend radius (auto: 1.5 × the size for elbows, 3 × OD for bends)
+At both ends
+At the first end
+At the last end
+Reducer
+Reduced to
+Flanges at the (other) ends
+Flange outside diameter
+Straight pipes run between the fittings: an elbow (or a bend) at each corner, a tee where a line branches square off a straight run. The pipes are on the weldment Cut List with their lengths; the fittings are bodies of their own. Spool Drawing makes an isometric drawing with the cut list and the fittings.
+Fit To
+Point cloud
+Freeform (a grid of heights)
+Sphere
+Grid (points each way)
+A surface body fitted to the scan by least squares (freeform: through a grid of heights over its best plane, more grid points following it more closely). The message gives how far the points are from it.
+Fitting
+Cone (reducer)
+Lateral (branch)
+Segmented elbow
+Diameter (outside)
+Sheet thickness
+Seam allowance (flat patterns)
+Centre line radius
+Gores (pieces)
+Other diameter
+Rectangle width
+Rectangle height
+Offset (across)
+Main length
+Branch diameter
+Branch angle
+Branch length (past the main)
+A sheet metal duct fitting, with its flat patterns developed on the sheet’s middle and a seam allowance along the long seam (File ▸ Export ▸ Duct Patterns writes them all to one DXF). Move it into place with Move Body.
+Sketch or 3D sketch
+From its wires
+Wires
+Wire diameter (with insulation)
+Slack (added to the cut length)
+A round cable or bundle along the route (a 3D sketch spline through the points it must pass is best). The message gives its cut length.
+Radius (vertices not set)
+Radius at the start
+The width across each fillet, edge to edge: each edge’s radius follows from how far its faces turn (at its middle).
+The radius changes smoothly from the start to the end of each edge (the ends follow the edge direction: Swap the ends turns it round).
+Click the faces to blend (two or more): every edge where two of them meet is rounded.
+Click three faces in order: a side face, the face to round off, then the other side face (flat and parallel: a wall). The middle face becomes one round meeting both sides.
+The line is thickened across its sketch plane (half each side) and filled out in the plane until it meets the model — e.g. a line across the corner of a bracket makes a gusset.
+The line is thickened in its sketch plane and run square to the sketch until it meets the model.
+Every body (solids and surfaces) is scaled by the same factor in all directions. Sheet metal bodies become plain solids.
+Click the flat faces to move.
+After the face, click a straight edge of it: the face turns about that edge and the faces round it follow.
+Each face moves along its normal, the body growing or shrinking with it (the sides stay square to the face).
+Different distances along X, Y and Z
+Distance 1
+Flip direction (distance on the other face)
+Flip direction (swap the distances)
+Click corners of the model where three straight edges meet: each is cut off by the plane through the points the distances along its edges.
+Main body
+Target body
+Bodies to add to or intersect with the main body. The first body you click becomes the main body.
+Cutting bodies: they are subtracted from the target body. The first body you click becomes the target.
+Consume the cutting bodies (off: keep them)
+Consume the tool bodies (off: keep them)
+Click bodies on the model or tick them here. They stay in the history: delete or suppress this feature to bring them back.
+Click surface bodies on the model or tick them here. Delete or suppress this feature to bring them back.
+Select solid or surface bodies. The splitting tool is kept.
+Result
+Contours
+Model Edges
+Along None extrudes square to the contours’ plane; choose an axis to extrude along it instead (needed for model edges that do not lie in one plane).
+Draft outward (wider away from the contour)
+A closed contour narrows away from where it starts (or widens drafted outward); an open one leans towards the side its surface faces away from (drafted outward: towards the side it faces).
+Sketch Profiles
+Model Boundary Edges
+Model-edge profiles currently use Free end conditions, Automatic correspondence and no guide curves.
+Native guide edges form patch boundaries, checked to 0.0001 mm. Requires two profiles. Open profiles make a sheet; closed profiles make an uncapped shell. Across guide seams controls contact, tangency or curvature continuity along shared guides. Incompatible constraints report an error without lowering continuity.
+Optional: curves (rails) the surface follows between the profiles, e.g. along its edges. Each runs from the first profile to the last, through every profile. One guide pulls the surface along it; two or more shape it across, each where it touches the profiles.
+Use one open or closed profile chain and an open path and guide. Orientation keeps the profile size. Section size uniformly scales the profile; the guide must start on the profile curve. Contact with the surface is checked to 0.0001 mm. Closed profiles produce an uncapped surface.
+The profile (one chain of curves, open or closed) is swept along the path as a surface. Place it at the start of the path, across it.
+Boundary continuity
+Contact (G0)
+Curvature (G2)
+Open boundary edges infer their adjacent face. Select support faces explicitly when an edge has two adjacent faces. Each G1/G2 edge needs exactly one support.
+Select one closed loop. Set G0, G1 or G2 for the boundary, or override individual edges. Contact, tangency and curvature are checked on CAD surfaces; incompatible constraints report an error without lowering continuity. A tangent edge’s reach (mm) keeps the patch to its support’s tangent plane further in before it turns.
+Pass Through
++ Add a curve it passes through…
+No curves
++ Add points it passes through…
+No points
+Curves (sketches, 3D sketches, curves) and points (reference points, or a sketch’s own points) inside the opening that the patch passes through, checked to 0.0001 mm.
+Click the surfaces on the side of the tool you want to keep (or remove). A sketch tool cuts along its curves, square to the sketch.
+Piece
+Click open edges of a surface: it is extended straight on from them, carrying on its slope at the edge, and knit to it.
+Click faces of a solid or a surface body.
+Each hole left by the deleted faces gets a smooth patch: good for taking out fillets, small features and bad faces of imported parts.
+The faces are taken out; the rest stays as a surface body (e.g. to rebuild them with other surface tools).
+Click a flat face with four straight edges, or a freeform (B-spline) face that is not trimmed.
+Face to Reshape
+Handles
+Across (U)
+Along (V)
+Handles sit evenly across the face, row by row; each is how far the face is pushed out (or in, below 0) there, and the face passes through it. Drag a handle on the model to move it.
+Contact (G0): the edges stay
+Curvature (G2): and the curvature
+Keep at the edges
+Tangent (G1): and the tangent plane
+What the face keeps along its edges, so it meets the faces round it as before. The more is kept, the closer to the middle the shape changes.
+Click the fillet or chamfer faces of a solid (e.g. an imported part).
+Fillet / Chamfer Faces
+New radius / chamfer distance
+Rounds along straight edges between flat faces, full rounds on circular edges (between a flat face and a round one) and chamfers. The faces either side are carried on to meet exactly; the ends must meet flat faces.
+Body (none: every solid)
+Take Out
+Fillets
+Up to radius
+Holes
+Up to diameter
+Small fillets and holes (with their counterbores, countersinks and drill points) are taken out exactly, for a simpler part to send to a supplier or to analyse. Fillets whose ends do not meet flat faces, and holes that break out of the side, stay.
+Click flat faces of a solid.
+The faces move onto the surface: the body grows or shrinks to it. The surface must reach past the faces all round (hide it afterwards).
+Straight-sided surfaces standing on the edges: e.g. parting surfaces for moulds, or drafted walls. (For a surface carried on in its own slope, use Extend Surface.)
+Optional: click faces to untrim only those (none: every face).
+Click the bodies to weld together (none: every weldment member). A bead runs along every line where two of them meet.
+Click the members to trim (or extend) on the model.
+Each member is trimmed (or extended) at its end nearer the boundary. Pipes and round bars are always coped to a body.
+Click the open end faces of hollow members (tubes, pipes).
+Click two flat faces that meet at a corner, one on each member.
+Groups
+Every line (and arc) of the sketch becomes a member, its own body. Add more sketches / 3D sketches (the list) for a frame in 3D, e.g. the top of a table and its legs: the joints between them are treated too. Arcs (or the bends of a 3D sketch with a bend radius) become bent members.
+Square cut on the face (pipes and bars: coped)
+Corners: where two members meet end to end. A member ending on the middle of another is trimmed to it as well.
+Click the faces (of a surface or a solid) to unroll. They are laid flat beside the model as a surface body.
+Faces that unroll (cylinders, cones, bent sheets) come out exact. A doubly curved face (e.g. a dome) cannot lie flat without stretching: it is spread out keeping its edge lengths as well as possible, and the note gives the area change. A closed tube needs a seam (Split Face) to open out.
+Click the faces to project onto (none: every face it reaches). The sketch is projected along its normal, both ways.
+Select faces on solid or surface bodies. Split Face keeps each body as one body.
+Click edges that join end to end: they become one curve (e.g. a sweep path or a loft profile).
+The first and last curves of each direction bound the surface and must meet at their ends; the curves between shape it. With curves in one direction only, use Lofted Surface.
+Meeting Other Faces
+Along their edges
+Touching (G0)
+Click the faces to meet: a bounding curve running along one of their edges meets that face tangent (or with the same curvature too).

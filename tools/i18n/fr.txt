@@ -1837,3 +1837,265 @@
 1837|Diamètre des pions
 1838|Profondeur du trou de chaque côté
 1839|Jeu de chaque côté (vide : ajustement juste du profil)
+1840|Goutte d'eau (45°)
+1841|Goutte d'eau coupée à plat au sommet du trou
+1842|Trous horizontaux à cette tolérance près
+1843|Tous les trous couchés, selon la direction de fabrication de la pièce (Impression 3D ▸ Poser sur le plateau). Ou cliquez des trous pour ne modifier que ceux-là.
+1844|Une peau sur le trou (à percer ensuite)
+1845|Paliers (une fente, puis un carré)
+1846|Hauteur de couche (vide : celle du profil d'impression)
+1847|Direction du premier palier
+1848|Cliquez la face plane autour du trou, tournée vers le bas à l'impression (le fond d'un lamage imprimé à l'envers).
+1849|Toutes les arêtes des faces posées sur le plateau, dans l'orientation de fabrication (Impression 3D ▸ Poser sur le plateau), contre l'écrasement de la première couche.
+1850|Arrondis dont l'axe est horizontal à cette tolérance près
+1851|Les arrondis tournés vers le bas (selon la direction de fabrication) deviennent des chanfreins à 45° de même taille, imprimables sans support.
+1852|Écrou
+1853|Écrou (ISO 4032)
+1854|Jeu (de chaque côté ; vide : celui du profil d'impression)
+1855|Profondeur du logement (vide : hauteur de l'écrou + jeu)
+1856|Tourner les plats de
+1857|Fente prisonnière (sous la face, débouchant sur le côté)
+1858|Fente sous la face
+1859|Direction de la fente
+1860|Trou de passage de la vis traversant
+1861|Cliquez des points sur une face, ou (pour des positions exactes) sélectionnez une esquisse sur la face avec des points ou des cercles : chaque point / centre de cercle en reçoit un.
+1862|Diamètre du trou (vide : celui de la table)
+1863|Longueur de l'insert (vide : celle de la table)
+1864|Dégagement en dessous
+1865|Chanfrein d'entrée
+1866|Avant-trou (vide : 0,85 × la taille de la vis)
+1867|Tête
+1868|Largeur de la rainure
+1869|Longueur de la rainure (entre centres des extrémités)
+1870|Angle de la rainure
+1871|Diamètre du contre-perçage
+1872|Profondeur du contre-perçage
+1873|Angle de pointe du contre-perçage
+1874|Percé au diamètre de taraudage (diamètre nominal − pas), le filetage étant conservé pour les annotations. Pour un filetage modélisé, ajoutez ensuite un Enlèvement fileté sur le trou.
+1875|Vos propres dimensions.
+1876|Fraisure côté opposé (à la sortie)
+1877|Diamètre de la fraisure côté opposé
+1878|Angle de la fraisure côté opposé
+1879|Jusqu'au suivant : chaque trou va jusqu'à ce que son axe sorte une première fois de la matière (à travers la paroi où il commence).
+1880|Bossage
+1881|Cliquez des points sur une face plane pour les bossages, ou sélectionnez une esquisse sur la face avec des points ou des cercles : chacun en reçoit un.
+1882|Diamètre extérieur
+1883|Dépouille à l'extérieur
+1884|Diamètre du trou (0 : aucun)
+1885|Profondeur du trou (vide : la hauteur)
+1886|Nervures
+1887|Nervures (0 : aucune)
+1888|Largeur des nervures
+1889|Longueur des nervures (depuis le bossage)
+1890|Hauteur des nervures
+1891|Cliquez des points sur une face plane pour les crochets d'encliquetage, ou sélectionnez une esquisse sur la face avec des points.
+1892|Crochet
+1893|Esquisse ou esquisse 3D (points)
+1894|Orientation du crochet (° depuis l'axe X de la face)
+1895|Lame et crochet
+1896|Longueur de la lame
+1897|Épaisseur de la lame
+1898|Saillie du crochet
+1899|Angle d'entrée (depuis la lame)
+1900|Angle de retenue (90 : droit)
+1901|Face du bord
+1902|La face plane du bord ouvert d'une pièce évidée, où ses deux moitiés se rejoignent.
+1903|Lèvre / rainure
+1904|Rainure (en creux)
+1905|Lèvre (en relief)
+1906|L'arête intérieure
+1907|L'arête extérieure
+1908|Pour une paire assortie : une lèvre sur une moitié et, sur l'autre, une rainure un peu plus large et profonde (le jeu).
+1909|Moule
+1910|Direction de démoulage (côté empreinte)
+1911|Une surface de joint (corps surfacique)
+1912|Un plan à une hauteur donnée de la pièce
+1913|Un plan à la plus grande section
+1914|Joint
+1915|Surface de joint
+1916|Hauteur (depuis le point le plus bas de la pièce)
+1917|Marge du bloc (autour de la pièce)
+1918|Retrait
+1919|Conserver aussi la pièce comme corps
+1920|Un bloc entourant la pièce est séparé en noyau et empreinte par un plan de joint perpendiculaire à la direction de démoulage, la pièce (agrandie du retrait) étant retirée des deux. Contrôlez d'abord la pièce avec l'analyse de dépouille et la recherche de contre-dépouilles : celles-ci exigent des tiroirs que cette fonction ne crée pas.
+1921|Cliquez les faces de la contre-dépouille sur la pièce (trou latéral, cran).
+1922|Contre-dépouille
+1923|Tiroir latéral
+1924|Tiré
+1925|Dans l'autre sens
+1926|Marge autour des faces
+1927|Un bloc autour des faces, de la pièce jusqu'au-delà du bloc moule, retiré du noyau et de l'empreinte pour former un tiroir indépendant.
+1928|Canaux d'injection
+1929|Esquisse sur le plan de joint, ou esquisse 3D (lignes)
+1930|Diamètre des canaux
+1931|Diamètre de la carotte (côté canal)
+1932|Dépouille de la carotte (de chaque côté)
+1933|Canaux ronds le long des lignes (moitié dans le noyau, moitié dans l'empreinte, avec un seuil à la rencontre de la pièce) et carotte conique depuis le dos de l'empreinte jusqu'au départ de la première ligne.
+1934|Contour
+1935|Esquisse (un contour fermé sur la face)
+1936|Largeur des barreaux (entre fentes)
+1937|Marge depuis le contour
+1938|Courbe lisse passant par tous les points (ex. : câble ou flexible).
+1939|Segments droits entre les points, chaque angle arrondi au rayon de cintrage (0 : angles vifs), ex. : trajet de tube ou de gaine. Balayez un cercle ou un profil d'esquisse le long de celui-ci.
+1940|L'esquisse est projetée selon sa normale sur la face (plane ou courbe), puis mise en relief ou en creux de la profondeur.
+1941|Décalage de départ
+1942|Surface de départ
+1943|Dépouille vers l'extérieur (plus large en s'éloignant du profil)
+1944|Second côté avec sa propre dépouille
+1945|Angle de dépouille du second côté
+1946|Second côté en dépouille vers l'extérieur
+1947|Références et relations
+1948|Inverser la direction du décalage
+1949|Distance le long de l'arête
+1950|Angle autour du cylindre
+1951|Déplacer selon sa normale
+1952|Tourner ses axes dans le plan
+1953|Inverser sa normale
+1954|Le placement transforme le plan construit après résolution de ses relations de référence. Inverser change son orientation ; Tourner change les axes des esquisses qui y sont attachées.
+1955|Trajet
+1956|Esquisse ou esquisse 3D (lignes droites)
+1957|Tuyauterie
+1958|Dimension (Schedule 40)
+1959|Tube : diamètre extérieur et paroi
+1960|Cintrages (un seul tube cintré)
+1961|Coudes (raccords)
+1962|Rayon de cintrage (auto : 1,5 × la dimension pour les coudes, 3 × DE pour les cintrages)
+1963|Aux deux bouts
+1964|Au premier bout
+1965|Au dernier bout
+1966|Réduction
+1967|Réduit à
+1968|Brides aux (autres) bouts
+1969|Diamètre extérieur de la bride
+1970|Des tubes droits relient les raccords : un coude (ou un cintrage) à chaque angle, un té là où une ligne se branche d'équerre sur un tronçon droit. Les tubes figurent avec leurs longueurs dans la liste de débit des constructions soudées ; les raccords sont des corps distincts. Le plan de tronçon crée un dessin isométrique avec la liste de débit et les raccords.
+1971|Ajuster à
+1972|Nuage de points
+1973|Forme libre (grille de hauteurs)
+1974|Sphère
+1975|Grille (points dans chaque direction)
+1976|Corps surfacique ajusté au scan par les moindres carrés (forme libre : via une grille de hauteurs sur son plan moyen ; plus la grille est dense, plus il le suit). Le message indique l'écart des points.
+1977|Ajustement
+1978|Cône (réduction)
+1979|Piquage latéral (branche)
+1980|Coude à secteurs
+1981|Diamètre (extérieur)
+1982|Épaisseur de la tôle
+1983|Recouvrement d'assemblage (développés)
+1984|Rayon à l'axe
+1985|Secteurs (pièces)
+1986|Autre diamètre
+1987|Largeur du rectangle
+1988|Hauteur du rectangle
+1989|Désaxage (en travers)
+1990|Longueur principale
+1991|Diamètre de la branche
+1992|Angle de la branche
+1993|Longueur de la branche (au-delà du corps principal)
+1994|Élément de gaine en tôle, avec ses développés calculés à la fibre moyenne et un recouvrement le long de la jonction (Fichier ▸ Exporter ▸ Développés de gaine les écrit tous dans un DXF). Mettez-le en place avec Déplacer le corps.
+1995|Esquisse ou esquisse 3D
+1996|À partir de ses fils
+1997|Fils
+1998|Diamètre du fil (avec isolant)
+1999|Mou (ajouté à la longueur de coupe)
+2000|Câble ou faisceau rond le long du trajet (de préférence une spline d'esquisse 3D passant par les points voulus). Le message donne la longueur de coupe.
+2001|Rayon (sommets non définis)
+2002|Rayon au départ
+2003|Largeur de chaque congé, d'arête à arête : le rayon de chaque arête découle de l'angle entre ses faces (en son milieu).
+2004|Le rayon varie progressivement du début à la fin de chaque arête (les extrémités suivent le sens de l'arête : Permuter les extrémités l'inverse).
+2005|Cliquez les faces à raccorder (deux ou plus) : chaque arête où deux d'entre elles se rencontrent est arrondie.
+2006|Cliquez trois faces dans l'ordre : une face latérale, la face à arrondir, puis l'autre face latérale (planes et parallèles : une paroi). La face du milieu devient un arrondi tangent aux deux côtés.
+2007|La ligne est épaissie de part et d'autre de son plan d'esquisse (moitié de chaque côté) et prolongée dans ce plan jusqu'au modèle (ex. : une ligne en travers de l'angle d'une équerre crée un gousset).
+2008|La ligne est épaissie dans son plan d'esquisse et prolongée perpendiculairement à l'esquisse jusqu'au modèle.
+2009|Tous les corps (solides et surfaces) sont mis à l'échelle du même facteur dans toutes les directions. Les corps de tôlerie deviennent de simples solides.
+2010|Cliquez les faces planes à déplacer.
+2011|Après la face, cliquez une de ses arêtes droites : la face pivote autour et les faces voisines suivent.
+2012|Chaque face se déplace selon sa normale, le corps grandissant ou rétrécissant avec elle (les côtés restent d'équerre avec la face).
+2013|Distances différentes selon X, Y et Z
+2014|Distance 1
+2015|Inverser (distance sur l'autre face)
+2016|Inverser (permuter les distances)
+2017|Cliquez les sommets du modèle où se rejoignent trois arêtes droites : chacun est coupé par le plan passant par les points situés aux distances choisies sur ses arêtes.
+2018|Corps principal
+2019|Corps cible
+2020|Corps à ajouter au corps principal ou à intersecter avec lui. Le premier corps cliqué devient le corps principal.
+2021|Corps outils : ils sont soustraits du corps cible. Le premier corps cliqué devient la cible.
+2022|Consommer les corps outils (non : les conserver)
+2023|Consommer les corps outils (décoché : ils sont conservés)
+2024|Cliquez des corps sur le modèle ou cochez-les ici. Ils restent dans l'historique : supprimez ou désactivez cette fonction pour les récupérer.
+2025|Cliquez des corps surfaciques sur le modèle ou cochez-les ici. Supprimez ou désactivez cette fonction pour les récupérer.
+2026|Sélectionnez des corps solides ou surfaciques. L'outil de séparation est conservé.
+2027|Résultat
+2028|Contours
+2029|Arêtes du modèle
+2030|Aucun : extrusion perpendiculaire au plan des contours ; choisissez un axe pour extruder selon celui-ci (nécessaire pour des arêtes du modèle qui ne sont pas dans un même plan).
+2031|Dépouille vers l'extérieur (plus large en s'éloignant du contour)
+2032|Un contour fermé se rétrécit en s'éloignant de son origine (ou s'élargit en dépouille vers l'extérieur) ; un contour ouvert penche du côté opposé à celui que regarde sa surface (vers l'extérieur : du côté qu'elle regarde).
+2033|Profils d'esquisse
+2034|Arêtes limites du modèle
+2035|Les profils issus d'arêtes du modèle utilisent pour l'instant des extrémités libres, la correspondance automatique et aucune courbe guide.
+2036|Les arêtes guides natives forment les frontières des carreaux, contrôlées à 0,0001 mm. Nécessite deux profils. Des profils ouverts donnent une nappe ; des profils fermés une coque sans bouchons. « Aux jonctions des guides » règle la continuité de contact, de tangence ou de courbure le long des guides partagés. Des contraintes incompatibles signalent une erreur sans abaisser la continuité.
+2037|Facultatif : courbes (rails) que la surface suit entre les profils, par ex. le long de ses bords. Chacune va du premier au dernier profil en passant par tous. Un seul guide entraîne la surface ; deux ou plus la façonnent en travers, chacun là où il touche les profils.
+2038|Utilisez une chaîne de profil ouverte ou fermée, avec une trajectoire ouverte et un guide. L'orientation conserve la taille du profil. La taille de section met le profil à l'échelle uniformément ; le guide doit partir de la courbe du profil. Contact avec la surface contrôlé à 0,0001 mm. Les profils fermés donnent une surface sans bouchons.
+2039|Le profil (une chaîne de courbes, ouverte ou fermée) est balayé le long de la trajectoire en surface. Placez-le au début de la trajectoire, en travers.
+2040|Continuité aux frontières
+2041|Contact (G0)
+2042|Courbure (G2)
+2043|Les arêtes de frontière libres déduisent leur face adjacente. Choisissez explicitement les faces d'appui quand une arête a deux faces adjacentes. Chaque arête G1/G2 exige exactement un appui.
+2044|Sélectionnez une boucle fermée. Choisissez G0, G1 ou G2 pour la frontière, ou réglez chaque arête. Contact, tangence et courbure sont contrôlés sur les surfaces CAO ; des contraintes incompatibles signalent une erreur sans abaisser la continuité. La portée d'une arête tangente (mm) garde le carreau dans le plan tangent de son appui plus loin avant de tourner.
+2045|Passage imposé
+2046|+ Ajouter une courbe de passage…
+2047|Aucune courbe
+2048|+ Ajouter des points de passage…
+2049|Aucun point
+2050|Courbes (esquisses, esquisses 3D, courbes) et points (points de référence ou points d'une esquisse) situés dans l'ouverture et par lesquels le carreau passe, contrôlés à 0,0001 mm.
+2051|Cliquez les surfaces du côté de l'outil à conserver (ou à supprimer). Un outil esquisse coupe selon ses courbes, perpendiculairement à l'esquisse.
+2052|Morceau
+2053|Cliquez des arêtes libres d'une surface : elle est prolongée à partir d'elles, en suivant sa pente au bord, puis cousue.
+2054|Cliquez des faces d'un solide ou d'un corps surfacique.
+2055|Chaque trou laissé par les faces supprimées reçoit un carreau lisse : utile pour retirer congés, petites fonctions et faces défectueuses de pièces importées.
+2056|Les faces sont retirées ; le reste subsiste en corps surfacique (ex. : pour les reconstruire avec d'autres outils de surface).
+2057|Cliquez une face plane à quatre arêtes droites, ou une face libre (B-spline) non ajustée.
+2058|Face à remodeler
+2059|Poignées
+2060|En travers (U)
+2061|Le long (V)
+2062|Les poignées sont réparties régulièrement sur la face, rangée par rangée ; chacune indique de combien la face est poussée (ou enfoncée, si négatif) à cet endroit, et la face passe par elle. Faites glisser une poignée sur le modèle pour la déplacer.
+2063|Contact (G0) : les bords restent
+2064|Courbure (G2) : et la courbure
+2065|Conserver aux bords
+2066|Tangent (G1) : et le plan tangent
+2067|Ce que la face conserve le long de ses bords pour se raccorder aux faces voisines comme avant. Plus on conserve, plus la forme change près du centre seulement.
+2068|Cliquez les faces de congé ou de chanfrein d'un solide (ex. : pièce importée).
+2069|Faces de congé / chanfrein
+2070|Nouveau rayon / distance de chanfrein
+2071|Arrondis le long d'arêtes droites entre faces planes, congés complets sur arêtes circulaires (entre une face plane et une face ronde) et chanfreins. Les faces voisines sont prolongées jusqu'à se rejoindre exactement ; les extrémités doivent aboutir sur des faces planes.
+2072|Corps (aucun : tous les solides)
+2073|Retirer
+2074|Congés
+2075|Jusqu'au rayon
+2076|Trous
+2077|Jusqu'au diamètre
+2078|Les petits congés et trous (avec lamages, fraisures et pointes de foret) sont retirés exactement, pour obtenir une pièce plus simple à envoyer à un fournisseur ou à analyser. Les congés dont les extrémités n'aboutissent pas sur des faces planes, et les trous débouchant sur le côté, restent.
+2079|Cliquez des faces planes d'un solide.
+2080|Les faces se déplacent sur la surface : le corps grandit ou rétrécit jusqu'à elle. La surface doit dépasser les faces sur tout le pourtour (masquez-la ensuite).
+2081|Surfaces réglées élevées sur les arêtes : par ex. surfaces de joint pour moules, ou parois en dépouille. (Pour une surface prolongée selon sa pente, utilisez Prolonger la surface.)
+2082|Facultatif : cliquez les faces à restaurer (aucune : toutes).
+2083|Cliquez les corps à souder entre eux (aucun : tous les membres de la construction soudée). Un cordon suit chaque ligne où deux d'entre eux se rencontrent.
+2084|Cliquez sur le modèle les membres à ajuster (ou prolonger).
+2085|Chaque membre est ajusté (ou prolongé) à son extrémité la plus proche de la limite. Les tubes et barres rondes sont toujours grugés au profil du corps.
+2086|Cliquez les faces d'extrémité ouvertes de membres creux (tubes).
+2087|Cliquez deux faces planes qui se rejoignent à un angle, une sur chaque membre.
+2088|Groupes
+2089|Chaque ligne (et arc) de l'esquisse devient un membre, corps distinct. Ajoutez d'autres esquisses / esquisses 3D (la liste) pour un châssis en 3D, ex. : le plateau d'une table et ses pieds : leurs jonctions sont aussi traitées. Les arcs (ou les cintrages d'une esquisse 3D avec rayon de pli) deviennent des membres cintrés.
+2090|Coupe droite contre la face (tubes et barres : grugés)
+2091|Angles : là où deux membres se rejoignent bout à bout. Un membre qui aboutit au milieu d'un autre est aussi ajusté dessus.
+2092|Cliquez les faces (d'une surface ou d'un solide) à dérouler. Elles sont posées à plat à côté du modèle, en corps surfacique.
+2093|Les faces développables (cylindres, cônes, tôles pliées) sont exactes. Une face à double courbure (ex. : dôme) ne peut pas être mise à plat sans étirement : elle est étalée en conservant au mieux les longueurs d'arêtes, et la note indique l'écart de surface. Un tube fermé nécessite une jonction (Diviser la face) pour s'ouvrir.
+2094|Cliquez les faces sur lesquelles projeter (aucune : toutes les faces atteintes). L'esquisse est projetée selon sa normale, dans les deux sens.
+2095|Sélectionnez des faces de corps solides ou surfaciques. Diviser la face conserve chaque corps en un seul.
+2096|Cliquez des arêtes jointives : elles deviennent une seule courbe (ex. : trajectoire de balayage ou profil de lissage).
+2097|La première et la dernière courbe de chaque direction bordent la surface et doivent se rejoindre à leurs extrémités ; les courbes intermédiaires la façonnent. Avec des courbes dans une seule direction, utilisez la surface lissée.
+2098|Raccord aux autres faces
+2099|Le long de leurs arêtes
+2100|Contact (G0)
+2101|Cliquez les faces à rejoindre : une courbe limite longeant une de leurs arêtes rejoint cette face en tangence (ou aussi avec la même courbure).
