@@ -199,7 +199,7 @@ const el = (tag, attrs = {}, html = '') => {
     else if (k === 'class') e.className = v;
     else if (v !== undefined && v !== null && v !== false) e.setAttribute(k, v === true ? '' : v);
   }
-  if (html) e.innerHTML = html;
+  if (html) e.innerHTML = typeof html === 'string' && /\bpm-(msg|hint)\b/.test(attrs.class || '') ? tr(html) : html;
   return e;
 };
 
@@ -3714,9 +3714,9 @@ export class UI {
       }
     }
     node({
-      icon: 'material', label: mat ? mat.name : 'Matériau <non spécifié>', depth: 1,
+      icon: 'material', label: mat ? mat.name : 'Material <not specified>', depth: 1,
       onDbl: () => this.showMaterial(),
-      menu: () => [{ label: 'Modifier le matériau...', icon: 'material', action: () => this.showMaterial() }],
+      menu: () => [{ label: 'Edit Material…', icon: 'material', action: () => this.showMaterial() }],
     });
     for (const key of Object.keys(STD_PLANES)) {
       node({
@@ -3837,7 +3837,7 @@ export class UI {
     if (!barDone && doc.features.length) barNode();
     if (!doc.features.length) {
       root.appendChild(el('div', { class: 'pm-hint', style: 'padding:10px 14px' },
-        'Commencez par sélectionner un plan (par ex. <b>Plan de dessus</b>) et cliquez sur <b>Esquisse</b>, ou ouvrez <b>Fichier ▸ Ouvrir la pièce exemple</b>.'));
+        'Start by selecting a plane (e.g. <b>Top Plane</b>) and clicking <b>Sketch</b>, or open <b>File ▸ Open Sample Part</b>.'));
     }
     this.wireTreeDrop(root);
     this.drawRefArrows(root);
@@ -5358,7 +5358,7 @@ export class UI {
       group.appendChild(this.row('Type',select));
     }
     const st = sk.statusText();
-    if (st.text) root.appendChild(el('div', { class: 'pm-msg ' + st.cls }, esc(st.text)));
+    if (st.text) root.appendChild(el('div', { class: 'pm-msg ' + st.cls }, esc(/^Under Defined — \d+/.test(st.text) ? tr('Under Defined — {0} degrees of freedom').replace('{0}', st.text.match(/\d+/)[0]) : tr(st.text))));
     if (f.patterns?.length) {
       const g = this.pmGroup(root, 'Sketch Patterns', 'sk:patterns');
       for (const [i, p] of f.patterns.entries()) {
@@ -5615,17 +5615,17 @@ export class UI {
       root.appendChild(act);
     } else {
       const g = this.pmGroup(root, 'Sketch', 'sk:info');
-      g.appendChild(el('div', {}, `Plane: <b>${esc(planeName(a.doc, f.plane.ref))}</b>`));
-      g.appendChild(el('div', { class: 'pm-hint' }, `${f.curves.filter((c) => !c.construction).length} curves, ${f.constraints.filter((k) => k.type !== 'dim').length} relations, ${f.constraints.filter((k) => k.type === 'dim').length} dimensions`));
-      if (sk.tool === 'select') g.appendChild(el('div', { class: 'pm-hint' }, `Select entities to add relations (Ctrl+click for several). Blue geometry is under defined; ${isDark() ? 'white' : 'black'} is fully defined. Centerlines only need to be positioned.`));
+      g.appendChild(el('div', {}, `${tr('Plane')}: <b>${esc(planeName(a.doc, f.plane.ref))}</b>`));
+      g.appendChild(el('div', { class: 'pm-hint' }, tr('{0} curves, {1} relations, {2} dimensions').replace('{0}', f.curves.filter((c) => !c.construction).length).replace('{1}', f.constraints.filter((k) => k.type !== 'dim').length).replace('{2}', f.constraints.filter((k) => k.type === 'dim').length)));
+      if (sk.tool === 'select') g.appendChild(el('div', { class: 'pm-hint' }, tr('Select entities to add relations (Ctrl+click for several). Blue geometry is under defined; {0} is fully defined. Centerlines only need to be positioned.').replace('{0}', tr(isDark() ? 'white' : 'black'))));
       const og = this.pmGroup(root, 'Orientation', 'sk:orient');
       const row = el('div', { style: 'display:flex;gap:6px' });
-      row.appendChild(el('button', { class: 'pm-btn', style: 'flex:1', title: 'Turn the sketch axes 90° counter-clockwise', onclick: () => sk.rotateAxes(1) }, '⟲ Rotate 90°'));
-      row.appendChild(el('button', { class: 'pm-btn', style: 'flex:1', title: 'Turn the sketch axes 90° clockwise', onclick: () => sk.rotateAxes(-1) }, '⟳ Rotate 90°'));
+      row.appendChild(el('button', { class: 'pm-btn', style: 'flex:1', title: tr('Turn the sketch axes 90° counter-clockwise'), onclick: () => sk.rotateAxes(1) }, '⟲ ' + tr('Rotate 90°')));
+      row.appendChild(el('button', { class: 'pm-btn', style: 'flex:1', title: tr('Turn the sketch axes 90° clockwise'), onclick: () => sk.rotateAxes(-1) }, '⟳ ' + tr('Rotate 90°')));
       og.appendChild(row);
-      og.appendChild(el('div', { class: 'pm-hint' }, `Turns which way is horizontal and vertical in this sketch about its normal (now ${f.plane?.rot || 0}°). The geometry stays where it is.`));
-      og.appendChild(el('button', { class: 'pm-btn', style: 'width:100%;margin-top:6px', title: 'Look at the sketch from the other side of its plane', onclick: () => { sk.flipSide(); this.renderPM(); } }, '⇅ Flip Side'));
-      og.appendChild(el('div', { class: 'pm-hint' }, `Seen from the ${f.plane?.viewFlip ? 'back' : 'front'} of the plane. The sketch always opens this way; flipping only changes the view, not the sketch or the model.`));
+      og.appendChild(el('div', { class: 'pm-hint' }, tr('Turns which way is horizontal and vertical in this sketch about its normal (now {0}°). The geometry stays where it is.').replace('{0}', f.plane?.rot || 0)));
+      og.appendChild(el('button', { class: 'pm-btn', style: 'width:100%;margin-top:6px', title: tr('Look at the sketch from the other side of its plane'), onclick: () => { sk.flipSide(); this.renderPM(); } }, '⇅ ' + tr('Flip Side')));
+      og.appendChild(el('div', { class: 'pm-hint' }, tr(f.plane?.viewFlip ? 'Seen from the back of the plane. The sketch always opens this way; flipping only changes the view, not the sketch or the model.' : 'Seen from the front of the plane. The sketch always opens this way; flipping only changes the view, not the sketch or the model.')));
     }
 
     const opts = this.pmGroup(root, 'Display', 'sk:opts');
@@ -5637,11 +5637,11 @@ export class UI {
       lab.append(cb, document.createTextNode(label));
       opts.appendChild(this.row(null, lab, 'check'));
     };
-    check('Show dimensions', sk.dimsVisible, () => sk.toggleDims());
-    check('Show relations', sk.relsVisible, () => sk.toggleRelations());
-    check('Automatic relations while sketching', sk.autoRelations, () => { sk.autoRelations = !sk.autoRelations; });
+    check(tr('Show dimensions'), sk.dimsVisible, () => sk.toggleDims());
+    check(tr('Show relations'), sk.relsVisible, () => sk.toggleRelations());
+    check(tr('Automatic relations while sketching'), sk.autoRelations, () => { sk.autoRelations = !sk.autoRelations; });
     // (GitHub issue 32: kept with the settings, for every sketch)
-    check('Scale the sketch with its first dimension', this.prefs?.scaleFirstDim !== false, (ev) => { this.prefs ||= {}; if (ev.target.checked) delete this.prefs.scaleFirstDim; else this.prefs.scaleFirstDim = false; this.savePrefs(); });
+    check(tr('Scale the sketch with its first dimension'), this.prefs?.scaleFirstDim !== false, (ev) => { this.prefs ||= {}; if (ev.target.checked) delete this.prefs.scaleFirstDim; else this.prefs.scaleFirstDim = false; this.savePrefs(); });
     opts.appendChild(el('div', { class: 'pm-hint' }, 'Keys: <span class="kbd">L</span> line · <span class="kbd">R</span> rectangle · <span class="kbd">C</span> circle · <span class="kbd">A</span> arc · <span class="kbd">N</span> spline · <span class="kbd">P</span> polygon · <span class="kbd">D</span> dimension · <span class="kbd">T</span> trim · <span class="kbd">Q</span> construction · <span class="kbd">S</span> select · <span class="kbd">Del</span> delete · <span class="kbd">Esc</span> cancel'));
   }
 
@@ -5852,13 +5852,13 @@ export class UI {
       root.appendChild(el('div', { class: 'pm-msg' }, `Select the plane or flat face to put <b>${esc(sk.name)}</b> on. Its curves keep their sketch coordinates.`));
       if (err) root.appendChild(el('div', { class: 'pm-msg err' }, esc(err)));
     } else root.appendChild(el('div', { class: 'pm-msg' }, 'Select a plane or a flat face of the model on which to create a sketch.'));
-    if (a.pendingFeature) root.appendChild(el('div', { class: 'pm-msg ok' }, `When you exit the sketch, ${esc(TYPE_INFO[a.pendingFeature.type]?.[a.pendingFeature.op === 'cut' ? 'cutBase' : 'base'] || 'the feature')} continues with it.`));
+    if (a.pendingFeature) root.appendChild(el('div', { class: 'pm-msg ok' }, tr('When you exit the sketch, {0} continues with it.').replace('{0}', esc(tr(TYPE_INFO[a.pendingFeature.type]?.[a.pendingFeature.op === 'cut' ? 'cutBase' : 'base'] || 'the feature')))));
     const g = this.pmGroup(root, 'Planes', 'sp:planes');
     const opts = [...Object.keys(STD_PLANES).map((k) => [k, STD_PLANES[k].name, 'plane']), ...a.doc.features.filter((f) => f.type === 'plane' && !f.suppressed && (!sk || a.planeUsableFor(sk, f.id))).map((f) => [f.id, f.name, 'refplane'])];
     const cur = sk?.plane?.ref;
     const ul = el('div', { class: 'pm-list' });
     for (const [id, name, ic] of opts) {
-      const li = el('div', { class: 'li' + (cur === id ? ' active' : '') }, `${icon(ic)}<span>${esc(name)}${cur === id ? ' (now)' : ''}</span>`);
+      const li = el('div', { class: 'li' + (cur === id ? ' active' : '') }, `${icon(ic)}<span>${esc(tr(name))}${cur === id ? ' (now)' : ''}</span>`);
       li.onclick = () => a.createSketchOn({ ref: id });
       li.onpointerenter = () => a.setHoverPlane(id);
       li.onpointerleave = () => a.setHoverPlane(null);

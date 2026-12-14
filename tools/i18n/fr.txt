@@ -1063,3 +1063,207 @@
 1063|Matériau de la pièce
 1064|Le grand côté reste vertical (dans une esquisse sur un plan vertical, il reste dans ce plan). Faire pivoter le profil de 90° le tourne, par exemple pour des montants de mur.
 1065|Travaux bois
+1066|Faites glisser une lampe dans la vue pour la déplacer (Maj+glisser : la rapprocher ou l'éloigner le long de son faisceau) ; faites glisser son anneau sur la pièce pour l'orienter. Les lampes n'éclairent que les rendus et la vue réaliste.
+1067|Commencez par sélectionner un plan (par ex. <b>Plan de dessus</b>) et cliquez sur <b>Esquisse</b>, ou ouvrez <b>Fichier ▸ Ouvrir la pièce exemple</b>.
+1068|Molette : zoom · glisser : déplacer · double-clic : ajuster · clic sur une ligne pour la sélectionner (Ctrl / Maj : ajouter) · Maj+glisser : sélection par cadre · Suppr : supprimer · Ctrl+Z : annuler
+1069|Mode d'écriture des mises à plat en DXF. Chaque exportation affiche un aperçu où ces réglages peuvent aussi être modifiés pour ce fichier.
+1070|Côté affiché par Déplier, exporté en DXF et dessiné dans les vues de mise à plat ; les lignes de pliage et les annotations le suivent.
+1071|Mise à jour de l'aperçu…
+1072|Sélectionnez au moins deux profils de section dans la zone graphique.
+1073|Sélectionnez un ou plusieurs profils dans la zone graphique, ou une esquisse entière dans l'arbre.
+1074|Réglez les paramètres. L'aperçu du modèle est en direct. Cliquez sur ✔ pour valider.
+1075|Astuce : saisissez un nom d'équation ou une expression (par ex. <code>thickness*2</code>) dans n'importe quel champ de valeur. Les flèches font défiler les nombres.
+1076|Les répétitions et symétries reproduisent le bossage ou l'enlèvement de matière sélectionné.
+1077|Cliquez sur des entités pour les ajouter ou les retirer. Les copies restent liées ; modifiez la géométrie d'origine pour changer leur forme.
+1078|Choisissez une seule esquisse pour sélectionner sans ambiguïté les entités superposées. La géométrie source est en gris, les entités projetées en violet. Les autres esquisses sources sont masquées temporairement ; leur visibilité enregistrée est conservée. Seules les entités cliquées sont projetées.
+1079|Intérieur/extérieur s'applique aux contours fermés ; pour les chaînes ouvertes, cela signifie gauche/droite le long de la chaîne. Des deux côtés applique cette distance de chaque côté.
+1080|Les décalages de splines sont ajustés à 0,001 mm près. Réduisez la distance si un décalage se replie ou s'effondre.
+1081|Copies de répétition liées : modifiez la géométrie d'origine ou choisissez Modifier la répétition ci-dessus.
+1082|Aucune relation ne s'applique à cette combinaison. Ctrl+clic pour sélectionner d'autres entités (par ex. deux lignes, un point et une ligne, ou deux points et une ligne de construction pour Symétrique).
+1083|Un poids plus grand rapproche la courbe de ce point de contrôle, un poids plus petit l'en éloigne (1 est neutre). Avec trois points de contrôle aux coins d'un carré, degré 2 et poids 0,7071 (½√2) sur celui du milieu, la courbe est un quart de cercle (à 0,00001 mm près).
+1084|Spline fermée (elle revient à son premier point).
+1085|Cote pilotée (de référence) : elle affiche une valeur mais ne contrôle pas la géométrie.
+1086|Touches : <span class="kbd">L</span> ligne · <span class="kbd">R</span> rectangle · <span class="kbd">C</span> cercle · <span class="kbd">A</span> arc · <span class="kbd">N</span> spline · <span class="kbd">P</span> polygone · <span class="kbd">D</span> cote · <span class="kbd">T</span> ajuster · <span class="kbd">Q</span> construction · <span class="kbd">S</span> sélection · <span class="kbd">Del</span> supprimer · <span class="kbd">Esc</span> annuler
+1087|Module = diamètre primitif ÷ nombre de dents (des engrenages qui s'engrènent le partagent). Module plus grand = dents plus grosses et plus résistantes.
+1088|Fixez le nombre de dents ou le rapport voulu : les entraxes (et vos cotes dessus) changent de longueur en conséquence.
+1089|Le jeu amincit les dents (jeu entre dents en prise). Le vide à fond de dent raccourcit les sommets et creuse les pieds. En impression FDM, essayez 0,1 à 0,3 mm pour chacun.
+1090|Les dents sont orientées pour que les roues voisines s'engrènent. Extrudez l'esquisse pour créer les engrenages (chacun devient un corps distinct).
+1091|NACA 4 chiffres MPXX : M = cambrure max (% de la corde), P = sa position (en dixièmes de corde), XX = épaisseur (% de la corde). Cambrure 0 = symétrique. Les décimales sont admises ici.
+1092|NACA 5 chiffres LPQXX : L × 0,15 = coefficient de portance de calcul, P × 5 = position de la cambrure max (% de la corde, 5 à 25), Q = 1 pour une ligne de cambrure à double courbure, XX = épaisseur (% de la corde).
+1093|Clark Y : profil à intrados plat, épaisseur 11,7 % tel que dessiné par Clark ; les autres épaisseurs sont mises à l'échelle autour de la ligne moyenne. La corde va du bord d'attaque au bord de fuite.
+1094|Pour une pale pliée dans une seule tôle : arrondissez le nez au rayon extérieur de son pli à la presse (rayon intérieur + épaisseur, par ex. R2 + 2,5 = 4,5) et ouvrez le bord de fuite, puis réalisez-la avec Extrusion de tôlerie, matière à l'intérieur. Le nez est un pli ; les surfaces sont formées (roulées), sans lignes de pliage. 0 : nez tel que dessiné.
+1095|Le profil suit sa ligne de corde : faites glisser les extrémités de la ligne, ou cotez-la, et le profil se met à l'échelle. Extrudez l'esquisse pour créer un tronçon d'aile.
+1096|Faites glisser le texte pour le déplacer. La hauteur est celle des majuscules. Un texte placé dans un contour fermé y est découpé à l'extrusion.
+1097|Sélectionnez un plan ou une face plane du modèle pour y créer une esquisse.
+1098|Les éléments masqués restent visibles pendant leur utilisation (sélectionnés, modifiés ou choisis dans une fonction).
+1099|Une direction : chaque cote ajoute ou retranche au jeu. Le pire des cas additionne toutes les tolérances ; la méthode statistique (racine de la somme des carrés) correspond à la plupart des assemblages quand les pièces varient indépendamment. La part indique les tolérances les plus influentes.
+1100|Facultatif : choisissez vous-même, par groupes, les lignes des éléments. <b>Ajouter un groupe</b>, puis cliquez dans la vue sur des lignes et arcs d'esquisses ou d'esquisses 3D (cliquez à nouveau pour en retirer un). Chaque groupe a ses propres coins et son alignement ; à la jonction de deux groupes, le second est ajusté sur le premier. Sans groupe, chaque ligne des esquisses de trajectoire est un élément.
+1101|Entrée ajoute une ligne ; Ctrl+Entrée valide.
+1102|Les variables globales s'utilisent dans toute cote ou valeur de fonction. Exemple : <code>width = 120</code>, puis réglez une profondeur à <code>width/4</code>.
+1103|Choisissez les références dans la zone graphique ou l'arbre. Sélectionnez un emplacement pour le remplacer. Les relations contraignent la géométrie obtenue ; les définitions incomplètes ou contradictoires ne peuvent pas être validées. Une solution alternative est proposée quand les relations définissent deux résultats distincts.
+1104|Pour chaque contrainte, choisissez une entité sur un corps mobile et une sur la géométrie fixe : face, arête ou sommet d'un autre corps, ou plan, axe ou point (dans la vue ou l'arbre).
+1105|Aucun problème détecté : chaque rebord dépasse d'au moins 3 × ép. après son pli et aucun trou n'est à moins de 2 ép. + R d'un pli.
+1106|Règles empiriques pour le pliage à la presse : un rebord a besoin d'environ 3 × ép. de partie droite après le pli pour reposer sur le vé ; un trou à moins de 2 ép. + R d'un pli se déforme. Vérifiez selon votre outillage.
+1107|Saisissez les coordonnées (mm, depuis l'origine), ajoutez un point à une distance du précédent le long d'un axe, ou cliquez sur un sommet du modèle pour y ajouter un point.
+1108|La sélection en chaîne suit les arêtes de contour connectées du corps cliqué et s'arrête aux embranchements. Désactivez-la pour choisir les arêtes une à une. Les réglages de continuité existants sont conservés.
+1109|Au lieu d'une esquisse ou d'une courbe, la trajectoire peut être formée d'arêtes du modèle jointes bout à bout en une chaîne (elle part de l'extrémité située dans le plan du profil).
+1110|Les arêtes du modèle se joignent bout à bout en chaînes ouvertes ou fermées (sans embranchement) ; elles sont extrudées ou mises en révolution avec les contours.
+1111|Cette dimension provient de fiches de revendeurs et de tests, pas du site du fabricant : vérifiez-la dans les spécifications de votre imprimante.
+1112|Choisir une imprimante ici crée une copie de ce profil avec son plateau, utilisée pour cette pièce.
+1113|Classement selon le support nécessaire, puis la surface posée sur le plateau, puis la hauteur.
+1114|Les corps ayant leur propre matériau (défini dans Propriétés du corps) le conservent ; tous les autres utilisent celui-ci.
+1115|Cliquez sur Définir puis appuyez sur les touches (par exemple Ctrl+Maj+F, G ou F6). Échap, Entrée, Tab et Retour arrière restent inchangés.
+1116|Aucun pour l'instant. Préparez une mise en plan à votre goût (feuille, cartouche, notes), puis Fichier ▸ Enregistrer comme modèle… l'ajoutera ici.
+1117|Matériau <non spécifié>
+1118|Modifier le matériau…
+1119|À la sortie de l'esquisse, la fonction « {0} » se poursuivra avec elle.
+1120|en cours
+1121|Annuler (Échap)
+1122|Modifier l'esquisse dans le manuel (F1)
+1123|Sélectionnez un ou plusieurs profils d'esquisse
+1124|Sélectionner les profils dans la vue
+1125|Sélection en chaîne
+1126|Cliquez dans des régions fermées, sur des contours ou sur une face plane du modèle. Cliquez à nouveau pour retirer un profil. Les profils doivent être coplanaires ; les contours ouverts activent la fonction mince. Désactivez la sélection des profils dans la vue pour choisir des références de fin ou des corps.
+1127|Aucun profil sélectionné
+1128|Autres sources (esquisse / courbe entière)
+1129|+ Ajouter une source…
+1130|Départ
+1131|Plan du profil
+1132|Décalé du profil
+1133|Plan / face plane
+1134|Deux côtés
+1135|Opération
+1136|Fusionner
+1137|Nouveau corps
+1138|Intersection
+1139|Second côté
+1140|Second côté (sa propre condition de fin)
+1141|Angle de dépouille
+1142|Astuce : saisissez un nom d'équation ou une expression (par ex.
+1143|) dans n'importe quel champ de valeur. Les flèches font défiler les nombres.
+1144|OK (Entrée)
+1145|OK et recommencer (Maj+Entrée)
+1146|Réglages enregistrés de cet outil
+1147|Sélectionnez un ou plusieurs profils de révolution
+1148|Sélectionnez des profils fermés ou des faces planes du modèle, ou activez la fonction mince pour les contours ouverts. Sélectionnez l'axe de révolution séparément (pour une face du modèle : axe de référence, arête ou face du modèle, ou ligne d'esquisse).
+1149|Sélectionner l'axe dans la vue
+1150|Projeter l'axe sur le plan du profil
+1151|Révolution
+1152|Étendue
+1153|Complète (360°)
+1154|Symétrique
+1155|Sélectionnez une esquisse
+1156|Profil, trajectoire et guide
+1157|Profil d'esquisse
+1158|Sélectionner le profil dans la vue
+1159|Choisissez une région ou un contour. Les profils surfaciques peuvent être ouverts ; en volumique, un profil ouvert utilise la fonction mince.
+1160|— choisir une source —
+1161|Sélectionner la trajectoire dans la vue
+1162|Sélectionner le guide (facultatif) dans la vue
+1163|— aucun guide —
+1164|Perpendiculaire à la trajectoire
+1165|Parallèle au profil initial
+1166|D'équerre avec les faces parcourues
+1167|Angle de torsion
+1168|Rotation totale répartie selon la distance le long de la trajectoire (uniformément, ou lentement aux deux extrémités). Les angles positifs suivent la règle de la main droite. La torsion exige une trajectoire ouverte et continue en tangence ; zéro donne le balayage habituel.
+1169|Échelle finale
+1170|La trajectoire est une esquisse (une chaîne de lignes et d'arcs) ou une hélice. Le profil doit se trouver au début de la trajectoire, en travers. Pour un ressort : une hélice et un profil circulaire.
+1171|Trajectoire à partir d'arêtes du modèle
+1172|Sélectionner des arêtes du modèle
+1173|Cliquez sur des arêtes du modèle pour les ajouter ou les retirer. L'aperçu montre la matière retirée en
+1174|rouge
+1175|et ajoutée en
+1176|jaune
+1177|Aucune arête sélectionnée
+1178|Effacer
+1179|Sélectionnez au moins deux profils (dans l'ordre)
+1180|Choisissez des régions d'esquisse fermées ou des faces planes du modèle, y compris divisées. Chaque sélection ajoute une section. Les guides doivent toucher le contour de chaque section.
+1181|Correspondance des profils
+1182|Modifier les connecteurs de profils
+1183|Condition de départ
+1184|Contrainte
+1185|Libre
+1186|Normale au profil
+1187|Tangente aux faces adjacentes (G1)
+1188|Courbure des faces adjacentes (G2)
+1189|Courbes guides
+1190|Sélectionner les guides dans la vue
+1191|Choisissez des courbes guides ou des chaînes connectées, y compris de construction. Désactivez la sélection en chaîne pour isoler une courbe d'un contour. Les guides doivent toucher chaque section ; les conditions G1/G2 aux extrémités exigent l'approximation adaptative.
+1192|Aucun guide sélectionné
+1193|Passant par les profils
+1194|Continuité de courbure (C2)
+1195|Continuité de tangence (C1)
+1196|Lisser la surface (régularise ses courbures)
+1197|Sélectionnez des arêtes du modèle
+1198|Congé complet
+1199|Dimensionner par
+1200|Rayon
+1201|Largeur de corde
+1202|Arrondi (tangent, G1)
+1203|Continuité de courbure (G2)
+1204|Retrait aux sommets
+1205|Là où trois congés ou plus se rejoignent : 0 garde le coin habituel ; une distance raccorde le coin en douceur à partir de cette distance (un peu plus que le rayon).
+1206|Ajouter les arêtes d'une face
+1207|. Une arête peut avoir sa propre valeur (laisser vide pour celle de la fonction).
+1208|Sommet (tronquer un coin)
+1209|Cliquez sur les faces à supprimer (la coque y sera ouverte). Sans face, le corps est évidé : un vide fermé à l'intérieur.
+1210|Aucune face sélectionnée
+1211|Parois d'épaisseur différente
+1212|Sélectionner les parois dans la vue
+1213|Activez la sélection des parois, puis cliquez sur des faces planes du corps : chacune reçoit sa propre épaisseur (supérieure à celle de la coque).
+1214|Aucune (toutes les parois identiques)
+1215|Contre-perçage
+1216|Rainure
+1217|Dimensions selon la vis : trou de passage ISO 273, lamage pour vis CHC (ISO 4762), fraisure pour vis à tête fraisée (ISO 10642, 90°).
+1218|Jusqu'au suivant
+1219|Pointe de foret
+1220|Angle de pointe
+1221|Cliquez sur une face pour placer les perçages (plane ou courbe : une face courbe est percée perpendiculairement), puis saisissez pour chacun les distances aux bords gauche et bas ; ou sélectionnez une esquisse sur la face contenant des points ou des cercles : chaque point ou centre reçoit un trou.
+1222|Esquisse ou esquisse 3D (points / centres de cercles)
+1223|— choisir une esquisse —
+1224|Esquisse vide : choisissez un outil (Ligne, Rectangle, Cercle…) et dessinez
+1225|Totalement contrainte
+1226|Sur-contrainte
+1227|Sous-contrainte — degrés de liberté : {0}
+1228|Courbes : {0} · relations : {1} · cotes : {2}
+1229|Sélectionnez des entités pour ajouter des relations (Ctrl+clic pour plusieurs). La géométrie bleue est sous-contrainte ; en {0}, elle est totalement contrainte. Les axes de construction demandent seulement à être positionnés.
+1230|blanc
+1231|noir
+1232|Tourner les axes de l'esquisse de 90° dans le sens antihoraire
+1233|Tourner les axes de l'esquisse de 90° dans le sens horaire
+1234|Pivoter de 90°
+1235|Change l'orientation de l'horizontale et de la verticale de l'esquisse autour de sa normale (actuellement {0}°). La géométrie ne bouge pas.
+1236|Regarder l'esquisse depuis l'autre côté de son plan
+1237|Inverser le côté
+1238|Vue depuis l'avant du plan. L'esquisse s'ouvre toujours ainsi ; inverser change seulement la vue, ni l'esquisse ni le modèle.
+1239|Vue depuis l'arrière du plan. L'esquisse s'ouvre toujours ainsi ; inverser change seulement la vue, ni l'esquisse ni le modèle.
+1240|Afficher les cotes
+1241|Afficher les relations
+1242|Relations automatiques pendant le dessin
+1243|Mettre l'esquisse à l'échelle à la première cote
+1244|Vos modifications de {0}
+1245|{0} : application impossible en l’état : {1}
+1246|Appliquer d’abord {0}, ou l’abandonner ?
+1247|Appliquer d’abord vos modifications, ou les abandonner ?
+1248|{0} est encore ouvert
+1249|Abandonner {0}
+1250|Abandonner les modifications
+1251|Abandonner
+1252|Continuer l’édition
+1253|{0} : ajout impossible
+1254|{0} : modification impossible ainsi
+1255|La fonction n’est pas ajoutée à l’arbre tant qu’elle échoue. Modifiez ses réglages (le panneau reste ouvert), ou cliquez sur ✕ pour l’annuler.
+1256|La modification n’est pas conservée tant qu’elle échoue. Modifiez les réglages (le panneau reste ouvert), ou cliquez sur ✕ pour annuler et garder la fonction telle qu’elle était.
+1257|Fermer : {0}
+1258|Mise en plan
+1259|Enregistrer les modifications de {0} avant de fermer ?
+1260|Cette pièce a des modifications non enregistrées :
+1261|Ces pièces ont des modifications non enregistrées :
+1262|Les enregistrer avant de fermer RazorCAD ?
+1263|Ne pas enregistrer
+1264|Enregistrer et fermer
+1265|Tout enregistrer et fermer
+1266|{0} ne contient aucune courbe : la fonction ne peut pas être créée.
+1267|{0} a des contours ouverts (profil non fermé) : la fonction ne peut pas être créée.
+1268|Continuez l’esquisse, ou ignorez : la fonction est annulée et l’esquisse conservée, modifiable à tout moment.
+1269|Continuer l’esquisse

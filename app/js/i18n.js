@@ -36,3 +36,38 @@ export async function setLanguage(code) {
   window.dispatchEvent(new CustomEvent('razorcad-lang', { detail: known }));
   return known;
 }
+
+// Traduction des panneaux : textes affichés dans #pm sans passer par t()
+const RULES = [
+  [/^Dimension ID (\S+): type it in another value to drive it from this one\. Click the tag to rename\.$/, (m) => `Repère de cote ${m[1]} : saisissez-le dans une autre valeur pour la piloter. Cliquez sur l'étiquette pour renommer.`],
+  [/^(.*) in the manual \(F1\)$/, (m) => `${t(m[1])} dans le manuel (F1)`],
+];
+function trDom(s) {
+  if (!s) return s;
+  const core = s.trim();
+  if (!core) return s;
+  let out = t(core);
+  if (out === core && lang === 'fr') for (const [re, f] of RULES) { const m = re.exec(core); if (m) { out = f(m); break; } }
+  return out === core ? s : s.replace(core, () => out);
+}
+function trNode(n) {
+  if (n.nodeType === 3) {
+    const e = n.parentElement;
+    if (!e || e.closest('textarea, code')) return;
+    if (e.tagName === 'OPTION' && !e.hasAttribute('value')) e.setAttribute('value', n.textContent);
+    const v = trDom(n.textContent);
+    if (v !== n.textContent) n.textContent = v;
+  } else if (n.nodeType === 1) {
+    for (const a of ['title', 'placeholder']) {
+      const old = n.getAttribute(a), v = trDom(old);
+      if (v !== old) n.setAttribute(a, v);
+    }
+    n.childNodes.forEach(trNode);
+  }
+}
+if (typeof document !== 'undefined') {
+  new MutationObserver((list) => {
+    if (!dict) return;
+    for (const m of list) if (m.target.closest?.('#pm')) m.addedNodes.forEach(trNode);
+  }).observe(document.documentElement, { childList: true, subtree: true });
+}

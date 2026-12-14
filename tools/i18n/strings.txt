@@ -1063,3 +1063,207 @@ United States
 Part material
 The wide side stands upright (in a sketch on an upright plane, it lies in that plane). Rotate Profile by 90° turns it, for wall studs for example.
 Timber Works
+Drag a lamp in the view to move it (Shift+drag: nearer or farther along its beam); drag its ring onto the part to aim it. They light renders and the realistic view only.
+Start by selecting a plane (e.g. <b>Top Plane</b>) and clicking <b>Sketch</b>, or open <b>File ▸ Open Sample Part</b>.
+Wheel: zoom · drag: pan · double-click: fit · click a line to select it (Ctrl / Shift: add) · Shift+drag: box select · Del: delete · Ctrl+Z: undo
+How flat patterns are written to DXF. Each export shows a preview where these can be changed for that file too.
+The side shown in Flatten, exported to DXF and drawn in flat pattern drawing views; bend lines and notes follow it.
+Updating preview…
+Select two or more section profiles in the canvas.
+Select one or more profiles in the canvas, or select a whole sketch in the tree.
+Set the parameters. The model previews live. Click ✔ to accept.
+Tip: type an equation name or expression (e.g. <code>thickness*2</code>) into any value field. Arrow keys step numbers.
+Patterns and mirrors repeat the selected boss or cut feature.
+Click entities to add or remove them. Copies stay linked; edit the original geometry to change their shape.
+Choose one sketch to pick overlapping entities unambiguously. Source geometry is gray; projected entities are purple. Other source sketches are temporarily hidden; their saved visibility is preserved. Only clicked entities are projected.
+Inside/outside applies to closed contours; for open chains these mean left/right along the chain. Both sides uses this distance on each side.
+Spline offsets are fitted within 0.001 mm. Reduce the distance if an offset folds or collapses.
+Linked pattern copies: edit the original geometry or choose Edit Pattern above.
+No relations apply to this combination. Ctrl+click to select more entities (e.g. two lines, a point and a line, or two points and a centerline for Symmetric).
+A larger weight pulls the curve closer to this control point, a smaller one lets it go farther (1 is plain). With three control points at the corners of a square, degree 2 and weight 0.7071 (½√2) on the middle one, the curve is a quarter circle (to within 0.00001 mm).
+A closed spline (it runs back to its first point).
+Driven (reference) dimension — it shows a value but does not control geometry.
+Keys: <span class="kbd">L</span> line · <span class="kbd">R</span> rectangle · <span class="kbd">C</span> circle · <span class="kbd">A</span> arc · <span class="kbd">N</span> spline · <span class="kbd">P</span> polygon · <span class="kbd">D</span> dimension · <span class="kbd">T</span> trim · <span class="kbd">Q</span> construction · <span class="kbd">S</span> select · <span class="kbd">Del</span> delete · <span class="kbd">Esc</span> cancel
+Module = pitch diameter ÷ teeth (gears that mesh share it). Larger module = bigger, stronger teeth.
+Set the teeth or the ratio you want: the centre lines (and your dimensions on them) change length to suit.
+Backlash thins the teeth (play between meshing teeth). Clearance shortens the tips and deepens the roots. For FDM printing try 0.1–0.3 mm of each.
+The teeth are turned so neighbouring gears mesh. Extrude the sketch to make the gears (each becomes its own body).
+NACA 4-digit MPXX: M = max camber (% chord), P = its position (tenths of the chord), XX = thickness (% chord). 0 camber = symmetric. Decimals are allowed here.
+NACA 5-digit LPQXX: L × 0.15 = design lift coefficient, P × 5 = max camber position (% chord, 5–25), Q = 1 for a reflexed camber line, XX = thickness (% chord).
+Clark Y: flat-bottomed section, 11.7 % thick as drawn by Clark; other thicknesses scale it about its mean line. The chord runs from the nose to the trailing edge.
+For a blade folded from one sheet: round the nose to the outside radius of its press-brake bend (inside radius + thickness, e.g. R2 + 2.5 = 4.5) and open the trailing edge, then make it with Sheet Metal Extrude, the material inside. The nose is a bend; the surfaces are formed (rolled), with no bend lines. 0: the nose as drawn.
+The airfoil follows its chord line: drag the line's ends, or dimension it, and the airfoil scales with it. Extrude the sketch to make a wing section.
+Drag the text to move it. The height is the height of capital letters. Text inside a closed outline is cut out of it when extruded.
+Select a plane or a flat face of the model on which to create a sketch.
+Hidden items still show while you use them (selected, edited or picked in a feature).
+One direction: each dimension adds to or takes from the gap. Worst case adds up every tolerance; statistical (root sum of squares) is what most assemblies see when the parts vary independently. The share shows which tolerances matter most.
+Optional: pick the lines for the members yourself, in groups. <b>Add Group</b>, then click lines and arcs of sketches or 3D sketches in the view (again to take one out). Each group has its own corners and alignment; where two groups meet, the later one is trimmed to the earlier. With no groups, every line of the Path sketches is a member.
+Enter adds a line; Ctrl+Enter is OK.
+Global variables can be used in any dimension or feature value. Example: <code>width = 120</code>, then set a depth to <code>width/4</code>.
+Pick references in the canvas or tree. Choose a slot to replace it. Relations constrain the resulting geometry; incomplete or conflicting definitions cannot be accepted. An alternative solution is offered when the relations define two distinct results.
+For each mate, pick an entity on a moving body and one on fixed geometry: a face, edge or vertex of another body, or a plane, axis or point (in the view or the tree).
+No problems found: every flange is at least 3 × t past its bend and no hole is within 2t + R of a bend.
+Rules of thumb for press-brake bending: a flange needs about 3 × t of straight past the bend to sit on the V-die; a hole closer than 2t + R to a bend is pulled out of shape. Check them against your tooling.
+Type the coordinates (mm, from the origin), add a point a step along an axis from the last one, or click a vertex of the model to add a point there.
+Chain selection follows connected boundary edges on the clicked body and stops at branches. Turn it off to pick individual edges. Existing edge continuity settings are preserved.
+Instead of a sketch or curve, the path can be model edges joined end to end into one chain (it starts at the end in the profile’s plane).
+Model edges join end to end into open or closed chains (without branches); they are extruded or revolved with the contours.
+This size is from retailers’ and reviewers’ listings, not the maker’s own page: check it against your printer’s specifications.
+Choosing a printer here makes a copy of this profile with its bed, used for this part.
+Ranked by support needed, then by how much sits on the bed, then by height.
+Bodies with their own material (set in Body Properties) keep it; all other bodies use this material.
+Click Set, then press the keys (for example Ctrl+Shift+F, G or F6). Esc, Enter, Tab and Backspace stay as they are.
+None yet. Set a drawing up the way you like it (sheet, title block, notes), then File ▸ Save as Template… adds it here.
+Material <not specified>
+Edit Material…
+When you exit the sketch, {0} continues with it.
+the feature
+Cancel (Esc)
+Edit Sketch in the manual (F1)
+Select one or more sketch profiles
+Select profiles in canvas
+Chain selection
+Click inside closed regions or select contours, or click a flat face of the model. Click again to remove a profile. Profiles must be coplanar; open contours enable Thin Feature. Turn off canvas profile selection to pick end references or bodies.
+No profiles selected
+Other sources (whole sketch / curve)
++ Add source…
+Start from
+Profile plane
+Offset from profile
+Plane / planar face
+Two sides
+Operation
+Join
+New body
+Intersect
+Second Side
+Second side (its own end condition)
+Draft angle
+Tip: type an equation name or expression (e.g.
+) into any value field. Arrow keys step numbers.
+OK (Enter)
+OK and start another (Shift+Enter)
+Saved settings of this tool
+Select one or more revolution profiles
+Select closed profiles or flat faces of the model, or enable Thin Feature for open contours. Select the revolution axis separately (for a model face: a reference axis, a model edge or face, or a sketch line).
+Select axis in canvas
+Project axis into profile plane
+Revolution
+Extent
+Full (360°)
+Symmetric
+Select a sketch
+Profile, Path and Guide
+Sketch profile
+Select Profile in canvas
+Choose a region or contour. Surface profiles may be open; solid open profiles use Thin Feature.
+— select a source —
+Select Path in canvas
+Select Guide (optional) in canvas
+— no guide —
+Perpendicular to path
+Parallel to initial profile
+Square to faces it runs on
+Twist angle
+Total rotation distributed by distance along the path (evenly, or slowly at both ends). Positive angles follow the right-hand rule along the path. Twist requires an open, tangent-continuous path; zero keeps the usual sweep.
+End scale
+The path is a sketch (one chain of lines and arcs) or a helix. A sketch profile should sit at the start of the path, across it. For a spring: a helix path and a circular profile.
+Path from Model Edges
+Select model edges
+Click edges on the model to add or remove them. The preview shows material removed in
+red
+and added in
+yellow
+No edges selected
+Clear
+Select at least two profiles (in order)
+Pick closed sketch regions or flat model faces, including split faces. Each selection adds one section. Guides must meet every section boundary.
+Profile Correspondence
+Edit profile connectors
+Start Condition
+Constraint
+Free
+Normal to profile
+Tangent to adjacent faces (G1)
+Curvature to adjacent faces (G2)
+Guide Curves
+Select guides in canvas
+Pick guide curves or connected chains, including construction curves. Turn off Chain selection to choose one rail from an outline. Guides must meet every section; G1/G2 endpoint conditions require Adaptive approximation.
+No guides selected
+Through the profiles
+Curvature-continuous (C2)
+Tangent-continuous (C1)
+Smooth the surface (evens out its bends)
+Select edges on the model
+Full round
+Size by
+Radius
+Chord width
+Round (tangent, G1)
+Curvature continuous (G2)
+Setback at corners
+Where three or more fillets meet: 0 keeps the usual corner; a distance blends the corner smoothly from that far out (a little more than the radius).
+Add a face’s edges
+. An edge can have a size of its own (leave it blank for the feature’s).
+Vertex (cut off a corner)
+Click the faces to remove (open the shell there). With none, the body is hollowed: a closed void inside.
+No faces selected
+Walls of Their Own Thickness
+Select walls in canvas
+Select walls in canvas, then click flat faces of the body: each gets a thickness of its own (more than the shell’s).
+None (every wall the same)
+Counterdrill
+Slot
+Sizes for the screw: clearance hole by ISO 273, counterbore for socket head cap screws (ISO 4762), countersink for countersunk screws (ISO 10642, 90°).
+Up To Next
+Drill point
+Drill point angle
+Click points on a face for the holes (flat or curved: a curved face is drilled square to it there), then type each one’s distances from the face’s left and bottom edges; or select a sketch on the face with points or circles: each point / circle centre gets a hole.
+Sketch or 3D sketch (points / circle centres)
+— select a sketch —
+Empty: pick a tool (Line, Rectangle, Circle…) and draw
+Fully Defined
+Over Defined
+Under Defined — {0} degrees of freedom
+{0} curves, {1} relations, {2} dimensions
+Select entities to add relations (Ctrl+click for several). Blue geometry is under defined; {0} is fully defined. Centerlines only need to be positioned.
+white
+black
+Turn the sketch axes 90° counter-clockwise
+Turn the sketch axes 90° clockwise
+Rotate 90°
+Turns which way is horizontal and vertical in this sketch about its normal (now {0}°). The geometry stays where it is.
+Look at the sketch from the other side of its plane
+Flip Side
+Seen from the front of the plane. The sketch always opens this way; flipping only changes the view, not the sketch or the model.
+Seen from the back of the plane. The sketch always opens this way; flipping only changes the view, not the sketch or the model.
+Show dimensions
+Show relations
+Automatic relations while sketching
+Scale the sketch with its first dimension
+Your changes to {0}
+{0} can't be applied as it is: {1}
+Apply {0} first, or discard it?
+Apply your changes first, or discard them?
+{0} is still open
+Discard {0}
+Discard the changes
+Discard
+Keep editing
+{0} can't be added
+{0} can't be changed this way
+It is not added to the feature tree while it fails. Change its settings (the panel stays open), or click ✕ to cancel it.
+Your change is not kept while it fails. Change its settings (the panel stays open), or click ✕ to cancel the edit and keep the feature as it was.
+Close {0}
+Drawing
+Save the changes to {0} before closing it?
+This part has unsaved changes:
+These parts have unsaved changes:
+Save them before closing RazorCAD?
+Don't Save
+Save and Close
+Save All and Close
+{0} has no curves, so the feature cannot be made from it.
+{0} has open boundaries (the profile is not closed), so the feature cannot be made from it.
+Continue editing the sketch, or ignore this: the feature is cancelled and the sketch is kept, so you can edit it at any time.
+Continue editing the sketch

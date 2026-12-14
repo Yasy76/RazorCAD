@@ -25,6 +25,7 @@ import { ductSpec, ductPatterns, patternEnts } from './ducts.js';
 import { formboard } from './routing.js';
 import { parsePoints, thinPoints, encodePoints, decodePoints } from './points.js';
 import { CLAUDE_MODELS, RAZORCAD_GUIDE, describePart, parseReply, applyPlan } from './claudespec.js';
+import { t as i18nT } from './i18n.js';
 import { DrawingEditor } from './drawingeditor.js';
 import { AssemblyEditor, isAssembly, newAssembly } from './assembly.js';
 import { ExplodeTool, explodeOffsets, explodePath, offsetMesh, drawExplodeLines, animateExplode, newExplodeId } from './explode.js';
@@ -2553,7 +2554,7 @@ class App {
     if (this.mode === 'sketch3d') this.exitSketch3D(true);
     if (this.pm) this.cancelPM();
     if (this.dirty && (this.doc.features.length || this.filePath)) {
-      const choice = await this.ui.choose('Close Part', 'part', `<p>Save the changes to <b>${this.doc.name.replace(/[<>&]/g, '')}</b> before closing it?</p>`,
+      const choice = await this.ui.choose('Close Part', 'part', `<p>${i18nT('Save the changes to {0} before closing it?').replace('{0}', () => '<b>' + this.doc.name.replace(/[<>&]/g, '') + '</b>')}</p>`,
         [['save', 'Save', true], ['discard', 'Don\'t Save'], ['cancel', 'Cancel']]);
       if (!choice || choice === 'cancel') return false;
       if (choice === 'save') { await this.saveFile(); if (this.dirty) return false; }
@@ -2705,7 +2706,7 @@ class App {
   async closeDrawingTab(i) {
     const ed = this.drawing;
     if (ed.dirty) {
-      const choice = await this.ui.choose(`Close ${ed.kindLabel || 'Drawing'}`, ed.tabIcon || 'drawing', `<p>Save the changes to <b>${ed.name.replace(/[<>&]/g, '')}</b> before closing it?</p>`,
+      const choice = await this.ui.choose(i18nT('Close {0}').replace('{0}', () => i18nT(ed.kindLabel || 'Drawing')), ed.tabIcon || 'drawing', `<p>${i18nT('Save the changes to {0} before closing it?').replace('{0}', () => '<b>' + ed.name.replace(/[<>&]/g, '') + '</b>')}</p>`,
         [['save', 'Save', true], ['discard', 'Don\'t Save'], ['cancel', 'Cancel']]);
       if (!choice || choice === 'cancel') return false;
       if (choice === 'save' && !(await ed.save())) return false;
@@ -2758,7 +2759,7 @@ class App {
     if (!dirty.length) { platform.closeApp(); return; }
     const list = dirty.map(({ t }) => `<li><b>${(t.kind === 'drawing' ? t.drawing.name : t.doc.name).replace(/[<>&]/g, '')}</b>${(t.kind === 'drawing' ? t.drawing.filePath : t.filePath) ? '' : ' <span class="pm-hint">(never saved)</span>'}</li>`).join('');
     const choice = await this.ui.choose('Unsaved Changes', 'save',
-      `<p>${dirty.length === 1 ? 'This part has' : 'These parts have'} unsaved changes:</p><ul style="margin:6px 0 10px 18px;padding:0">${list}</ul><p class="pm-hint">Save them before closing RazorCAD?</p>`,
+      `<p>${i18nT(dirty.length === 1 ? 'This part has unsaved changes:' : 'These parts have unsaved changes:')}</p><ul style="margin:6px 0 10px 18px;padding:0">${list}</ul><p class="pm-hint">${i18nT('Save them before closing RazorCAD?')}</p>`,
       [['save', dirty.length === 1 ? 'Save and Close' : 'Save All and Close', true], ['discard', 'Close Without Saving'], ['cancel', 'Cancel']]);
     if (choice === 'discard') { platform.closeApp(); return; }
     if (choice !== 'save') { platform.closeCancel(); return; }
@@ -5195,7 +5196,7 @@ class App {
     const needsClosed = pf.type === 'revolve' || pf.type === 'surfPlanar';
     if (empty || (needsClosed && S.isOpenSketch(sk))) {
       const choice = await this.ui.choose('Open Sketch', 'sketch',
-        `<p><b>${sk.name.replace(/[<>&]/g, '')}</b> ${empty ? 'has no curves' : 'has open boundaries (the profile is not closed)'}, so the ${label} can't be made from it.</p><p class="pm-hint">Continue editing the sketch, or ignore this: the ${label} is cancelled and the sketch is kept, so you can edit it at any time.</p>`,
+        `<p>${i18nT(empty ? '{0} has no curves, so the feature cannot be made from it.' : '{0} has open boundaries (the profile is not closed), so the feature cannot be made from it.').replace('{0}', () => '<b>' + sk.name.replace(/[<>&]/g, '') + '</b>')}</p><p class="pm-hint">${i18nT('Continue editing the sketch, or ignore this: the feature is cancelled and the sketch is kept, so you can edit it at any time.')}</p>`,
         [['edit', 'Continue editing the sketch', true], ['ignore', 'Ignore']]);
       if (choice === 'edit') { this.pendingFeature = pf; this.editSketch(sk.id); }
       else this.status(`${label} cancelled; ${sk.name} was kept.`);
@@ -5591,11 +5592,11 @@ class App {
     if (this.pm !== pm) return true;
     const error = this.isSuppressed(f) ? null : this.result.errors.get(f.id);
     if (!touched && (error || !pm.isNew)) { this.cancelPM(); return true; }
-    const what = pm.isNew ? f.name : `Your changes to ${f.name}`;
+    const what = pm.isNew ? f.name : i18nT('Your changes to {0}').replace('{0}', () => f.name);
     const msg = document.createElement('p');
-    msg.textContent = error ? `${what} can't be applied as it is: ${error}` : `Apply ${pm.isNew ? f.name : 'your changes'} first, or discard ${pm.isNew ? 'it' : 'them'}?`;
-    const choice = await this.ui.choose(`${f.name} is still open`, error ? 'error' : M.TYPE_INFO[f.type]?.icon || 'body', msg,
-      error ? [['discard', pm.isNew ? `Discard ${f.name}` : 'Discard the changes'], ['keep', 'Keep editing', true]] : [['apply', 'Apply', true], ['discard', 'Discard'], ['keep', 'Keep editing']]);
+    msg.textContent = error ? i18nT("{0} can't be applied as it is: {1}").replace('{0}', () => what).replace('{1}', () => error) : pm.isNew ? i18nT('Apply {0} first, or discard it?').replace('{0}', () => f.name) : i18nT('Apply your changes first, or discard them?');
+    const choice = await this.ui.choose(i18nT('{0} is still open').replace('{0}', () => f.name), error ? 'error' : M.TYPE_INFO[f.type]?.icon || 'body', msg,
+      error ? [['discard', pm.isNew ? i18nT('Discard {0}').replace('{0}', () => f.name) : 'Discard the changes'], ['keep', 'Keep editing', true]] : [['apply', 'Apply', true], ['discard', 'Discard'], ['keep', 'Keep editing']]);
     if (this.pm !== pm) return true;
     if (choice === 'apply') { await this.okPM(); return this.pm !== pm; }
     if (choice === 'discard') { this.cancelPM(); return true; }
@@ -5604,15 +5605,15 @@ class App {
 
   // ✔ on a feature that fails: why, and what to do (it stays open; nothing is added to the tree)
   refuseFeature(pm, error) {
-    const f = pm.feature, what = pm.isNew ? `${f.name} can't be added` : `${f.name} can't be changed this way`;
+    const f = pm.feature, what = i18nT(pm.isNew ? "{0} can't be added" : "{0} can't be changed this way").replace('{0}', () => f.name);
     breadcrumb(`Refused: ${f.name}: ${error}`);
     const box = document.createElement('div');
     box.dataset.featureRefused = f.id;
     const p1 = document.createElement('p'), p2 = document.createElement('p');
     p1.textContent = error;
     p2.textContent = pm.isNew
-      ? 'It is not added to the feature tree while it fails. Change its settings (the panel stays open), or click ✕ to cancel it.'
-      : 'Your change is not kept while it fails. Change its settings (the panel stays open), or click ✕ to cancel the edit and keep the feature as it was.';
+      ? i18nT('It is not added to the feature tree while it fails. Change its settings (the panel stays open), or click ✕ to cancel it.')
+      : i18nT('Your change is not kept while it fails. Change its settings (the panel stays open), or click ✕ to cancel the edit and keep the feature as it was.');
     box.append(p1, p2);
     this.ui.modal(what, 'error', box, [{ label: 'Keep editing', primary: true }]);
     this.ui.renderPM();
