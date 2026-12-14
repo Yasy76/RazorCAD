@@ -4657,9 +4657,9 @@ export class UI {
     }
     const missed = !err && this.app.result?.previewOf === f.id && this.app.result?.preview?.missed;
     msg.className = 'pm-msg pm-status' + (err && !this.app.waitingFor(f) ? ' err' : missed ? ' warn' : '');
-    msg.textContent = err || (missed
-      ? '⚠ This cut does not remove any material. Check the profile (which loops are closed), the direction and the end condition.'
-      : 'Preview updated. Click ✔ to accept.');
+    msg.textContent = (err && tr(err)) || (missed
+      ? tr('⚠ This cut does not remove any material. Check the profile (which loops are closed), the direction and the end condition.')
+      : tr('Preview updated. Click ✔ to accept.'));
   }
 
   pmHeader(root, iconName, title, { ok = true, cancel = true, next = false } = {}) {
@@ -4965,7 +4965,7 @@ export class UI {
     const waitingForProfiles = ['loft', 'surfLoft'].includes(f.type) && (f.profiles || []).length < 2;
     if (waitingForProfiles) root.appendChild(el('div', { class: 'pm-msg' }, 'Select two or more section profiles in the canvas.'));
     else if (f.type === 'extrude' && !f.profiles.length) root.appendChild(el('div', { class: 'pm-msg' }, 'Select one or more profiles in the canvas, or select a whole sketch in the tree.'));
-    else if (err && !waitingForRefs) root.appendChild(el('div', { class: 'pm-msg pm-status' + (a.waitingFor(f) ? '' : ' err') }, esc(err)));
+    else if (err && !waitingForRefs) root.appendChild(el('div', { class: 'pm-msg pm-status' + (a.waitingFor(f) ? '' : ' err') }, esc(tr(err))));
     else if (pm.isNew && !waitingForRefs) root.appendChild(el('div', { class: 'pm-msg pm-status' }, 'Set the parameters. The model previews live. Click ✔ to accept.'));
 
     const note = a.result?.notes?.get(f.id);
@@ -5368,7 +5368,7 @@ export class UI {
         g.appendChild(row);
       }
     }
-    if (sk.tool !== 'select') root.appendChild(el('div', { class: 'pm-msg' }, `<b>${esc(SKETCH_TOOLS[sk.tool].label)}:</b> ${esc(SKETCH_TOOLS[sk.tool].hint)}`));
+    if (sk.tool !== 'select') root.appendChild(el('div', { class: 'pm-msg' }, `<b>${esc(tr(SKETCH_TOOLS[sk.tool].label))}:</b> ${esc(tr(SKETCH_TOOLS[sk.tool].hint))}`));
     if (['line', 'midline', 'rect', 'crect', 'circle', 'arc', 'arc3', 'tarc', 'ellipse', 'spline', 'cspline', 'polygon', 'slot', 'cslot', 'oslot', 'arcslot', 'arcslot3'].includes(sk.tool)) {
       const g = this.pmGroup(root, 'Creation Options', 'sk:creation');
       const cb = el('input', { type: 'checkbox', 'data-construction-mode': '' }); cb.checked = sk.constructionMode;

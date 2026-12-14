@@ -1267,3 +1267,248 @@
 1267|{0} a des contours ouverts (profil non fermé) : la fonction ne peut pas être créée.
 1268|Continuez l’esquisse, ou ignorez : la fonction est annulée et l’esquisse conservée, modifiable à tout moment.
 1269|Continuer l’esquisse
+1270|Réglages
+1271|Plus tard
+1272|Mettre à jour
+1273|Retirer
+1274|Recharger
+1275|Titre
+1276|Date
+1277|Société
+1278|Masse
+1279|Finition
+1280|Arc
+1281|Régulièrement le long de la trajectoire
+1282|Progressif au début et à la fin
+1283|Faces (chacune entraîne la fonction qui l’a créée)
+1284|Corps (copiés en entier)
+1285|Une distance
+1286|Orientation : conserver la taille du profil
+1287|Taille de section : garder la courbe guide sur le contour
+1288|Taille de section : suivre la courbe guide
+1289|Approximation adaptative
+1290|Selon la normale de la première face
+1291|À une distance du début
+1292|Entre chaque paire
+1293|Du premier au dernier
+1294|Du début à la fin de chaque arête
+1295|Aux sommets et en des points des arêtes
+1296|Plan du contour
+1297|Décalé des contours
+1298|Contour d’esquisse (ouvert ou fermé)
+1299|Laisser le trou (le solide devient un corps surfacique)
+1300|Réparer : les faces voisines se prolongent pour combler (exact)
+1301|Supprimer (retour à l’arête vive)
+1302|Redimensionner (nouveau congé ou chanfrein)
+1303|Automatique
+1304|Intersection
+1305|Géométrie de référence
+1306|Simple
+1307|Taraudé
+1308|Lamage (vis à tête cylindrique)
+1309|Rondelles
+1310|Personnalisé…
+1311|Choisir le côté
+1312|Intérieur / gauche
+1313|Extérieur / droite
+1314|Supprimer / redimensionner un congé
+1315|Fonction de bibliothèque
+1316|Répétition pilotée par table
+1317|Forme libre
+1318|Surface ajustée à des points
+1319|Courbe par équation
+1320|Image d’esquisse
+1321|Éclater le bloc
+1322|Plans de référence
+1323|Esquisses
+1324|Lignes de construction (de toutes les esquisses, même masquées)
+1325|Axes
+1326|Corps surfaciques
+1327|Points d’esquisse
+1328|Milieux des arêtes
+1329|Centres des cercles et des arcs
+1330|Pièce entière
+1331|Largeur
+1332|Paroi
+1333|Aile
+1334|Angle °
+1335|Balayage °
+1336|Fraction (0–1)
+1337|Distance le long de la courbe
+1338|Mi-longueur d’arc
+1339|Depuis la gauche
+1340|Depuis le bas
+1341|Millimètres (mm)
+1342|Pouces (in)
+1343|Mètres (m)
+1344|Y vers le haut (dessus XZ, face XY)
+1345|Z vers le haut (dessus XY, face XZ)
+1346|Petit
+1347|Moyen
+1348|Grand
+1349|Développé (tous les outils)
+1350|Groupé (menus déroulants)
+1351|Orthographique
+1352|Perspective
+1353|Bouton central : rotation (Ctrl : déplacement, Maj : zoom)
+1354|Lent
+1355|Rapide
+1356|Binaire (plus léger)
+1357|ASCII (texte)
+1358|Grossier (petits fichiers)
+1359|Fin (courbes lisses, gros fichiers)
+1360|Enregistrer (Ctrl+S)
+1361|Reconstruire (Ctrl+B)
+1362|Rechercher une commande (Ctrl+K ou /)
+1363|Exporter…
+1364|Exporter en STEP…
+1365|Personnaliser…
+1366|Modifier…
+1367|Enregistrer en PNG…
+1368|Tout enregistrer et mettre à jour
+1369|Laisser supprimé
+1370|Laisser tel quel
+1371|Ouvrir comme assemblage
+1372|Ouvrir dans une nouvelle pièce
+1373|Récupérer la sauvegarde automatique
+1374|Comparer
+1375|Comparer avec
+1376|Sa dernière version enregistrée
+1377|Un autre fichier pièce…
+1378|Révisions
+1379|Nouvelle révision…
+1380|Tôle de base
+1381|Surface frontière
+1382|Coin cassé
+1383|Couche de pontage
+1384|Câble
+1385|Coin fermé
+1386|Courbe composite
+1387|Conversion en tôlerie
+1388|Conversion en volume
+1389|Noyau et empreinte
+1390|Grugeage de coin
+1391|Pli croisé
+1392|Simplification
+1393|Suppression de face
+1394|Raccord de gaine
+1395|Tôle pliée sur arête
+1396|Modification de congé
+1397|Bride d’extrémité
+1398|Gravure
+1399|Chanfrein de première couche
+1400|Jeu d’ajustement
+1401|Surface ajustée
+1402|Importé
+1403|Logement d’insert
+1404|Lèvre et rainure
+1405|Pli lissé
+1406|Surface moyenne
+1407|Tôle à onglet
+1408|Bossage de fixation
+1409|Déplacer le corps
+1410|Logement d’écrou
+1411|Tuyauterie
+1412|Nuage de points
+1413|Charnière imprimée en place
+1414|Perçage imprimable
+1415|Surplombs imprimables
+1416|Courbe projetée
+1417|Pièce de grugeage
+1418|Réparation de maillage
+1419|Remplacement de face
+1420|Déchirure
+1421|Surface réglée
+1422|Canal d’injection
+1423|Extrusion de tôle
+1424|Trou de vis pour plastique
+1425|Tiroir
+1426|Pli esquissé
+1427|Crochet d’encliquetage
+1428|Découpe pour impression
+1429|Surface copiée
+1430|Surface supprimée
+1431|Surface prolongée
+1432|Surface extrudée
+1433|Surface remplie
+1434|Surface mise à plat
+1435|Surface cousue
+1436|Surface lissée
+1437|Surface décalée
+1438|Surface plane
+1439|Surface de révolution
+1440|Surface balayée
+1441|Surface ajustée aux limites
+1442|Languette et fente
+1443|Filetage enlevé
+1444|Filetage ajouté
+1445|Transition
+1446|Surface restaurée
+1447|Aération
+1448|Enroulement
+1449|Cliquez des points sur une face pour les perçages, ou sélectionnez une esquisse de la face contenant des points (ou des cercles)
+1450|Cliquez des points sur une face pour les placer, ou sélectionnez une esquisse de la face contenant des points (ou des cercles)
+1451|Aperçu mis à jour. Cliquez sur ✔ pour valider.
+1452|⚠ Cet enlèvement ne retire aucune matière. Vérifiez le profil (contours fermés), la direction et la condition de fin.
+1453|Cliquez pour sélectionner, Ctrl+clic pour ajouter à la sélection, faites glisser des points ou des lignes pour les déplacer. Les arêtes et sommets du modèle sont aussi sélectionnables (par ex. une arête de perçage et un cercle pour Concentrique ou Égal). Les entités sélectionnées proposent Ajouter des relations dans le panneau des propriétés.
+1454|Cliquez une ligne, un cercle, un arc ou deux entités, puis cliquez à l’endroit où placer la cote. Déplacez la souris pour passer d’horizontale à verticale ou alignée. Les arêtes et sommets du modèle et les autres esquisses peuvent aussi servir de références.
+1455|Cliquez pour placer des points. Les relations horizontale, verticale et coïncidente sont ajoutées automatiquement. Double-clic, Entrée ou Échap termine la chaîne.
+1456|Ligne par le milieu
+1457|Cliquez le milieu, puis une extrémité. L’autre extrémité est symétrique par rapport au milieu, et une relation Milieu la garde centrée.
+1458|Spline par points
+1459|Cliquez les points par lesquels passe la spline ; Entrée ou double-clic la termine. Faites glisser ses poignées de tangence pour changer la direction et la tension. Leurs lignes de construction peuvent être cotées ou contraintes. Cliquez le premier point pour fermer la spline.
+1460|Spline par points de contrôle
+1461|Cliquez pour placer les points de contrôle qui dessinent la courbe (elle commence et finit sur le premier et le dernier, et passe près des autres). Double-clic, Entrée ou Échap la termine ; cliquez à nouveau le premier point pour la fermer (sans raccord visible). Ensuite, déplacez les points de contrôle, cotez et contraignez le polygone de contrôle en pointillés, et réglez le degré, les poids et les points dans le panneau.
+1462|Cliquez deux points pour tracer un axe de construction (axe de symétrie ou de révolution).
+1463|Cliquez ou faites glisser d’un coin jusqu’au coin opposé.
+1464|Cliquez le centre, puis un coin.
+1465|Cliquez le centre, puis un point du cercle.
+1466|Cliquez le centre, puis le point de départ, puis le point d’arrivée (le sens suit la souris).
+1467|Cliquez le point de départ, puis le point d’arrivée, puis un troisième point par lequel passe l’arc.
+1468|Cliquez l’extrémité d’une ligne ou d’un arc, puis l’endroit où l’arc doit finir : il part tangent à cette ligne ou à cet arc (une relation Tangent le maintient).
+1469|Cliquez le centre, puis l’extrémité du grand axe, puis fixez le petit rayon. Ajustez-la pour obtenir un arc elliptique. Une cote posée dessus fixe le petit rayon (ou, près du grand axe, le grand rayon).
+1470|Cliquez pour placer un point d’esquisse (position de perçage ou référence). Il s’accroche comme l’outil Ligne.
+1471|Cliquez le centre du premier arc, celui du second, puis fixez la largeur.
+1472|Rainure à point central
+1473|Cliquez le milieu de la rainure, le centre d’un arc d’extrémité, puis fixez la largeur.
+1474|Rainure hors tout
+1475|Cliquez les deux extrémités les plus éloignées selon l’axe de la rainure, puis fixez la largeur. La longueur totale doit dépasser la largeur.
+1476|Rainure en arc à point central
+1477|Cliquez le centre de l’arc, le centre de départ, la direction de fin, puis fixez la largeur. Tournez autour du centre pour choisir le sens de l’arc.
+1478|Rainure en arc par 3 points
+1479|Cliquez les centres de départ et de fin, un troisième point sur l’arc moyen, puis fixez la largeur.
+1480|Cliquez le centre, puis un sommet. Réglez le nombre de côtés dans le panneau des propriétés.
+1481|Ajustement dynamique : survolez un segment (il devient rouge) et cliquez pour le supprimer jusqu’aux intersections les plus proches.
+1482|Cliquez une ligne ou un arc près de l’extrémité à prolonger : il se prolonge jusqu’à la première entité rencontrée (et y reste lié).
+1483|Cliquez une ligne ou un arc à l’endroit où le couper en deux morceaux joints.
+1484|Cliquez à l’emplacement du bloc (son centre). Cliquez encore pour d’autres copies ; Échap termine.
+1485|Cliquez une ligne, un arc, un cercle ou une spline, choisissez la distance et le sens, puis cliquez pour créer le décalage. Sélectionnez une entité ou sa chaîne ; Des deux côtés partage une seule cote modifiable. Le décalage lié conserve la relation paramétrique.
+1486|Cliquez des courbes d’esquisses précédentes pour les intersecter avec ce plan d’esquisse, ou cliquez une section du modèle. Les références restent liées. Échap quitte.
+1487|Cliquez des arêtes, des sommets du modèle ou des entités d’autres esquisses pour les projeter dans cette esquisse. La géométrie projetée reste liée et suit sa source.
+1488|Cliquez à l’endroit où le texte doit commencer. Saisissez-le et choisissez police, hauteur, gras et italique dans le panneau des propriétés. Le texte crée des contours fermés pour les extrusions, les enlèvements de matière (et l’enroulement).
+1489|Réglez le rayon dans le panneau des propriétés, puis cliquez un coin où se rejoignent deux lignes, une ligne et un arc, ou deux arcs. Ils sont ajustés et raccordés par un arc tangent.
+1490|Réglez la distance dans le panneau des propriétés, puis cliquez un coin où deux lignes se rejoignent. Le coin est coupé par une droite à cette distance sur les deux lignes.
+1491|Esquisse (2D ou 3D) contenant un cercle
+1492|L’espacement augmente de
+1493|Symétrique (autant dans l’autre sens)
+1494|Répéter la fonction seule (pas la première rangée)
+1495|L’angle augmente de
+1496|Symétrique (autant en tournant dans l’autre sens)
+1497|Couronnes (en s’éloignant de l’axe)
+1498|Espacement des couronnes
+1499|Type de rectangle
+1500|Options de création
+1501|Géométrie de construction
+1502|L’esquisse doit contenir un cercle : son centre et son diamètre fixent l’axe et la taille de l’hélice
+1503|L’esquisse 3D doit contenir un cercle : son centre et son diamètre fixent l’axe et la taille de l’hélice
+1504|Le cercle fixe l’axe (la normale à l’esquisse), le centre et le diamètre.
+1505|Cliquez la face cylindrique à fileter (alésage ou arbre)
+1506|Cliquez un alésage ou un arbre (face cylindrique) sur le modèle
+1507|Cliquez un alésage (filetage intérieur) ou un arbre (filetage extérieur). Le filetage commence à l’extrémité la plus proche du clic.
+1508|Cliquez un alésage (filetage intérieur) ou un arbre (filetage extérieur). Le filetage est affiché et annoté sur les mises en plan mais non modélisé : il ne ralentit pas la reconstruction. Il commence à l’extrémité la plus proche du clic.
+1509|Pas (vide = standard)
+1510|Autres fonctions
+1511|+ Ajouter une fonction…
+1512|Un clic sur le modèle sélectionne
+1513|Cliquez des faces des fonctions à répéter (paroi d’un perçage, dessus d’un bossage…) : chacune entraîne la fonction qui l’a créée.
+1514|Aucune face sélectionnée

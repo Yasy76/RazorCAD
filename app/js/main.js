@@ -27,6 +27,7 @@ import { parsePoints, thinPoints, encodePoints, decodePoints } from './points.js
 import { CLAUDE_MODELS, RAZORCAD_GUIDE, describePart, parseReply, applyPlan } from './claudespec.js';
 import { t as i18nT } from './i18n.js';
 import { DrawingEditor } from './drawingeditor.js';
+M.setNameTranslator(i18nT);
 import { AssemblyEditor, isAssembly, newAssembly } from './assembly.js';
 import { ExplodeTool, explodeOffsets, explodePath, offsetMesh, drawExplodeLines, animateExplode, newExplodeId } from './explode.js';
 import { hashText, packResult, unpackResult } from './modelcache.js';

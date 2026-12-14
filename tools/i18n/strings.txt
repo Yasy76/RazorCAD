@@ -1267,3 +1267,248 @@ Save All and Close
 {0} has open boundaries (the profile is not closed), so the feature cannot be made from it.
 Continue editing the sketch, or ignore this: the feature is cancelled and the sketch is kept, so you can edit it at any time.
 Continue editing the sketch
+Settings
+Later
+Update
+Remove
+Reload
+Title
+Date
+Company
+Mass
+Finish
+Arc
+Evenly along the path
+Eased in and out
+Faces (each brings the feature that made it)
+Bodies (copied whole)
+A distance
+Orientation — keep profile size
+Section size — keep guide on boundary
+Section size — follow the guide
+Adaptive approximation
+Along the first face’s normal
+At a distance from the start
+Between each two
+From the first to the last
+From the start to the end of each edge
+At vertices and points along edges
+Contour plane
+Offset from the contours
+Sketch contour (open or closed)
+Leave the hole (a solid becomes a surface body)
+Heal: the faces round them grow to close the gap (exact)
+Delete (back to a sharp edge)
+Resize (round or chamfer it again)
+Automatic
+Intersection
+Reference geometry
+Simple
+Tapped
+Counterbore (cap screw)
+Washers
+Custom…
+Pick side
+Inside / left
+Outside / right
+Delete / Resize Fillet
+Library Feature
+Table Driven Pattern
+Freeform
+Fit Surface to Points
+Equation Curve
+Sketch Picture
+Explode Block
+Reference planes
+Sketches
+Construction lines (of every sketch, even hidden)
+Axes
+Surface bodies
+Sketch points
+Midpoints of edges
+Centres of circles and arcs
+Whole part
+Width
+Wall
+Leg
+Angle °
+Sweep °
+Fraction (0–1)
+Distance along curve
+Half arc length
+From left
+From bottom
+Millimetres (mm)
+Inches (in)
+Metres (m)
+Y up (Top plane XZ, Front XY)
+Z up (Top plane XY, Front XZ)
+Small
+Medium
+Large
+Expanded (all tools)
+Grouped (flyout menus)
+Orthographic
+Perspective
+Middle rotates (Ctrl pans, Shift zooms)
+Slow
+Fast
+Binary (smaller)
+ASCII (text)
+Coarse (small files)
+Fine (smooth curves, big files)
+Save (Ctrl+S)
+Rebuild (Ctrl+B)
+Search commands (Ctrl+K or /)
+Export…
+Export as STEP…
+Customize…
+Change…
+Save PNG…
+Save All and Update
+Keep it deleted
+Leave it
+Open as an Assembly
+Open in a New Part
+Recover the auto-saved version
+Compare
+Compare With
+Its last saved version
+Another part file…
+Revisions
+New Revision…
+Base-Flange
+Boundary-Surface
+Break-Corner
+Bridging Layer
+Cable
+Closed-Corner
+Composite-Curve
+Convert-to-Sheet-Metal
+Convert-to-Solid
+Core-Cavity
+Corner-Relief
+Cross-Break
+Defeature
+Delete-Face
+Duct Fitting
+Edge-Flange
+Edit-Fillet
+End-Flange
+Etch
+First-Layer Chamfer
+Fit Clearance
+Fitted Surface
+Imported
+Insert Hole
+Lip-Groove
+Lofted-Bend
+Mid-Surface
+Miter-Flange
+Mounting Boss
+Move Body
+Nut Pocket
+Pipe Route
+Point Cloud
+Print-in-Place Hinge
+Printable Hole
+Printable Overhangs
+Projected-Curve
+Relief-Patch
+Repair-Mesh
+Replace-Face
+Rip
+Ruled-Surface
+Runner
+SM-Extrude
+Screw Hole for Plastic
+Side-Core
+Sketched-Bend
+Snap Hook
+Split for Printing
+Surface-Copy
+Surface-Delete
+Surface-Extend
+Surface-Extrude
+Surface-Fill
+Surface-Flatten
+Surface-Knit
+Surface-Loft
+Surface-Offset
+Surface-Plane
+Surface-Revolve
+Surface-Sweep
+Surface-Trim
+Tab-and-Slot
+Thread-Cut
+Thread-Extrude
+Transition
+Untrim-Surface
+Vent
+Wrap
+Click points on a face for the holes, or select a sketch with points (or circles) on the face
+Click points on a face for them, or select a sketch with points (or circles) on the face
+Preview updated. Click ✔ to accept.
+⚠ This cut does not remove any material. Check the profile (which loops are closed), the direction and the end condition.
+Click to select, Ctrl+click to add to the selection, drag points or lines to move them. Model edges and vertices can be selected too (e.g. a hole edge and a circle for Concentric or Equal). Selected entities show Add Relations in the Property panel.
+Click a line, circle, arc, or two entities, then click where to place the dimension. Move the mouse to switch between horizontal, vertical and aligned. Model edges/vertices and other sketches can be used as references too.
+Click to place points. Horizontal/vertical and coincident relations are added automatically. Double-click, Enter or Esc ends the chain.
+Midpoint Line
+Click the midpoint, then an endpoint. The other endpoint is mirrored about the midpoint and a Midpoint constraint keeps it centred.
+Fit Point Spline
+Click the points the spline passes through; Enter or double-click ends it. Drag its tangent handles to change direction and strength. Their construction lines can be dimensioned or constrained. Click the first point to close the spline.
+Control-Point Spline
+Click to place control points: the curve is drawn by them (it starts and ends on the first and last, and passes near the others). Double-click, Enter or Esc ends it; click the first point again to close it (smoothly, with no join). Afterwards drag the control points, constrain and dimension the dashed control polygon, and set the degree, the weights and the control points in the panel.
+Click two points to draw a construction centerline (use it as a symmetry line or revolve axis).
+Click or drag from one corner to the opposite corner.
+Click the center, then a corner.
+Click the center, then a point on the circle.
+Click the center, then the start point, then the end point (direction follows the mouse).
+Click the start point, then the end point, then a third point the arc runs through.
+Click the end of a line or arc, then where the arc should end: it leaves tangent to that line or arc (a Tangent relation keeps it so).
+Click the centre, then the end of the major axis, then set the minor radius. Trim it for an elliptical arc. Dimension on it sets the minor radius (or, nearer the major axis, the major radius).
+Click to place a sketch point (e.g. for hole positions or as a reference). It snaps like the line tool.
+Click the first arc center, the second arc center, then set the width.
+Center Point Slot
+Click the slot midpoint, one end arc centre, then set the width.
+Overall Slot
+Click the two outermost ends along the slot axis, then set the width. The total length must exceed the width.
+Center Point Arc Slot
+Click the arc centre, the start centre, the end direction, then set the width. Move around the centre to choose the arc direction.
+3 Point Arc Slot
+Click the start and end centres, a third point on the centre arc, then set the width.
+Click the center, then a vertex. Set the number of sides in the Property panel.
+Power trim: hover over a segment (it turns red) and click to remove it up to the nearest intersections.
+Click a line or arc near the end to extend: it runs on to the first entity in its way (and stays on it).
+Click a line or arc where it should be split into two joined pieces.
+Click where the block goes (its centre). Click again for more copies; Esc ends.
+Click a line, arc, circle or spline, choose the distance and direction, then click to create the offset. Select one entity or its chain; Both sides shares one editable dimension. Linked offset keeps the parametric relation.
+Click curves of earlier sketches to intersect them with this sketch plane, or click a model section. References remain linked. Esc exits.
+Click model edges, vertices or entities of other sketches to project them into this sketch. Projected geometry stays linked and updates when its source changes.
+Click where the text should start. Type it and choose the font, height, bold and italic in the Property panel. Text makes closed outlines for extruded bosses and cuts (and Wrap).
+Set the radius in the Property panel, then click a corner where two lines, a line and an arc, or two arcs meet. They are trimmed and joined by a tangent arc.
+Set the distance in the Property panel, then click a corner where two lines meet. The corner is cut off by a line at that distance along both lines.
+Sketch or 3D sketch with a circle
+Spacing grows by
+Symmetric (as many again the other way)
+Pattern the feature only (not the first row)
+Angle grows by
+Symmetric (as many again the other way round)
+Rings (out from the axis)
+Ring spacing
+Rectangle type
+Creation Options
+For construction
+The sketch needs a circle: its centre and diameter set the helix axis and size
+The 3D sketch needs a circle: its centre and diameter set the helix axis and size
+The circle sets the axis (the sketch normal), the centre and the diameter.
+Click the cylindrical face to thread (a bore or a shaft)
+Click a bore or a shaft (a cylindrical face) on the model
+Click a bore (internal thread) or a shaft (external thread). The thread starts at the end nearest to where you click.
+Click a bore (internal thread) or a shaft (external thread). The thread is shown and called out on drawings but not modelled, so it costs nothing to rebuild. It starts at the end nearest to where you click.
+Pitch (empty = standard)
+More features
++ Add a feature…
+Clicking the model picks
+Click faces of the features to pattern (a hole's wall, a boss's top…): each brings the feature that made it.
+No faces picked

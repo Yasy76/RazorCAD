@@ -255,9 +255,12 @@ export function newId(doc) {
   return 'f' + doc.nextId++;
 }
 
+let nameTr = (s) => s;
+export function setNameTranslator(fn) { nameTr = fn; }
+
 export function nextName(doc, type, op) {
   const t = TYPE_INFO[type];
-  const base = op === 'cut' && t.cutBase ? t.cutBase : t.base;
+  const base = nameTr(op === 'cut' && t.cutBase ? t.cutBase : t.base);
   let max = 0;
   const re = new RegExp('^' + base.replace(/[-]/g, '\\-') + '(\\d+)$');
   for (const f of doc.features) {
