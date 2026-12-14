@@ -1512,3 +1512,65 @@
 1512|Un clic sur le modèle sélectionne
 1513|Cliquez des faces des fonctions à répéter (paroi d’un perçage, dessus d’un bossage…) : chacune entraîne la fonction qui l’a créée.
 1514|Aucune face sélectionnée
+1515|Trop d'occurrences (400 maximum)
+1516|Les couronnes partent de l'axe et passent par la fonction : or la fonction est sur l'axe
+1517|Sélectionnez une esquisse dont les points (ou les cercles) situent les copies
+1518|L'esquisse doit contenir au moins deux points (un sur la fonction, un par copie)
+1519|Remplissez le tableau : x, y (et un angle) par rapport à la fonction pour chaque copie
+1520|Sélectionnez la courbe à suivre (esquisse, esquisse 3D ou hélice)
+1521|L'espacement ne doit pas être nul
+1522|Aucune copie ne tient sur la courbe avec cet espacement
+1523|Cliquez sur la face plane à remplir
+1524|La face à remplir est introuvable
+1525|L'espacement doit être supérieur à zéro
+1526|Trop d'occurrences (400 maximum) : augmentez l'espacement
+1527|Aucune copie ne tient sur la face avec cet espacement et cette marge
+1528|Il n'y a aucun corps
+1529|Les rayons doivent être supérieurs à zéro
+1530|Cliquez sur trois faces : une face latérale, la face à arrondir, puis l'autre face latérale
+1531|L'épaisseur doit être un nombre supérieur à zéro
+1532|L'épaisseur propre d'une paroi doit être supérieure à zéro
+1533|L'épaisseur propre d'une paroi doit dépasser celle de la coque (elle renforce la paroi)
+1534|Une paroi d'épaisseur propre doit être une face plane du corps
+1535|Une face supprimée ne peut pas avoir d'épaisseur propre
+1536|L'évidement fermé (aucune face supprimée) exige une pièce à un seul corps : sélectionnez des faces à supprimer
+1537|Aucun corps à évider
+1538|Le corps n'a pas pu être décalé vers l'extérieur avec cette épaisseur
+1539|Le corps n'a pas pu être évidé avec cette épaisseur (ses parois se rencontreraient)
+1540|Coque vers l'extérieur : le corps devient le vide, entouré de parois
+1541|Coque : vide intérieur fermé
+1542|La coque n'a pas pu être créée : réduisez l'épaisseur, supprimez d'autres faces ou placez la coque avant les congés et les chanfreins
+1543|Cliquez sur le plan neutre : une face plane qui garde sa taille
+1544|Cliquez sur les faces à dépouiller
+1545|La face du plan neutre est introuvable
+1546|Chaque face à dépouiller doit appartenir au corps du plan neutre
+1547|Une face ne peut pas être dépouillée depuis ce plan neutre (elle ne doit pas lui être parallèle)
+1548|Dépouille impossible (une face ne peut pas s'incliner, ou ses voisines ne peuvent pas la suivre)
+1549|Sélectionnez une esquisse ouverte pour la nervure (une ligne d'une face à l'autre)
+1550|Aucun corps auquel rattacher la nervure
+1551|L'esquisse ne contient aucune ligne pour la nervure
+1552|La nervure n'est pas fermée par le modèle : tracez sa ligne pour que ses deux extrémités touchent des faces du corps (ou inversez le côté)
+1553|Cliquez sur les faces planes du dôme
+1554|Cliquez sur une face plane du modèle
+1555|Cliquez sur des faces planes. Une face ronde reçoit une calotte sphérique (ou un demi-ellipsoïde) ; tout autre contour reçoit un dôme lisse, plus haut au centre.
+1556|— choisir une fonction —
+1557|— esquisse, esquisse 3D, courbe ou hélice —
+1558|La hauteur doit être supérieure à zéro
+1559|Un dôme se place sur une face plane
+1560|Une face du dôme est introuvable dans le modèle
+1561|Occurrences à ignorer
+1562|Ignorer
+1563|Numéros des occurrences à omettre, sous la forme rang.colonne : 3.2 est la 3e selon la première direction (ou sur le tour), la 2e selon la seconde (ou la couronne) ; 1 est la fonction, -2 la première dans l'autre sens.
+1564|Numéros des occurrences à omettre, séparés par des virgules : 1 est la fonction, 2 la première copie, -2 la première dans l'autre sens.
+1565|Corps copiés en entier à chaque emplacement, comme nouveaux corps. Cliquez-les sur le modèle ou cochez-les ici.
+1566|Esquisse ou esquisse 3D de référence
+1567|Une copie est placée à chaque point de l'esquisse (points isolés et centres de cercles). Le point le plus proche de la fonction est la fonction elle-même.
+1568|Les copies partent du point de la courbe le plus proche de la fonction (esquisse, esquisse 3D ou hélice).
+1569|Plan (vide : plan d'esquisse de la fonction)
+1570|Lignes : x, y, angle
+1571|Chaque ligne place une copie à x et y de la fonction, selon les directions du plan ; un troisième nombre la fait pivoter (°) autour de la normale au plan passant par la fonction. Les lignes peuvent être collées depuis un tableur (virgules, tabulations ou espaces ; la ligne d'en-tête est ignorée) et utiliser des variables.
+1572|Copies de la fonction en grille sur la face, alignées sur elle et tenues à la marge des bords de la face (ex. : trous ou découpes d'un panneau perforé).
+1573|Face plane qui garde sa taille (ex. : le plan de joint). Les faces pivotent autour de leur intersection avec elle et se resserrent en s'en éloignant selon sa normale (inversez la direction pour l'autre sens).
+1574|Après la face neutre, cliquez sur les faces à incliner (ex. : les côtés d'un bloc ou un alésage).
+1575|La ligne est épaissie de part et d'autre de son plan d'esquisse (moitié de chaque côté) et prolongée dans ce plan jusqu'au modèle (ex. : une ligne en travers de l'angle d'une équerre crée un gousset). Tracez-la pour que ses extrémités touchent des faces du corps.
+1576|La ligne est épaissie dans son plan d'esquisse et prolongée perpendiculairement à l'esquisse jusqu'au modèle. Tracez-la pour que ses extrémités touchent des faces du corps.

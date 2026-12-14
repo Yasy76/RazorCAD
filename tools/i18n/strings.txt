@@ -1512,3 +1512,65 @@ More features
 Clicking the model picks
 Click faces of the features to pattern (a hole's wall, a boss's top…): each brings the feature that made it.
 No faces picked
+Too many instances (max 400)
+Rings go out from the axis through the feature: the feature is on the axis
+Select a sketch with points (or circles) where the copies go
+The sketch needs at least two points (one at the feature, one for each copy)
+Give the table rows: x, y (and an angle) from the feature for each copy
+Select the curve to pattern along (a sketch, 3D sketch or helix)
+The spacing must not be zero
+No copies fit on the curve with that spacing
+Click the flat face to fill
+The face to fill could not be found
+The spacing must be greater than zero
+Too many instances (max 400): use a larger spacing
+No copies fit on the face with that spacing and margin
+There is no body
+The radii must be greater than zero
+Click three faces: a side face, the face to round off, then the other side face
+Thickness must be a finite number greater than zero
+A wall’s own thickness must be greater than zero
+A wall’s own thickness must be more than the shell’s (it adds to the wall)
+A wall of its own thickness must be a flat face of the body
+A removed face cannot have a thickness of its own
+Hollowing (no faces removed) works on a part of one body: select faces to remove
+There is no body to shell
+The body could not be offset outward at this thickness
+The body could not be hollowed at this thickness (its walls would run into each other)
+Hollow outward: the body is the void, walls round it
+Hollow: a closed void inside
+The shell could not be built with a valid cavity — try a smaller thickness, remove different faces, or place Shell before fillets and chamfers
+Click the neutral plane: a flat face that keeps its size
+Click the faces to draft
+The neutral plane face could not be found
+Each face to draft must be on the body of the neutral plane
+A face cannot be drafted from this neutral plane (it must not be parallel to the plane)
+The draft could not be made (a face that cannot tilt, or one whose neighbours cannot follow it)
+Select an open sketch for the rib (a line from face to face)
+There is no body for the rib to join
+The sketch has no lines for the rib
+The rib is not closed in by the model: draw its line so both ends meet faces of the body (or flip the side)
+Click the flat faces for the dome
+Click a flat face on the model
+Click flat faces. A round face gets a spherical cap (or a half ellipsoid); any other outline gets a smooth dome filled over it, highest in the middle.
+— select a feature —
+— a sketch, 3D sketch, curve or helix —
+The height must be greater than zero
+A dome goes on a flat face
+A dome face could not be found in the model
+Instances to Skip
+Skip
+Instance numbers to leave out, as row.column: 3.2 is the 3rd along the first direction (or round), 2nd along the second (or ring); 1 is the feature, -2 the first the other way.
+Instance numbers to leave out, separated by commas: 1 is the feature, 2 the first copy, -2 the first the other way.
+Bodies copied whole to every place, as new bodies. Click them on the model or tick them here.
+Reference sketch or 3D sketch
+A copy goes at every point of the sketch (lone points and circle centres). The point nearest the feature is the feature itself.
+The copies start at the point of the curve nearest the feature (a sketch, 3D sketch or helix).
+Plane (empty: the feature’s sketch plane)
+Rows: x, y, angle
+Each row puts a copy x and y from the feature, along the plane’s directions; a third number turns it (°) about the plane’s normal through the feature. Rows can be pasted from a spreadsheet (commas, tabs or spaces; a header row is skipped) and can use variables.
+Copies of the feature on a grid over the face, lined up with the feature, kept the margin away from the face edges (e.g. holes or cuts for a perforated panel).
+A flat face that keeps its size (e.g. the parting face). The faces are tilted about where they meet it, getting smaller away from it along its normal (Reverse direction for the other way).
+After the neutral face, click the faces to tilt (e.g. the sides of a block, or a bore).
+The line is thickened across its sketch plane (half each side) and filled out in the plane until it meets the model — e.g. a line across the corner of a bracket makes a gusset. Draw the line so its ends meet faces of the body.
+The line is thickened in its sketch plane and run square to the sketch until it meets the model. Draw the line so its ends meet faces of the body.

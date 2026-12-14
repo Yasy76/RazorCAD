@@ -41,6 +41,16 @@ export async function setLanguage(code) {
 const RULES = [
   [/^Dimension ID (\S+): type it in another value to drive it from this one\. Click the tag to rename\.$/, (m) => `Repère de cote ${m[1]} : saisissez-le dans une autre valeur pour la piloter. Cliquez sur l'étiquette pour renommer.`],
   [/^(.*) in the manual \(F1\)$/, (m) => `${t(m[1])} dans le manuel (F1)`],
+  // lot 8
+  [/^Copy (\d+): ([\s\S]*)$/, (m) => `Copie ${m[1]} : ${t(m[2])}`],
+  [/^(\d+) cop(?:y|ies) at the sketch points$/, (m) => `${m[1]} copie(s) aux points de l'esquisse`],
+  [/^(\d+) cop(?:y|ies) from the table$/, (m) => `${m[1]} copie(s) d'après le tableau`],
+  [/^(\d+) cop(?:y|ies) along the curve$/, (m) => `${m[1]} copie(s) le long de la courbe`],
+  [/^(\d+) cop(?:y|ies) over the face$/, (m) => `${m[1]} copie(s) sur la face`],
+  [/^Row (\d+) of the table needs x, y and optionally an angle$/, (m) => `Ligne ${m[1]} du tableau : x, y et éventuellement un angle`],
+  [/^Row (\d+) of the table is not numbers$/, (m) => `Ligne ${m[1]} du tableau : valeurs non numériques`],
+  [/^(\d+) faces? drafted (.+)°$/, (m) => `${m[1]} face(s) dépouillée(s) de ${m[2]}°`],
+  [/^(\d+) segments?, (.+) thick, volume (.+)$/, (m) => `${m[1]} segment(s), épaisseur ${m[2]}, volume ${m[3]}`],
 ];
 function trDom(s) {
   if (!s) return s;
