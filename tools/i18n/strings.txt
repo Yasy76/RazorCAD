@@ -2099,3 +2099,221 @@ Meeting Other Faces
 Along their edges
 Touching (G0)
 Click the faces to meet: a bounding curve running along one of their edges meets that face tangent (or with the same curvature too).
+Ctrl+click a flat face or a plane to draw on it
+Select points, lines, arcs and circles (Ctrl+click for more) to add relations or type coordinates; drag a point to move it.
+Click points to draw lines in space. Points snap to other points, to the midpoints of lines and onto lines (Midpoint / On Line), and along X, Y or Z from the last point (Along relation). Tab switches the drawing plane XY / YZ / ZX; Ctrl+click a plane or flat face to draw on it. Double-click or Esc ends the line.
+Centerline: construction lines that shape the sketch (e.g. an envelope to attach to) but make no curve.
+Click to place a point (on the drawing plane, a sketch point, a line or its midpoint, a model vertex or the origin).
+Dimension: click a line (length), two points (distance), two lines (angle), an arc (radius) or a circle (diameter), then click where to place it. Tab measures a length along X, Y or Z instead.
+Circle: click the centre, then a point on the circle. It lies on the drawing plane (Tab switches it first).
+Centerpoint Arc: click the centre, then the start, then the end (the arc follows the mouse round). It lies on the drawing plane.
+3 Point Arc: click the start, then the end, then a point the arc runs through (on the drawing plane through the start).
+Trim: click the piece of a line, arc or circle to remove, up to where other entities cross or touch it (nothing crosses it: the whole entity goes).
+Spline: click points it runs through (they snap like line points). Double-click or Enter ends it; click the first point to close it. A Tangent relation with a line at an end makes it leave the line smoothly.
+Tangent Arc: click the free end of a line, arc or spline, then where the arc ends. It carries on tangent from there; keep clicking for more arcs, Esc ends.
+Project Edges: click model edges to bring them into the 3D sketch. They stay linked: when the model changes they follow (and what is attached to them).
+Start a tangent arc at the free end of a line, arc or spline
+Click where the arc ends (it lies in the plane of the tangent and the mouse on the drawing plane).
+Click an edge of the model to convert it into the 3D sketch
+Click a corner point where two lines meet
+That is straight ahead: no arc (use Line there)
+Tangent arc added. Click for another one carrying on; Esc ends.
+Edge converted (purple: linked to the model). Click more edges; Esc ends.
+Fixed or converted geometry can't be moved (delete its Fix, or unlink it, first)
+It can't go there: relations or dimensions to the rest of the sketch hold it
+The copy could not be placed
+Click a corner of the polygon.
+Click a point the arc runs through.
+Click the end of the arc (move round the way it should go).
+Circle added. Click for another; Dimension sets its diameter.
+Arc added. Its ends join lines drawn from them; Dimension sets its radius.
+The three points are in line: no arc runs through them
+Arc added. Dimension sets its radius.
+Sketch Fillet: click a corner where exactly two lines meet
+Set a fillet radius greater than zero
+Those lines are in line: there is no corner to round
+The fillet conflicts with the relations already on those lines
+Corner rounded, equal to the first fillet (Equal Radius). Type another radius to start a new size.
+Sketch Chamfer: click a corner where exactly two lines meet
+Set a chamfer distance greater than zero
+Those lines are in line: there is no corner to chamfer
+The chamfer conflicts with the relations already on those lines
+Corner chamfered, equal to the first chamfer (Equal Distance). Type another distance to start a new size.
+Splines can't be trimmed (yet): delete or reshape it instead
+Nothing crosses it: the whole entity was removed.
+A circle needs two crossings to be trimmed (or nothing crossing it to be removed)
+Trimmed.
+Click where to place the length (Tab: along X, Y or Z), or another line for the angle.
+Click another point for the distance.
+Click where to place it.
+Click where to place the distance (Tab: along X, Y or Z).
+Fixed or converted geometry stays where it is.
+The point can't go there: its relations or dimensions hold it (delete one, e.g. Fix, to move it)
+That dimension conflicts with the relations and dimensions already there
+Model vertex (fixed)
+On point (coincident)
+On the line
+Origin (fixed)
+Round this corner (equal to the first fillet)
+Chamfer this corner (equal to the first chamfer)
+Trim this piece
+Straight ahead
+In line
+Keep the 3D sketch (Enter)
+The relations and dimensions conflict: delete one of them.
+Fillet radius
+Chamfer distance (along both lines)
+Number of sides
+Click the centre, then a corner. The polygon lies on the drawing plane and stays regular.
+Construction
+Tangent-smooth (C1)
+End weight
+Start weight
+How strongly the end tangents pull (1: as they are; more: the spline leaves its ends straighter). C2 keeps the curvature running on smoothly through every point.
+Converted from the model (purple): it follows the edge when the model changes.
+Unlink from the Model
+Merge (Coincident)
+Make Construction
+Make Geometry (not construction)
+Existing Relations
+Delete Selected (Del)
+Move by (ΔX, ΔY, ΔZ)
+Move
+Rotate about the selection's centre
+about the drawing plane's normal
+Copy Rotated
+Or drag a selected line, arc or circle to move the selection (it snaps along X, Y and Z). A copy keeps the relations among the copied geometry; a rotation turns Along X/Y/Z relations with it.
+Next Point (from the last point)
+Point at
+Add
+Add the point (Enter)
+How far the next point is from the last one, e.g. 0, 0, 250 runs 250 mm along Z (Along Z is added).
+Type a point to start a line at (or click in the view).
+Join the points of runs of lines with
+Bend radius at every corner of runs of lines
+Show curvature (combs on the splines; the selected ones when some are)
+Elliptical Arc
+Relation
+Added Text
+Deleted Text
+Edited Text
+Moved
+Moved a dimension
+Edited
+Looking at the sketch from the back of its plane.
+Looking at the sketch from the front of its plane.
+Gears: click the lines between the gear centres (or one point for a single gear), then press Enter.
+Gears: click the lines joining the gear centres — centerlines work well; draw them first if needed (Esc cancels).
+Click at least one line between gear centres (or a point for a single gear) first.
+The lines form a closed loop: gears in a loop cannot all mesh. Select an open chain (or a tree) of lines.
+No gear sizes fit these centre distances without overlapping. Change the line lengths or angles.
+Airfoil: click the line to use as the chord (leading edge at its start).
+Airfoil: click a line — it becomes the chord. Draw one first if needed (Esc cancels).
+That line already has an airfoil: select the airfoil to change it.
+Airfoil NACA 2412
+Airfoil cancelled.
+Cannot solve: conflicting relations or dimensions
+Nothing to undo in this sketch
+That relation conflicts with existing relations or dimensions.
+These entities are already constrained that way; no new relation is needed.
+That dimension would over-define the sketch, so it was added as a driven (reference) dimension.
+That relation
+Those relations
+Linked pattern copy: edit the original geometry or use Edit Pattern in the Property panel.
+Click inside the line or arc, away from its ends
+Nothing to extend to from that end (or the end is joined to other entities)
+The extended end is held by relations or dimensions
+Start the tangent arc at the end of a line or arc
+Corner rounded, equal to the first fillet (Equal). Type another radius to start a new size.
+That outline is already in the sketch.
+Intersection of a non-coplanar spline is not supported yet.
+That curve does not intersect this sketch plane.
+That intersection is already linked in the sketch.
+That is already in the sketch (converted entities are purple).
+crossing: whatever it touches
+Major R
+Minor R
+Overall length
+The sweep must be between 0° and 360°
+Type the radius
+Type the major radius
+Type the length
+The width must be less than the overall length
+Type a width greater than zero
+Not a shape sizes can be typed for
+Type both sizes (the other is still nothing where the mouse is)
+Remove pattern sources with the × buttons in the Property panel, or click them again in the sketch.
+Gears cancelled.
+Select the entities to mirror and a centerline to mirror them about (Ctrl+click to select several)
+Sketch orientation turned 90°. Horizontal and vertical relations follow the new axes; the geometry stays in place.
+Tangent handles belong to their spline; drag or constrain them, or delete the spline.
+New geometry will be construction geometry.
+New geometry will be profile geometry.
+The point is constrained and cannot move there
+Invalid slot: use a positive width smaller than the overall length or centre-arc diameter, without overlapping ends
+Select the entities to pattern first (and a point to turn them about; the origin otherwise)
+Turned about the centre below (select a point with the entities to use it); the copies follow the originals.
+The DXF has no lines, arcs, circles, ellipses, splines or points to import
+As in the file (its origin on the sketch origin)
+The scale must be greater than zero
+Select the entities for the block first
+Name of the block (it is kept with your settings, for any sketch):
+No blocks yet: select entities and use Make Block first
+Linked (moves as one, follows the block)
+Edit Equation Curve
+x(t) (parametric)
+y(x), or y(t)
+From (x or t)
+Construction geometry
+Sketch coordinates in mm; part variables can be used, and the curve follows them. sin, cos and tan take degrees (e.g. y = 5*sin(x*360/40)). A parametric curve ending where it starts is closed.
+Equation curve: a spline through the equation’s points, held there by an Equation relation (select it and use Equation Curve again to change it).
+A new picture…
+Picture
+Width (the height follows)
+Or: the selected line’s true length
+Centre X
+Centre Y
+Opacity (%)
+Shown
+Delete the picture
+A line drawn along something of known size in the picture scales it: give its true length.
+To scale it by something of known size in it, draw a line along that, select the line and open this again.
+Select an entity of a block copy first
+Linked offset created: it follows the model edges when they change. Type the exact distance.
+Offset created. Type the exact distance (the offset stays linked to the original entities).
+Click to modify
+Driven (reference) dimension
+The sketch grid: points snap to it. It gets finer as you zoom in.
+Click to place dimension · Esc cancels
+Click to place, or pick another entity · Esc cancels
+M Midpoint
+• Coincident
+• Model vertex
+∥ Parallel
+≡ Collinear
+≡ Extension
+⊙ Centre
+◦ On curve
+◦ On edge
+· type a size
+Center to center
+Maximum (arc to arc, farthest)
+Minimum (arc to arc, nearest)
+Driven dimension (reference only)
+Select a nonempty chain and a finite offset distance
+A spline or ellipse cannot be offset (yet): offset the lines and arcs, or draw the second curve
+The offset is larger than an arc radius on the inside
+a gear centre point was deleted
+a line of the gear train was deleted
+the thickness must be more than 0 %
+the thickness must be at most 50 % of the chord
+the camber must be 0 to 20 % of the chord
+the camber position must be between 0 and 100 % of the chord
+the design lift coefficient must be 0 to 2
+its chord line was deleted
+its chord line has no length
+the nose radius can't be negative
+the nose radius is too big for this airfoil and chord
+The radius must be greater than zero
+Pick a corner where exactly two lines, a line and an arc, or two arcs meet
+The radius is too large for these lines
