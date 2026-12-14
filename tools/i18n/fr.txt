@@ -1574,3 +1574,266 @@
 1574|Après la face neutre, cliquez sur les faces à incliner (ex. : les côtés d'un bloc ou un alésage).
 1575|La ligne est épaissie de part et d'autre de son plan d'esquisse (moitié de chaque côté) et prolongée dans ce plan jusqu'au modèle (ex. : une ligne en travers de l'angle d'une équerre crée un gousset). Tracez-la pour que ses extrémités touchent des faces du corps.
 1576|La ligne est épaissie dans son plan d'esquisse et prolongée perpendiculairement à l'esquisse jusqu'au modèle. Tracez-la pour que ses extrémités touchent des faces du corps.
+1577|Importer
+1578|Arc (esquisse)
+1579|Filtre des corps
+1580|Cercle (esquisse)
+1581|Effacer les filtres
+1582|Cotation (esquisse)
+1583|Filtre des arêtes (en esquisse : Convertir les entités)
+1584|Filtre des faces
+1585|Ligne (esquisse)
+1586|Contrainte (assemblage)
+1587|Décalage (esquisse)
+1588|Polygone (esquisse)
+1589|Rectangle (esquisse)
+1590|Sélection (esquisse)
+1591|Spline (esquisse)
+1592|Ajuster (esquisse)
+1593|Filtre des sommets
+1594|L'enlèvement ou l'intersection n'affecte que ces corps (une intersection supprime un corps choisi qu'elle ne recoupe pas). Cliquez des corps sur le modèle ou cochez-les ici.
+1595|Sélectionnez les faces latérales adjacentes dont la frontière coïncide avec ce profil. Prenez toutes les faces nécessaires pour couvrir ses arêtes extérieures et intérieures, parois minces comprises.
+1596|Influence
+1597|Inverser la direction de tangence
+1598|Lissage continu avec courbes de profil concordantes. Les trous et la fonction mince incluent leurs parois intérieures. Les guides exigent l'approximation adaptative et des tangentes compatibles aux extrémités. L'influence règle la longueur de la dérivée aux extrémités (1 par défaut). Les plans de contact et de tangence sont contrôlés sur les faces CAO finales à 0,0001 mm et 0,5 degré. G2 contrôle aussi les trois composantes de courbure par rapport aux faces adjacentes à 0,001 1/mm. Les profils intermédiaires utilisent une interpolation C2.
+1599|Sélectionnez les faces sur lesquelles court la trajectoire : le profil leur reste perpendiculaire tout du long (son plan passant par leur normale).
+1600|Torsion
+1601|Le profil grandit ou rétrécit autour de la trajectoire, selon la longueur parcourue, de sa taille au départ jusqu'à l'échelle finale fois cette taille à l'arrivée.
+1602|Acier doux
+1603|Jauge acier
+1604|Inox 304
+1605|Aluminium 5052
+1606|Aluminium 6061-T6
+1607|Pli admissible (pli à 90°)
+1608|Calcul du pli
+1609|Déduction de pli (pli à 90°)
+1610|Table de pliage (par angle)
+1611|Longueurs de pli
+1612|La longueur développée du pli (mm) pour chaque angle (°), d'après votre table de pliage pour cette épaisseur et le rayon par défaut, séparées par des points-virgules. Les angles entre deux lignes sont interpolés, ceux au-delà sont extrapolés en proportion ; les plis d'un autre rayon utilisent le facteur K donné par la valeur à 90°.
+1613|Longueur développée du pli
+1614|Déduction de pli
+1615|Pour un pli à 90° à ce rayon et cette épaisseur (d'après votre table de pliage) : la longueur à plat prise par le pli, ou de combien le développé est plus court que la somme des deux cotes extérieures jusqu'à l'angle vif. Les autres angles suivent en proportion.
+1616|Le facteur K situe la fibre neutre (non étirée) dans l'épaisseur : 0,5 correspond au milieu. Il fixe la matière prise par un pli au dépliage ; 0,3 à 0,45 est courant pour l'acier plié à la presse plieuse.
+1617|Cliquez sur une face plane : l'épaisseur et les rayons de pli sont lus sur le corps.
+1618|Lecture du corps…
+1619|⚠ La tôle se recoupe elle-même.
+1620|Une surface n'a pas d'épaisseur propre : réglez-la ci-dessous. Chaque arête où se rejoignent deux faces planes devient un pli.
+1621|Cliquez-en un dans la vue…
+1622|Sa ligne
+1623|Sur angles (Ø circonscrit)
+1624|Sur plats (Ø inscrit)
+1625|Longueur du côté
+1626|Premier profil (ouvert ; esquisse ou esquisse 3D)
+1627|Second profil (ouvert ; esquisse ou esquisse 3D)
+1628|Deux esquisses, chacune formée d'une chaîne ouverte de lignes et d'arcs (ex. sur des plans parallèles : une transition, une trémie ou un élément de gaine). Les points sont appariés le long des deux selon la longueur, les angles conservés.
+1629|Divisions le long des profils
+1630|Chaque division donne deux facettes planes (les angles des profils en ajoutent) : plus il y a de divisions, plus les plis sont faibles.
+1631|Lignes de formage le long des profils
+1632|Les parties courbes reçoivent ce nombre de lignes de formage sur le développé et le DXF (les angles des profils ont leurs propres lignes).
+1633|La tôle est faite de facettes planes pliées selon des droites : chaque pli est une ligne de pliage (avec son angle, vers le haut ou le bas) sur le développé et le DXF.
+1634|La surface lisse entre les profils est épaissie ; le développé en est déduit (triangulation à la fibre neutre).
+1635|Brides
+1636|Bride au premier profil
+1637|Bride au second profil
+1638|Largeur (depuis l'ouverture vers l'extérieur)
+1639|Diamètre des trous de boulon (0 : aucun trou)
+1640|Écartement maximal des trous
+1641|En bout, son ouverture correspond à l'intérieur de la pièce à cet endroit.
+1642|Emboîtée sur le bout, son ouverture correspond à l'extérieur de la pièce à cet endroit plus le jeu (moitié de chaque côté) ; la pièce la traverse jusqu'au décalage par rapport à sa face.
+1643|Dessinez lignes, arcs, cercles, splines ou texte sur la face supérieure ou inférieure d'une partie plane de la tôle. Ils sont marqués sur le développé et exportés dans le calque ETCH du DXF (gravure, traçage ou repérage) ; la pièce pliée n'est pas modifiée.
+1644|Tracez des droites sur la face supérieure ou inférieure d'une partie plane de la tôle : la tôle est pliée le long de chacune, sur toute la largeur de la face. Le développé reste la même plaque.
+1645|Cliquez une chaîne d'arêtes droites sur la face supérieure ou inférieure de la tôle : le profil court sur toutes, avec onglet à leur jonction.
+1646|Chaque segment est un bord plié à l'extrémité du précédent (longueurs jusqu'à l'extérieur du pli). Un angle négatif replie dans l'autre sens : 90 puis 90 donne un C, 90 puis −90 un Z.
+1647|Pli à l'extérieur (le pli commence à l'arête)
+1648|À onglet (sur la diagonale, avec le jeu)
+1649|À recouvrement (l'un couvre le bout de l'autre, avec le jeu)
+1650|Une fraction de l'épaisseur
+1651|Jeu défini par
+1652|Jeu (% de l'épaisseur)
+1653|Largeur de grugeage (× épaisseur)
+1654|Extrémités
+1655|Arrêt avant le début
+1656|Arrêt avant la fin
+1657|Angle d'onglet au début
+1658|Angle d'onglet à la fin
+1659|Distance à laquelle le bord plié s'arrête avant les deux extrémités libres de la chaîne (la première arête choisie porte le début, la dernière la fin), et angle de coupe de chaque extrémité : 0° droit, jusqu'à 80°, le bord se rétrécissant en montant (depuis le haut de son premier pli, sur tous les segments).
+1660|Nervure emboutie (raidisseur)
+1661|Découpe emboutie (parois, sans fond)
+1662|Bossage embouti (contour en relief)
+1663|Crevé (pontet)
+1664|Section
+1665|U (sommet plat)
+1666|De l'autre côté de la ligne
+1667|Esquisse (contours fermés)
+1668|Esquisse (lignes : les nervures)
+1669|Esquisse (lignes : les fentes)
+1670|Cliquez des points sur une face plane de la tôle (ou utilisez une esquisse sur la face pour des positions exactes).
+1671|Une marque de centre
+1672|Les deux
+1673|Sur le développé
+1674|Son contour
+1675|Tracez une ligne sur une face plane pour chaque persienne : la ligne est la fente (sa longueur est celle de la persienne), le capot se relève derrière.
+1676|Tracez des contours fermés sur une face plane : chacun est embouti sur la hauteur avec des parois droites, le fond découpé. Le développé reçoit le prétrou et le contour.
+1677|Cliquez sur un pli (sa face arrondie) à l'endroit de chaque gousset.
+1678|Un gousset embouti en travers du pli. Le développé repère son emplacement.
+1679|Le long du pli
+1680|Un nombre donné, répartis régulièrement
+1681|Autant que possible, avec un espacement
+1682|Goussets
+1683|Un à chaque point cliqué
+1684|Nombre par pli
+1685|Espacement (d'axe en axe)
+1686|Retrait aux extrémités du pli
+1687|Cliquez n'importe où sur un pli : ses goussets sont répartis le long de celui-ci.
+1688|Cliquez l'arête de la pièce qui reçoit les languettes, là où elle repose sur l'autre pièce (une arête de sa face supérieure ou inférieure), puis la face de l'autre pièce qui reçoit les fentes. Les deux développés les reçoivent.
+1689|Face d'un seul côté
+1690|Épaisseur (vide : celle de la tôle)
+1691|Cliquez la face supérieure ou inférieure de la tôle : les faces qui la prolongent de ce côté sont décalées de la moitié de l'épaisseur, sous forme de corps surfacique (pour l'analyse ou pour créer une pièce). Le corps reste inchangé.
+1692|Cliquez une face plane de la tôle à côté de chaque grugeage à combler (grugeages de pli près d'un bord plié, grugeages de coin) ; aucune : tous les grugeages de la pièce.
+1693|À côté de
+1694|Aucune : tous les grugeages
+1695|Grugeages
+1696|Où
+1697|Aussi sur la pièce pliée (supprimer les grugeages)
+1698|Comblés sur le développé seulement (par défaut) : le développé, son DXF et les mises en plan sont découpés sans ces grugeages, tandis que la pièce pliée les garde (la presse y déchire ou étire la matière). Aussi sur la pièce pliée : les grugeages sont également supprimés de la pièce.
+1699|Cliquez les arêtes extérieures des coins d'un solide à parois minces (boîte évidée, pièce importée), là où deux parois planes se rejoignent.
+1700|Couper l'autre paroi
+1701|Une paroi est coupée en retrait du jeu par rapport à la face intérieure de l'autre, perpendiculairement, pour les séparer à cet endroit : le coin reste ouvert quand le corps est converti en tôlerie.
+1702|Distance (le long de chaque arête)
+1703|Cliquez des faces planes de la tôle pour casser leurs seuls coins extérieurs ; sans sélection, tous les coins extérieurs de la pièce sont cassés. Les coins situés à un pli sont laissés tels quels.
+1704|Aucune : tous les coins extérieurs
+1705|Cliquez des faces planes de la tôle : chacune reçoit un X de plis peu marqués, de coin à coin, qui raidit le panneau.
+1706|Les plis en croix sont marqués sur le développé, la mise à plat et le DXF (calque des marques de formage, avec une note) ; ces plis ne font que quelques degrés, le modèle n'est donc pas modifié.
+1707|Tracez une droite sur la face supérieure ou inférieure d'une partie plane de la tôle. Deux plis opposés décalent la tôle de la hauteur ; le premier pli est sur la ligne.
+1708|Une chaîne de lignes, d'arcs et de splines jointifs, ou un profil d'aile ouvert au bord de fuite (une pale). Les arcs dessinés sont des plis à leur propre rayon ; les angles vifs reçoivent un pli au rayon ci-dessous. Les splines et les surfaces d'un profil d'aile sont formées (roulées) : pas de ligne de pliage sur le développé. Un cercle seul est roulé en cylindre, avec le jeu de jonction.
+1709|Ajuster là où elle se recouperait (raccourcir une extrémité)
+1710|Raccourcir
+1711|La fin du profil (profil d'aile : son intrados)
+1712|L'extrémité qui en a le moins besoin
+1713|Le début du profil (profil d'aile : son extrados)
+1714|Esquisse ou esquisse 3D contenant la ligne d'axe
+1715|Ligne d'axe
+1716|La ligne va du centre du bas au centre du haut : sa longueur est la hauteur et elle positionne la pièce. Modifiez la ligne (ou sa cote) pour changer la hauteur.
+1717|Extrémité basse
+1718|Extrémité haute
+1719|Depuis une esquisse 3D, X est horizontal et perpendiculaire à la ligne (l'axe X du modèle si la ligne est verticale) ; Y est perpendiculaire aux deux, vers le haut. Décalez le haut pour une réduction excentrique ou une transition désaxée.
+1720|X est dans le plan d'esquisse, perpendiculaire à la ligne ; Y sort du plan d'esquisse. Décalez le haut pour une réduction excentrique ou une transition désaxée.
+1721|Un cône peut être roulé en une seule pièce, ou en plusieurs parties égales soudées entre elles.
+1722|Avec une extrémité à pans plats, la transition est faite d'au moins deux parties égales soudées ; le nombre de parties doit diviser son nombre de côtés (carré : 2 ou 4).
+1723|Piquages
+1724|Piquage droit à l'extrémité basse
+1725|Piquage droit à l'extrémité haute
+1726|Rayon de pli des angles du piquage (vide : l'épaisseur)
+1727|Longueur droite à la forme de l'extrémité (0 : aucune), depuis la face intérieure de la bride s'il y en a une. Piquages et brides sont compris dans la longueur de la ligne d'axe : le cône occupe le reste, la pièce entière a donc la longueur de la ligne. Un piquage rond est roulé ; à pans plats, il est plié aux angles. Ses jonctions partent de celles du cône.
+1728|Bride à l'extrémité basse
+1729|Bride à l'extrémité haute
+1730|Montage
+1731|En bout : ouverture à la cote intérieure de la pièce
+1732|Emboîtée : ouverture à la cote extérieure de la pièce, plus un jeu
+1733|Jeu autour de la pièce (sur tout le pourtour)
+1734|Retrait du bout de la pièce par rapport à la face de la bride (0 : affleurant)
+1735|Trous de boulon sur une bride ronde
+1736|Diamètre de perçage (0 : milieu de la bride)
+1737|Bride à pans plats : écartement maximal des trous
+1738|Chaque bride est une couronne plane indépendante (un corps : à découper dans une plaque), dépassant l'extrémité de son épaisseur. Son ouverture correspond à l'intérieur de la pièce à ce bout. Une bride ronde a ses trous répartis sur le cercle de perçage, à cheval sur X ; une bride à pans plats a un trou à chaque angle d'une ligne passant au milieu de la bride, et d'autres sur chaque côté, réguliers, espacés au plus du pas.
+1739|Plis par angle
+1740|Lignes de formage par angle
+1741|Plis sur tout le pourtour
+1742|Lignes de formage sur tout le pourtour
+1743|Chaque partie a son propre développé, obtenu par triangulation à la fibre neutre. Les angles courbes (cônes) reçoivent sur le développé et le DXF des lignes de formage, avec l'angle à former sur chacune (roulage ou pliage progressif).
+1744|Chaque partie a son propre développé, obtenu par triangulation à la fibre neutre ; chaque pli est une ligne de pliage (angle, haut / bas) sur le développé et le DXF.
+1745|Cliquez la face plane du bout de la pièce (la tranche de sa paroi : gaine, tube, pièce de tôlerie, ronde ou à pans plats). Pièce en plusieurs morceaux : cliquez la face de bout de chacun. Cliquez d'autres bouts pour une bride sur chacun, les deux bouts d'une gaine ou les bouts d'autres pièces, tous de même taille extérieure.
+1746|Face de bout
+1747|Aucune face de bout choisie
+1748|Jeux entre les morceaux comblés jusqu'à
+1749|Bride
+1750|Diamètre de perçage sur une bride ronde (0 : milieu de la bride)
+1751|La bride se place en bout et dépasse de son épaisseur ; son ouverture correspond à l'intérieur de l'extrémité.
+1752|La bride s'emboîte sur le bout : son ouverture correspond à l'extérieur de l'extrémité plus le jeu sur le pourtour, et le bout la traverse pour affleurer sa face extérieure (ou en retrait du décalage).
+1753|Cliquez des arêtes droites sur la face supérieure ou inférieure de la tôle. L'ourlet se rabat sur la face à laquelle appartient l'arête (inversez la direction pour l'autre face).
+1754|Un roulage au rayon, sans partie droite.
+1755|Plié au-delà de 180° au rayon ; la retombée revient jusqu'à toucher la tôle.
+1756|Rabattu complètement et écrasé sur la tôle.
+1757|Rabattu complètement, en laissant le jeu entre les deux épaisseurs.
+1758|Cliquez des arêtes droites sur la face supérieure ou inférieure de la tôle. Le bord plié monte du côté de la face à laquelle appartient l'arête (inversez la direction pour changer).
+1759|Largeur du bord plié
+1760|Une largeur au milieu
+1761|Le long de l'arête
+1762|Retraits depuis les extrémités
+1763|Toute l'arête
+1764|Depuis le début
+1765|Depuis la fin
+1766|Grugeages dans la largeur
+1767|Tous les bords pliés comme sur la première arête
+1768|Coin à coin (extrémités droites)
+1769|À onglet (jonction sur la diagonale)
+1770|Recouvrement (l'un couvre le bout de l'autre)
+1771|À la jonction des bords pliés
+1772|Recouvrement (% de l'épaisseur)
+1773|Découpe en V (telle que formée à plat ; ouverture en lentille)
+1774|Découpe circulaire
+1775|Découpe dans la zone de pli
+1776|Découpe carrée
+1777|Découpe en U (ouverte vers le coin)
+1778|Découpe en V (ouverte vers le coin)
+1779|Diamètre de la découpe
+1780|Taille de la découpe
+1781|Décalage de la découpe (depuis le coin)
+1782|Aussi à la jonction avec les bords pliés existants
+1783|Pour les bords pliés de cette fonction qui se rejoignent à un coin, et (case cochée ci-dessus) là où un bord plié en rencontre un d'une fonction antérieure : celui-ci est recoupé à la ligne de pli de l'autre, comme s'ils avaient été créés ensemble, et le coin est traité de la même façon. Coin à coin : chacun va d'équerre jusqu'à la face intérieure de l'autre, arêtes intérieures séparées du jeu, coin extérieur ouvert ; les plis finissent en découpe en V. Onglet : les deux se rejoignent sur la diagonale, séparés du jeu. Recouvrement : l'un se prolonge pour couvrir le bout de l'autre (plis compris), l'autre vient contre lui en laissant le jeu. Bords à un autre angle que 90° ou arêtes se rencontrant sous un autre angle : les parois sont recoupées ou prolongées de même, et les plis coupés sur le développé selon une ligne qui conserve le jeu, chaque chant d'équerre avec la tôle (comme au laser).
+1784|Un grugeage est découpé là où un pli se termine contre une matière qui ne plie pas avec lui.
+1785|Coin
+1786|Aucune sélection : tous les coins du corps
+1787|Cliquez une face d'un bord plié près de chaque coin à gruger (chacun peut avoir son propre grugeage : ajoutez une fonction par type) ; aucune sélection : tous les coins où deux plis se rencontrent.
+1788|U (bout rond, ouvert vers le coin)
+1789|V (ouvert vers le coin)
+1790|Décalage (depuis le coin)
+1791|Découpé à chaque coin où deux plis se rencontrent, pour que les plis se forment sans que la matière se chevauche.
+1792|Aucun coin choisi : tous les coins du corps sont fermés
+1793|Cliquez une face d'un bord plié près de chaque coin à fermer ; le bord qu'il rencontre est trouvé automatiquement. Le bord cliqué recouvre l'autre (Recouvrement) ou passe dessous (Sous-recouvrement).
+1794|Bout à bout (extrémités droites, chacune contre la face intérieure de l'autre)
+1795|Onglet (jonction sur la diagonale)
+1796|Recouvrement (couvre le bout de l'autre bord)
+1797|Fermé (les plis se rejoignent sur la diagonale : coin fermé à 3 plis)
+1798|Pour les coins entre bords pliés (à un autre angle que 90°, les parois sont recoupées ou prolongées et les plis coupés à plat pour garder le jeu, chants d'équerre avec la tôle). Zone de pli : la découpe en V prolonge chaque pli tel qu'il se forme à plat (il reste une ouverture en lentille) ; Fermé les fait se rejoindre sur la diagonale avec le jeu.
+1799|Cliquez une face plane de la pièce de tôlerie : elle reste en place et la pièce se déplie autour d'elle. Les fonctions suivantes sont créées sur la pièce à plat (ex. : découpes à travers les plis) ; ajoutez une fonction Plier pour la replier.
+1800|Replie une pièce de tôlerie dépliée dans sa forme pliée, en conservant ce qui a été fait à plat.
+1801|Cliquez une face plane d'un corps d'épaisseur constante, ex. une pièce de tôlerie issue d'un fichier STEP. Toute la tôle est suivie depuis cette face : les plis gardent leur rayon et leur angle, y compris ceux qui s'enchaînent directement (formes roulées). Un corps courbé autrement que par de simples plis (transition carré-rond, cône ou réduction d'un autre logiciel) est déroulé à la fibre neutre ; pour un cône, vous pouvez cliquer sa face courbe. Sur un corps à arêtes vives (ex. boîte évidée), chaque arête vive devient un pli au rayon ci-dessous. Fonctionne aussi sur une surface cousue de faces planes, et sur une surface courbée dans un seul sens (ex. pale de ventilateur copiée) : elle est roulée depuis le plat.
+1802|Épaisseur (au lieu de celle du corps)
+1803|Arête à découper
+1804|Découpes (facultatif) : cliquez les arêtes droites du corps à séparer au lieu de les plier (un coin de boîte, par exemple) : les faces de part et d'autre se rejoignent par une jonction sur le développé.
+1805|Aucune : les faces accessibles par des plis sont pliées
+1806|Plis particuliers (facultatif) : cliquez des arêtes vives à plier au rayon ci-dessous au lieu du rayon commun.
+1807|Aucune : toutes les arêtes vives au même rayon
+1808|Leur rayon de pli (intérieur)
+1809|Face conservée
+1810|Faces à conserver (facultatif) : cliquez, de l'autre côté de la tôle par rapport à la face fixe, les faces qui doivent rester en place, par exemple le dessous d'un bord plié qui fixe une hauteur hors tout. L'épaisseur y part dans l'autre sens ; les plis voisins suivent.
+1811|Aucune : l'épaisseur part partout à l'opposé de la face fixe
+1812|Fidélité de la tôle roulée à la surface. Valeur plus petite : des plis plus courts et plus nombreux.
+1813|Rayon de pli (intérieur, tous les plis)
+1814|Rayon de pli des arêtes vives (intérieur)
+1815|Guide (facultatif)
+1816|Contrôle du guide
+1817|Utilisez un profil fermé sans trous ni fonction mince, avec une trajectoire ouverte et un guide. Les deux courbes doivent couvrir les mêmes sections normales. L'orientation conserve la taille du profil ; le guide n'a pas besoin de toucher sa frontière. La taille de section met le profil à l'échelle uniformément ; le guide doit partir de sa frontière. Contact contrôlé à 0,0001 mm.
+1818|Contraintes CAO (extrémités libres requises)
+1819|Contraintes CAO (deux profils)
+1820|Construction du guide
+1821|Aux jonctions des guides
+1822|G1 — Tangence
+1823|G2 — Courbure
+1824|Les arêtes guides natives contraignent les carreaux CAO à 0,0001 mm. Nécessite deux profils sans fonction mince ; les trous sont lissés en ligne droite entre les profils, sans les guides. « Aux jonctions des guides » règle les raccords le long des guides partagés ; les angles des profils d'origine ne sont pas lissés. Des contraintes incompatibles signalent une erreur sans abaisser la continuité.
+1825|Serré
+1826|Glissant
+1827|Juste
+1828|Jeu (vide : celui du profil d'impression pour cet ajustement)
+1829|Cliquez les faces qui s'ajustent contre une autre pièce : les faces planes reculent, un pion s'amincit, un trou s'élargit, de la valeur du jeu.
+1830|Charnons
+1831|Diamètre des charnons
+1832|Diamètre de l'axe
+1833|Jeu (vide : 0,4)
+1834|Cliquez l'arête droite de rotation. Deux corps sont créés, imprimés ensemble et pivotant sur l'axe : réunissez chacun à sa pièce avec Combiner.
+1835|Couper selon (un plan)
+1836|Pions
+1837|Diamètre des pions
+1838|Profondeur du trou de chaque côté
+1839|Jeu de chaque côté (vide : ajustement juste du profil)

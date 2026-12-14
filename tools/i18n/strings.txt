@@ -1574,3 +1574,266 @@ A flat face that keeps its size (e.g. the parting face). The faces are tilted ab
 After the neutral face, click the faces to tilt (e.g. the sides of a block, or a bore).
 The line is thickened across its sketch plane (half each side) and filled out in the plane until it meets the model — e.g. a line across the corner of a bracket makes a gusset. Draw the line so its ends meet faces of the body.
 The line is thickened in its sketch plane and run square to the sketch until it meets the model. Draw the line so its ends meet faces of the body.
+Import
+Arc (sketch)
+Body filter
+Circle (sketch)
+Clear the filters
+Dimension (sketch)
+Edge filter (in a sketch: Convert Entities)
+Face filter
+Line (sketch)
+Mate (assembly)
+Offset (sketch)
+Polygon (sketch)
+Rectangle (sketch)
+Select (sketch)
+Spline (sketch)
+Trim (sketch)
+Vertex filter
+The cut or intersect only affects these bodies (an intersect removes a chosen body it does not overlap). Click bodies on the model or tick them here.
+Select the adjacent side faces whose boundary coincides with this profile. Select all faces needed to cover its outer and inner edges, including Thin walls.
+Influence
+Reverse tangent direction
+Smooth loft with matching profile curves. Holes and Thin include their inner walls. Guides require Adaptive approximation and compatible endpoint tangents. Influence controls the endpoint derivative length (1 is the default). Contact and tangent planes are checked on the final CAD faces to 0.0001 mm and 0.5 degrees. G2 also checks all three curvature components against the adjacent faces to 0.001 1/mm. Interior profiles use C2 interpolation.
+Select the faces the path runs on: the profile keeps square to them all along it (its plane through their normal).
+Twist
+The profile grows or shrinks about the path, by the length along it, from its own size at the start to End scale times it at the end.
+Mild steel
+Steel gauge
+Stainless 304
+Aluminium 5052
+Aluminium 6061-T6
+Bend allowance (90° bend)
+Bend calculation
+Bend deduction (90° bend)
+Bend table (by angle)
+Allowances
+The bend allowance (mm) for each angle (°), from your bend table for this thickness and the default radius, separated by semicolons. Angles between rows are interpolated, angles past the ends in proportion; bends of another radius use the K-factor the 90° allowance gives.
+Bend allowance
+Bend deduction
+For a 90° bend at this radius and thickness (from your bend table): the length the bend takes flat (allowance), or how much shorter the flat is than the two outside lengths to the sharp (deduction). Other angles follow in proportion.
+The K-factor is where the neutral (unstretched) layer lies in the thickness: 0.5 is the middle. It sets how much material a bend takes when flattened; 0.3–0.45 is typical for steel bent on a press brake.
+Click a flat face: the thickness and bend radii are read from the body.
+Reading the body…
+⚠ The sheet runs into itself.
+A surface has no thickness of its own: set it below. Every edge where two flat faces meet becomes a bend.
+Click one in the view…
+Its line
+Across corners (circumscribed Ø)
+Across flats (inscribed Ø)
+Side length
+First profile (open; a sketch or 3D sketch)
+Second profile (open; a sketch or 3D sketch)
+Two sketches, each one open chain of lines and arcs (e.g. on parallel planes: a transition, hopper or duct piece). Points are matched along both by length, corners kept.
+Divisions along the profiles
+Each division is two flat facets (corners of the profiles add more): more divisions, smaller folds.
+Forming lines along the profiles
+The curved stretches get this many forming lines in the flat pattern and DXF (corners of the profiles are lines of their own).
+The sheet is made of flat facets folded along straight lines: each fold is a bend line (with its angle, up or down) in the flat pattern and DXF.
+The smooth surface between the profiles is thickened; the flat pattern is developed from it (triangulation at the neutral layer).
+Flanges
+Flange at the first profile
+Flange at the second profile
+Width (out from the opening)
+Bolt hole diameter (0: no holes)
+Holes at most this far apart
+On the end, its opening is the inside of the part there.
+Slipped over the end, its opening is the outside of the part there and the clearance (half each side); the part goes through it to the offset from its face.
+Draw lines, arcs, circles, splines or text on the top or bottom face of a flat part of the sheet. They are marked in the flat pattern and exported on the DXF's ETCH layer (for etching, scribing or marking part numbers); the folded part is not changed.
+Draw straight lines on the top or bottom face of a flat part of the sheet: the sheet is bent along each one, right across that face. The flat pattern stays the plate it is.
+Click a chain of straight edges on the top or bottom face of the sheet: the profile runs along all of them, mitred where they meet.
+Each segment is a flange on the end of the one before (lengths to the outside of the bend). A negative angle folds back the other way: 90 then 90 makes a C, 90 then −90 a Z.
+Bend outside (the bend starts at the edge)
+Mitred (on the diagonal, with the gap)
+Overlapped (one covers the other’s end, with the gap)
+A share of the thickness
+Gap set as
+Gap (% of the thickness)
+Relief width (× thickness)
+Ends
+Stop short of the start
+Stop short of the end
+Miter angle at the start
+Miter angle at the end
+How far the flange stops short of the chain's two free ends (the first edge picked holds the start, the last one the end), and the angle each end is cut at: 0° square, up to 80°, the flange narrower as it rises (from the top of its first bend, through every segment).
+Bead (stiffening rib)
+Drawn cutout (walls, no bottom)
+Emboss (raised outline)
+Lance (bridge)
+Section
+U (flat top)
+On the other side of the line
+Sketch (closed outlines)
+Sketch (lines: the beads)
+Sketch (lines: the slits)
+Click points on a flat face of the sheet (or use a sketch on the face for exact places).
+A centre mark
+Both
+In the flat pattern
+Its outline
+Draw a line on a flat face for each louver: the line is the slit (its length is the louver's), the hood rises behind it.
+Draw closed outlines on a flat face: each is drawn up the height with straight walls, its bottom cut away. The flat pattern gets the pre-cut hole and the outline.
+Click a bend (its round face) where each gusset goes, along the bend.
+A stiffening dart pressed across the bend. The flat pattern marks where it goes.
+Along the Bend
+A number, spread evenly
+As many as fit, spaced
+Gussets
+One at each point clicked
+Number on each bend
+Spacing (centre to centre)
+Clear of the bend's ends
+Click anywhere on a bend: its gussets are spread along it.
+Click the edge of the part that gets the tabs, where it sits on the other part (an edge of its top or bottom face), then the face of the other part that gets the slots. Both flat patterns get them.
+Face on one side
+Thickness (empty: the sheet's own)
+Click the top or bottom face of the sheet: the faces joined to it on that side are moved in half the thickness, as a surface body (for analysis, or to make a part from). The body is left as it is.
+Click a flat face of the sheet next to each relief to fill (bend reliefs beside a flange, corner reliefs); none: every relief made on the part.
+Next to
+None: every relief
+Reliefs
+Where
+In the folded part too (take the reliefs off)
+Filled in the flat pattern only (the default): the flat, its DXF and drawings are cut without these reliefs, while the folded part keeps them (the press tears or stretches the material there). In the folded part too: the reliefs are taken off the part as well.
+Click outside corner edges of a thin-walled solid (a shelled box, an imported part), where two flat walls meet.
+Cut the other wall
+One wall is cut the gap short of the other wall's inside face, square to it, so the two stand apart there: the corner stays open when the body is converted to sheet metal.
+Distance (along each edge)
+Click flat faces of the sheet to break their outside corners only; with none, every outside corner of the part is broken. Corners at a bend are left as they are.
+None: every outside corner
+Click flat faces of the sheet: each gets an X of shallow folds, corner to corner, that stiffens the panel.
+Cross breaks are marked in the flat pattern, Flatten and the DXF (Forming marks layer, with a note); the folds are only a few degrees, so the model is not changed.
+Draw one straight line on the top or bottom face of a flat part of the sheet. Two opposite bends step the sheet over by the height; the first bend is at the line.
+One chain of lines, arcs and splines joined end to end, or an airfoil open at its trailing edge (a blade). Arcs you draw are bends of their own radius; sharp corners get a bend of the radius below. Splines and the surfaces of an airfoil are formed (rolled to shape): no bend lines in the flat pattern. A circle on its own is rolled into a cylinder, leaving the seam gap.
+Trim where it would run into itself (cut one end back)
+Cut back
+The end of the profile (an airfoil: its lower skin)
+The end that needs less
+The start of the profile (an airfoil: its upper skin)
+Sketch or 3D sketch with the axis line
+Axis line
+The line runs from the bottom centre to the top centre: its length is the height and it places the part. Change the line (or its dimension) to change the height.
+Bottom End
+Top End
+From a 3D sketch, X is level, square to the line (the model X axis when the line is upright); Y is square to both, toward the top. Offset the top for an eccentric reducer or an offset transition.
+X lies in the sketch plane, square to the line; Y is out of the sketch plane. Offset the top for an eccentric reducer or an offset transition.
+A cone can be rolled from one part, or from two or more equal parts welded together.
+With a flat-sided end the transition is made from two or more equal parts welded together; the number of parts must divide its number of sides (a square: 2 or 4).
+Spigots
+Straight spigot at the bottom end
+Straight spigot at the top end
+Spigot bend radius at the corners (empty: the thickness)
+A straight length of the end’s shape (0: none), from the flange’s inner face if there is a flange. Spigots and flanges are inside the axis line’s length: the taper is what is left, so the whole part is as long as the line. A round spigot is rolled; a flat-sided one is bent at its corners. Its seams start where the taper’s do.
+Flange at the bottom end
+Flange at the top end
+Mounted
+On the end (butt): opening the part’s inside size
+Slipped over the end: opening the part’s outside size and a clearance
+Clearance round the part (all round)
+Part’s end in from the flange’s face (0: flush)
+Bolt holes on a round flange
+Bolt circle diameter (0: the middle of the flange)
+Flat-sided flange: holes at most this far apart
+Each flange is a flat ring of its own (a body: cut it from plate), out past the end by its thickness. Its opening is the inside of the part at that end. A round flange has its holes evenly on the bolt circle, straddling X; a flat-sided one has a hole at each corner of a line round the middle of the flange and more along each side, evenly, at most the pitch apart.
+Bends per corner
+Forming lines per corner
+Bends round the whole part
+Forming lines round the whole part
+Each part has its own flat pattern, developed by triangulation at the neutral layer. The curved corners (cones) get forming lines in the flat pattern and DXF, each with the angle to form along it (for rolling or bump forming).
+Each part has its own flat pattern, developed by triangulation at the neutral layer; every bend is a bend line (angle, up / down) in the flat pattern and DXF.
+Click the flat end face of the part (the end of its wall: a duct, a pipe, a sheet metal part, round or flat-sided). A part made in pieces: click each piece’s end face. Click more ends for a flange on each, both ends of a duct or the ends of other parts, all the same size outside.
+End face
+No end face picked
+Gaps between the pieces closed up to
+Flange
+Bolt circle diameter on a round flange (0: the middle of the flange)
+The flange goes on the end, out past it by its thickness; its opening is the inside of the end.
+The flange slips over the end: its opening is the outside of the end and the clearance all round, and the end goes through it to sit flush with its outer face (or in from it by the offset).
+Click straight edges on the top or bottom face of the sheet. The hem folds back over the face the edge belongs to (Flip direction for the other face).
+A curl at the radius, with no straight leg.
+Bent past 180° at the radius; the leg runs back until it touches the sheet.
+Folded right back and pressed flat onto the sheet.
+Folded right back, leaving the gap between the two layers.
+Click straight edges on the top or bottom face of the sheet. The flange rises on the side of the face the edge belongs to (Flip direction to reverse).
+Flange Width
+A width in its middle
+Along the edge
+Offsets from its ends
+The whole edge
+From the start
+From the end
+Reliefs inside the width
+Every flange the same way as the first edge’s
+Corner to corner (square ends)
+Mitred (meet on the diagonal)
+Overlap (one covers the other's end)
+Where the flanges meet
+Overlap (% of the thickness)
+V cutout (as formed from the flat; lens-shaped opening)
+Circular cutout
+Cutout in the bend region
+Square cutout
+U cutout (open to the corner)
+V cutout (open to the corner)
+Cutout diameter
+Cutout size
+Cutout offset (in from the corner)
+Also where they meet flanges made before
+For flanges picked in this feature that meet at a corner, and (ticked above) where a flange meets one made in an earlier feature: that one is cut back to this one's bend line, as if both were made together, and the corner is made the same way. Corner to corner: each runs square up to the other's inside face, their inside edges the gap apart, the outside corner left open; the bends end in a V cutout. Mitred: the two meet on the diagonal, the gap apart. Overlap: one runs on to cover the other's end (bends included), the other runs up to it, leaving the gap. Flanges at other angles than 90° (leaning in or out) or edges meeting at another angle: the walls are cut back or run on to meet in the same way, and the bends are cut along a line in the flat that keeps them the gap apart, every edge cut square to the sheet (as a laser cuts it).
+A relief is cut where a bend ends next to material that does not bend with it.
+Corner
+None picked: every corner of the body
+Click a face of a flange next to each corner to relieve (each can have a relief of its own: add one Corner Relief for each kind); none picked: every corner where two bends meet.
+U (round end, open to the corner)
+V (open to the corner)
+Offset (in from the corner)
+Cut at every corner where two bends meet, so the bends can form without the material crowding.
+No corners picked: every corner of the body is closed
+Click a face of a flange next to each corner to close; the flange it meets is found automatically. The flange you click overlaps the other (Overlap) or tucks under it (Underlap).
+Butt (square ends, each to the other's inside face)
+Mitre (ends meet on the diagonal)
+Overlap (covers the other flange's end)
+Closed (the bends meet on the diagonal: a closed 3-bend corner)
+For corners between flanges (at other angles than 90°, the walls are cut back or run on to meet and the bends are cut in the flat to keep the gap, every edge square to the sheet). Bend region: V cutout runs each bend on as it would form from the flat (a lens-shaped opening is left between them); Closed meets them on the diagonal with the gap.
+Click a flat face of the sheet metal part: it stays where it is and the part unbends flat around it. Features after this one are made on the flat part (e.g. cuts across bends); add a Bend feature to fold it again.
+Folds an unbent sheet metal part back into its bent shape, keeping what was done to it while flat.
+Click a flat face of a body of even thickness, e.g. a sheet metal part from a STEP file. The whole sheet is followed from that face: its bends keep their own radius and angle, including bends that run straight into each other (rolled shapes). A body curved other than in plain bends (a square-to-round transition, a cone or reducer from another program) is unrolled at the neutral layer; for a cone you can click its curved face. On a sharp-cornered body (e.g. a shelled box) every sharp edge becomes a bend of the radius below. Also works on a knitted surface made of flat faces, and on a curved surface that is curved one way only (e.g. a copied fan blade): it is rolled from the flat.
+Thickness (instead of the body's)
+Rip edge
+Rips (optional): click straight edges of the body to leave apart instead of bending them (a corner of a box, say): the faces either side meet at a seam in the flat pattern.
+None: where the faces can be reached by bends, they are bent
+Bends of their own (optional): click sharp edges to bend at the radius below instead of the radius for every sharp edge.
+None: every sharp edge at the one radius
+Their bend radius (inside)
+Kept face
+Faces to keep (optional): click faces on the other side of the sheet from the fixed face that must stay where they are, for example the bottom of a flange that sets an overall height. There the thickness goes the other way; the bends next to them follow.
+None: the thickness goes away from the fixed face everywhere
+How closely the rolled sheet follows the surface. Smaller: more, shorter bends.
+Bend radius (inside, every bend)
+Bend radius for sharp edges (inside)
+Guide (optional)
+Guide controls
+Use one closed profile without holes or Thin, with an open path and guide. Both curves must span the same normal sections. Orientation keeps the profile size; the guide need not touch its boundary. Section size uniformly scales the profile; the guide must start on its boundary. Contact is checked to 0.0001 mm.
+CAD constraints (requires free endpoints)
+CAD constraints (two profiles)
+Guide construction
+Across guide seams
+G1 — Tangent
+G2 — Curvature
+Native guide edges constrain the CAD patches to 0.0001 mm. Requires two profiles without Thin Feature; holes are lofted straight between the profiles, without the guides. Across guide seams controls the joins along shared guides; original profile corners are not smoothed. Incompatible constraints report an error without lowering continuity.
+Press
+Sliding
+Snug
+Gap (empty: the print profile’s for that fit)
+Click the faces that fit against another part: flat faces move in, a pin gets thinner, a hole wider, by the gap.
+Knuckles
+Knuckle diameter
+Pin diameter
+Gap (empty: 0.4)
+Click the straight edge it turns about. Two bodies are made, printed together and turning on the pin: join each to its part with Combine.
+Split at (a plane)
+Dowels
+Dowel diameter
+Hole depth each side
+Clearance each side (empty: the profile’s snug fit)
