@@ -3798,3 +3798,9 @@ Open GitHub Issue
 The issue page opened in your browser: submit it there to send the report.
 Copy Text
 Report copied.
+Tour: Back
+Tour: Finish
+A one-minute look round the window. Use <b>Next</b> (or → / Enter); <b>Esc</b> ends the tour.
+<b>Middle mouse</b>: turn · <b>Shift + right mouse</b>: pan · <b>wheel</b>: zoom · <b>F</b>: zoom to fit. Click faces, edges and vertices to pick them; the arrows turn the view in steps.
+Click <b>Top Plane</b> here, then <b>Sketch</b> (Sketch tab). Draw with <b>R</b> (rectangle), <b>L</b> (line) or <b>C</b> (circle), dimension with <b>D</b>, close the sketch and click <b>Extrude</b>.
+Press <b>Ctrl+K</b> (or click the magnifier) and type part of a command's name. Help ▸ Keyboard Shortcuts lists the controls, and you can give commands keys of your own.

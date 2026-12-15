@@ -6486,6 +6486,7 @@ export class UI {
     const bub = el('div', { class: 'tour-bubble' });
     root.append(hole, bub);
     document.body.appendChild(root);
+    const TL = (s) => { const k = { Back: 'Tour: Back', Finish: 'Tour: Finish' }[s]; if (k) { const v = tr(k); return v === k ? s : v; } return tr(s); };
     const finish = (sample = false) => {
       root.remove();
       document.removeEventListener('keydown', onKey, true);
@@ -6504,9 +6505,9 @@ export class UI {
         const pad = 4;
         Object.assign(hole.style, { display: 'block', left: r.left - pad + 'px', top: r.top - pad + 'px', width: r.width + 2 * pad + 'px', height: r.height + 2 * pad + 'px' });
       } else Object.assign(hole.style, { display: 'block', left: W / 2 + 'px', top: H / 2 + 'px', width: '0px', height: '0px' });
-      bub.innerHTML = `<div class="tb-n">${i + 1} / ${steps.length}</div><div class="tb-t">${esc(st.title)}</div><div class="tb-x">${st.text}</div>`;
+      bub.innerHTML = `<div class="tb-n">${i + 1} / ${steps.length}</div><div class="tb-t">${esc(tr(st.title))}</div><div class="tb-x">${tr(st.text)}</div>`;
       const nav = el('div', { class: 'tb-nav' });
-      const btn = (label, fn, primary = false) => { const b = el('button', { class: 'pm-btn' + (primary ? ' primary' : '') }, esc(label)); b.onclick = fn; nav.appendChild(b); };
+      const btn = (label, fn, primary = false) => { const b = el('button', { class: 'pm-btn' + (primary ? ' primary' : '') }, esc(TL(label))); b.onclick = fn; nav.appendChild(b); };
       if (!st.end) btn('Skip the tour', () => finish());
       if (i > 0) btn('Back', () => { i--; show(); });
       if (st.end) { btn('Open the Sample Part', () => finish(true)); btn('Finish', () => finish(), true); } else btn('Next', () => { i++; show(); }, true);

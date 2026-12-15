@@ -3798,3 +3798,9 @@
 3798|La page du ticket s'est ouverte dans votre navigateur : validez-la là-bas pour envoyer le rapport.
 3799|Copier le texte
 3800|Rapport copié.
+3801|Précédent
+3802|Terminer
+3803|Un tour de la fenêtre en une minute. Utilisez <b>Suivant</b> (ou → / Entrée) ; <b>Échap</b> met fin à la visite.
+3804|<b>Bouton central</b> : tourner · <b>Maj + clic droit</b> : déplacer · <b>molette</b> : zoom · <b>F</b> : ajuster le zoom. Cliquez sur les faces, arêtes et sommets pour les sélectionner ; les flèches font tourner la vue par pas.
+3805|Cliquez ici sur <b>Plan de dessus</b>, puis sur <b>Esquisse</b> (onglet Esquisse). Dessinez avec <b>R</b> (rectangle), <b>L</b> (ligne) ou <b>C</b> (cercle), cotez avec <b>D</b>, fermez l'esquisse et cliquez sur <b>Extrusion</b>.
+3806|Appuyez sur <b>Ctrl+K</b> (ou cliquez sur la loupe) et tapez une partie du nom d'une commande. Aide ▸ Raccourcis clavier liste les commandes, et vous pouvez attribuer vos propres touches.

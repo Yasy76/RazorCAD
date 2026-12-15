@@ -3695,4 +3695,10 @@ export default {
   "The issue page opened in your browser: submit it there to send the report.": "La page du ticket s'est ouverte dans votre navigateur : validez-la là-bas pour envoyer le rapport.",
   "Copy Text": "Copier le texte",
   "Report copied.": "Rapport copié.",
+  "Tour: Back": "Précédent",
+  "Tour: Finish": "Terminer",
+  "A one-minute look round the window. Use <b>Next</b> (or → / Enter); <b>Esc</b> ends the tour.": "Un tour de la fenêtre en une minute. Utilisez <b>Suivant</b> (ou → / Entrée) ; <b>Échap</b> met fin à la visite.",
+  "<b>Middle mouse</b>: turn · <b>Shift + right mouse</b>: pan · <b>wheel</b>: zoom · <b>F</b>: zoom to fit. Click faces, edges and vertices to pick them; the arrows turn the view in steps.": "<b>Bouton central</b> : tourner · <b>Maj + clic droit</b> : déplacer · <b>molette</b> : zoom · <b>F</b> : ajuster le zoom. Cliquez sur les faces, arêtes et sommets pour les sélectionner ; les flèches font tourner la vue par pas.",
+  "Click <b>Top Plane</b> here, then <b>Sketch</b> (Sketch tab). Draw with <b>R</b> (rectangle), <b>L</b> (line) or <b>C</b> (circle), dimension with <b>D</b>, close the sketch and click <b>Extrude</b>.": "Cliquez ici sur <b>Plan de dessus</b>, puis sur <b>Esquisse</b> (onglet Esquisse). Dessinez avec <b>R</b> (rectangle), <b>L</b> (ligne) ou <b>C</b> (cercle), cotez avec <b>D</b>, fermez l'esquisse et cliquez sur <b>Extrusion</b>.",
+  "Press <b>Ctrl+K</b> (or click the magnifier) and type part of a command's name. Help ▸ Keyboard Shortcuts lists the controls, and you can give commands keys of your own.": "Appuyez sur <b>Ctrl+K</b> (ou cliquez sur la loupe) et tapez une partie du nom d'une commande. Aide ▸ Raccourcis clavier liste les commandes, et vous pouvez attribuer vos propres touches.",
 };
