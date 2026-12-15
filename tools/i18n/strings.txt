@@ -2937,3 +2937,572 @@ Open the document as it was at this revision (a new, unsaved copy)
 New Revision
 Initial release
 The document as it is now is kept with the revision.
+Assembly Hole: click points on a flat face of a component for the holes; they go through the components behind it.
+Configuration(s)
+Insert a part as a component. It is placed beside what is there; then drag it or add mates.
+in this assembly
+has configurations: which one should the component use?
+Layout made: its sketches are the assembly's, in its coordinates; parts edited in context take them.
+YZ plane (x = 0)
+XZ plane (y = 0)
+XY plane (z = 0)
+Overlap volume
+As separate files, each part is saved as a .rcad file and each sub-assembly as a .rasm file beside the assembly, so each can be opened and changed on its own; the assembly uses those files. As one file, they all stay inside the assembly file.
+Layout: the assembly's own sketches, in its coordinates (double-click to edit them); parts edited in context take them
+The mate is shown applied. ✔ keeps it and starts the next one; Esc closes.
+Click edges, circles or points; then click where the dimension goes. Esc to finish.
+Click the end: lines go on from there; Esc ends the chain. Near horizontal or vertical locks square (hold Alt to draw freely).
+Pick a RazorCAD part (.rcad) or assembly (.rasm); open a STEP / STL file first and save it
+Click the corners of the outline round the part to break out; click the first corner again to close it.
+Letter
+Characteristic
+Tolerance
+Diameter zone (Ø)
+Material condition
+Primary datum
+Secondary datum
+Tertiary datum
+Roughness / text
+Weld
+Length (- pitch)
+All around
+Field weld
+Tail (process)
+Baseline (each from the edge)
+Chain (feature to feature)
+Ordinate (values from a corner)
+Spread labels that would overlap
+For the selected views, or every view on the sheet. Sizes already given in a view are not added again; Ctrl+Z takes them all away.
+Values typed in the table
+Add Column
+Table placed: drag it where you want it; double-click it to change it.
+Line type
+Value:
+Prefix
+Suffix
+Override text
+Sheet size
+Landscape
+Portrait
+First angle (ISO / Europe)
+Third angle (ANSI / USA)
+Views placed with the sheet scale follow it. Changing the projection swaps where projected views show which side.
+Drawing name
+Text height
+Decimals
+These fill the title block. Title, drawing number and material are taken from the part when you add its first view.
+Some views could not be drawn; the PDF leaves them out
+Snaps to the views’ points and to other sketch lines’ ends, corners and centres. Near horizontal or vertical locks square; hold Alt to draw freely. A sketch started on a view’s point moves with that view.
+Angle in degrees (counter-clockwise); Enter applies it
+Click the base edge or point first, then each point or edge to dimension from it; the dimensions stack one above the other.
+Leaves out the middle of a long part; dimensions across it keep the true length.
+Click on the sheet for a note; click an edge first to add a leader.
+Click two lines (or two points); the centerline runs between them.
+Middle or right mouse button drags the sheet, the wheel zooms, F fits the sheet. Drag views and annotations to move them; double-click to edit; Del deletes.
+Drawing No.
+Drawn
+Checked
+Approved
+General tolerances
+Click a step to change it. ✔ keeps the exploded view (shown exploded); the model itself does not move.
+collapse
+explode
+first
+third
+Second angle
+no formed bends
+, and the pre-hole (the collar laid flat).
+Kind
+Second depth
+Total length
+Outside diameter
+Flange thickness
+Round to rectangle
+Along X
+Along Y
+Along Z
+Faces of solid or surface bodies, flat or curved. The copies become surface bodies; the bodies themselves are not changed.
+Pick the surface bodies that together enclose a volume (or an STL mesh that came in as a surface). They are sewn together and made into one solid. If they leave gaps, the message says how many open edges there are: raise the gap tolerance, or close the holes with Repair Mesh.
+Pick the surface body to repair, e.g. an STL with small missing pieces (an STL that is not closed comes in as a surface body). Every hole — a loop of edges with a face on one side only — is closed: flat holes with one flat face, curved ones with a filling surface, holes in a mesh with triangles. Then it is made into a solid.
+Big meshes (e.g. 3D printing models) are simplified on import: the triangles that change the shape least are merged. Around 80,000 keeps the detail and stays quick; much more gets slow and can run out of memory.
+Definition
+Show All
+Y (Top plane XZ, Front XY)
+Z (Top plane XY, Front XZ)
+as Windows is set
+General
+Units and Axes
+this assembly
+this drawing
+this part
+Units
+Units for new parts
+New parts and assemblies start in these units.
+Up axis
+For new parts.
+Remember each tool's last settings
+Each tool starts with its own settings again.
+Forget Them
+A new feature starts with the options its tool was last used with (end condition, direction, depth, sizes and the ticks), each tool its own, Extrude Cut apart from Extrude. What it was made on (sketch, faces, edges) is picked each time, and a value written as an expression is not kept.
+Saving
+Auto-save
+Every 20 seconds
+Every minute
+Every 5 minutes
+Unsaved changes of a part that has been saved are kept beside its file (Name.autosave.rcad), to recover after a crash.
+In the desktop app (RazorCAD.exe).
+Updates
+Check for updates when RazorCAD starts (once a day; only GitHub is asked)
+Check for Updates Now…
+Window
+Toolbar icons
+Sketch toolbar
+3D View
+For every part and assembly (View ▸ Perspective). Renders use it too.
+Mouse buttons
+Mouse only: middle pans, middle + left or right rotates
+(none found)
+Use a 3D mouse
+3D mouse
+3D mouse speed
+Move the view, not the model (every axis the other way)
+Push, pull, tilt and twist the cap to pan, zoom and turn the view; a button fits the view. In the Windows app the device is found by itself; in a browser, Chrome or Edge asks which one.
+This browser can't read a 3D mouse (use the Windows app, or Chrome or Edge).
+Mouse only: drag with the middle button to pan; hold the middle button and the left (or right) one too to rotate; hold the middle button and click the left (or right) one, then drag up and down, to zoom. The wheel zooms either way.
+Format
+AP242 is the newest, and what most programs read. AP214 and AP203 are for older programs. Semantic PMI (datums, tolerances) is written in AP242 files in millimetres.
+Units in the file
+Write the bodies' colours
+Author
+your name
+Organisation
+Written in the file's header. For parts, bodies and assemblies.
+Quality
+How finely curved faces are cut into triangles. 3D printing uses its print profile.
+Layers, colours, line types and options for flat patterns and faces written to DXF.
+Sheet Metal Gauges
+None of your own yet: save one from a sheet metal feature's Gauge row (Save…).
+Stock Sheets
+Write the sheets as width x length, separated by commas: 1200 x 2400, 1500 x 3000
+Sheets (mm)
+Margin all round (mm)
+A flat pattern bigger than every sheet is flagged in Body Properties, Flatten and the DXF preview: split it into parts, or cut it from coil.
+Cost Estimate
+Currency
+Material, per kg
+Cutting, per metre
+Per pierce
+Per bend
+Setup, per part
+Material by the flat's rectangle (what is cut from the sheet), not its area
+Shown in Body Properties for each sheet metal body. Sheet Metal Cost (on the Sheet Metal tab) lists every sheet metal body of the part and saves it as CSV.
+Open Example Part (Tutorial)
+Import Point Cloud (PLY, XYZ)…
+Export ▸ glTF (.glb) for web and AR…
+Export ▸ Duct Patterns (DXF)…
+Part properties changed.
+Undo History…
+Done Showing Hidden Bodies
+3D Annotations…
+Render…
+Decals…
+User Manual
+Report a Problem…
+Save As… (Ctrl+Shift+S)
+Core and Cavity
+Sprue and Runners
+Spool Drawing
+Harness Formboard
+End Flange
+Break Corner
+Relief Patch
+Sheet Metal Cost
+Blank Size (drawn part)
+Nest Flat Patterns
+Print Profile
+Place on Bed
+Show Bed
+Auto-Orient
+Check Printability
+Overhang Map
+Thickness Map
+Export for Printing
+Export STL for Printing
+Open in Slicer
+Calibrate Fits
+Render
+Quick Render
+Realistic View
+Lighting
+Spotlights
+Add Spotlight
+Add Appearance
+Appearances
+Decal
+Decals
+Export glTF
+3D Annotation
+DFM Check
+Thickness Analysis
+Undercut Check
+Model with Claude: describe a part or a change
+Your own toolbar (right-click to rename or delete it)
+New toolbar (your own, with any tools)
+More commands
+More
+RazorCAD in your browser.
+Save downloads the file and Open reads one from your PC. There is no auto-save, Windows fonts or Ask Claude sign-in here:
+get the Windows app
+for those.
+3D Print
+Name of the toolbar (it appears as a tab next to the others):
+My Tools
+Rename Toolbar
+New name:
+Ribbon hidden: click a tab (or View ▸ Show Ribbon) to bring it back. The menus, command search (Ctrl+K) and your own shortcuts reach every command.
+Ribbon shown.
+Show Ribbon
+Hide Ribbon
+Plug-ins…
+Removed from the toolbar.
+(yours)
+Toolbar
+New…
+Add Separator
+Reset
+Sketch toolbar layout
+Add any command to your toolbar. Drag its buttons on the toolbar to rearrange them, or drag one off the toolbar to remove it.
+Built-in toolbar: drag its buttons to rearrange them; hidden buttons can be shown again here. To gather tools from several toolbars, make a toolbar of your own (New…).
+A new appearance on the selected faces or bodies (nothing selected: the whole part)
++ Add Appearance
+Render the view with its appearances
+Spotlights for renders and the realistic view: place and aim them in the view
++ Spotlight
+The bodies’ materials and colours (Edit Material, Body Properties): every appearance below goes over them
+Edit Appearance
+Rename Appearance
+Copy Appearance
+Move Up
+Move Down
+Each appearance goes over those above it: one lower in the list wins where they meet (drag to change the order). Double-click one to edit it; right-click to suppress, copy or delete it.
+Apply to
+Every face of every body. (Click a face in the view to apply it to faces instead.)
+Category
+Colour
+Back to the library colour
+Texture
+Its holes are see-through (in the view and in renders, shadows too): the face looks like the mesh without it being modelled.
+Lights
+Off (suppressed)
++ Add Spotlight
+Warm (tungsten, about 2700 K)
+Warm white (about 3500 K)
+Neutral white
+Daylight (about 6500 K)
+Cool blue
+Green
+Blue
+Brightness
+Cone angle
+Soft edge
+Casts shadows
+Place and aim
+Light at
+Aimed at
+Point the light at the middle of the part
+Aim at the Part
+Put the light where the view looks from, pointing where it looks (as far away as it is now)
+Light from the View
+Scene lighting
+Scene light
+Scene key light (renders)
+Spotlights: they light renders and the realistic view (Render ▸ Spotlights)
+(off)
+Edit Spotlights
+Turn On
+Turn Off
+All configurations in a table: variable values and suppressed features (CSV in / out)
+Design Table…
+the part as modelled
+Double-click a configuration to show it. While one is shown, Suppress / Unsuppress in the tree changes that configuration only; its variable values are set in the Design Table.
+Sheet Metal Bodies
+not specified
+(part material)
+, thickness and flat pattern
+Rolled back (below the rollback bar)
+Rollback bar: drag it up to roll the part back and insert features there; drag it to the bottom to roll forward
+Linear Pattern of the Folder…
+Circular Pattern of the Folder…
+Save as Library Feature…
+Delete Folder (keep its features)
+Close the Property panel or sketch before rearranging the tree
+Layers
+Layer
+Include
+Bend note text
+Words for your press brake, with
+Move the selected lines to another layer (its colour and line type)
+Line type of the selected lines (By layer: the layer's)
+By layer
+Delete the selected lines (Del)
+Undo the last change (Ctrl+Z)
+Put back every deleted or changed line
+Restore All
+Zoom to fit (double-click)
+Nothing selected
+Use these settings for later exports
+DXF settings saved.
+New conversation. Describe a part or a change.
+Model
+Start a new conversation (Claude forgets the earlier messages)
+New chat
+You
+My Claude subscription (Claude Code on this PC)
+An Anthropic API key
+The key is kept on this PC in the RazorCAD data folder and is only sent to api.anthropic.com.
+The key is kept in this browser and only sent to api.anthropic.com.
+A key is saved (enter a new key to replace it)
+An API key is saved.
+No API key saved yet.
+Looking for Claude Code…
+✓ Signed in to your Claude subscription.
+Not signed in yet.
+Sign In Again…
+Sign In…
+Finish signing in in the window that opened (and your browser), then click Check Again.
+Check Again
+Claude API key removed.
+That does not look like an Anthropic API key (they start with "sk-ant-"). Save it anyway?
+Claude settings saved.
+That body no longer exists
+Geometry
+(no material: 1.00 assumed)
+Property name
+No custom properties yet (e.g. Part number, Supplier, Finish).
+Delete property
+State
+Unbent (flat)
+Cost estimate
+Set the rates in Settings ▸ Sheet Metal (per kg, per metre cut, per pierce, per bend, setup).
+Each
+Hide Construction Lines
+Show Construction Lines
+Accept Found References
+Update Context
+Folder
+the two points
+the point
+OK and start another
+Save These Settings As…
+Save Settings
+Select the edges first: their vertices are listed here.
+Points along the edges
+The edge the point is on
+Remove this point
+Where along the edge, from its start (the point is marked in the view)
+A share of the edge's length, or a distance from its start
+% of its length
+mm from its start
+Radius there
+A point half way along an edge, with the fillet's radius: then set where it is and its radius
+Add Point
+Then click on one of the fillet's edges in the view, where the point goes
+Click the Edge…
+Add by Clicking
+Click on one of the fillet's edges where the point goes
+The radius runs smoothly along each edge from its start through its points to its end. A point is placed by the share of the edge's length from its start, or a distance from its start (each point is marked in the view); Add by Clicking puts one where you click on an edge.
+Select the edges first, then add points along them.
+Open its Property panel
+It has no sizes to change here: Edit Feature for its settings.
+Type a size and press Enter. Esc closes.
+Dimension ID
+The values that use it are changed to the new name.
+Click vertices on the model.
+No corners selected
+(missing)
+Click a segment (or point) of a sketch or 3D sketch in the view, then the last one of the run: the segments between are the route. Or choose a sketch above for all of it.
+: click the last one of this run
+The whole sketch is the route. Click a segment (or point) in the view, then the last one of the run, to use part of it.
+Use the Whole Sketch
+No curves yet
++ Add a curve…
+— choose the boundary —
+— choose the trim tool —
+(no file)
+STEP (exact B-rep solid)
+Parallel (0°)
+Perpendicular (90°)
+an edge
+a vertex
+a cylindrical or conical face
+a bore or a shaft (a cylindrical face)
+a face (flat or curved)
+a flat face
+✔ Sketch line (picked in canvas)
+✔ Model edge (picked on the model)
+✔ Cylindrical face (picked on the model)
+— select a reference point —
+✔ Vertex picked on the model
+— click a vertex on the model —
+✔ Face picked on the model
+— click a face on the model (flat or curved) —
+— click a flat face on the model —
+— None —
+— select a sketch line —
+Condition
+Click the vertex the holes go up to.
+Select the plane or flat face the holes go up to.
+Click points on a face for the holes.
+Pick end vertex in canvas
+Pick end surface in canvas
+Click the vertex the revolution goes up to.
+Select the plane or flat face the revolution goes up to.
+second side’s end
+Pick start surface in canvas
+Pick second side surface in canvas
+Edit Sketch Pattern
+Sketch Pattern
+Entities to pattern
+Select entities in the sketch
+Direction / path
+By angle
+Pick a line or curve
+; spacing measured along the path (copies stop at an open end)
+Instances 1 (includes original)
+Spacing 1
+Angle 1
+Rotate instances with the path
+Instances 2 (1 disables)
+Spacing 2
+Angle 2
+Sketch Patterns
+Projection Source
+Projection source
+All earlier geometry
+Model edges / sections only
+Source
+Use mouse distance
+Linked offset
+On: the offset follows its source (sketch entities or model edges) and keeps one editable offset dimension. Off: a single offset — plain geometry with no link.
+Select chain
+Offset a connected chain of sketch curves or model edges. Turn off to offset only the clicked entity.
+Linked: the offset updates when the source changes; its distance stays editable.
+Single: the offset is created once as plain geometry and does not follow the source.
+1 (straight)
+2 (quadratic)
+3 (cubic)
+Degree
+(on curve)
+A weight must be a number above 0
+A new control point half way along the leg after this one (the curve changes shape a little)
+Insert After
+Take this control point out of the spline; its two legs are joined
+Control points
+Closed: the curve runs round smoothly, with no join, near its control points (the polygon closes too). Open: it starts and ends on the first and last control points.
+Closed
+Weighted control points
+The spline leaves each end along the polygon's end leg, so a relation on that leg (tangent, collinear) sets its direction there.
+Make it a control-point spline (cubic) that runs through the same points; its control polygon can then be dimensioned and constrained
+Convert to Control-Point Spline
+Drag a fit point to move it with its tangent handle. Drag a handle to change tangent direction and strength. The dashed handle lines accept length, angle, parallel and other line constraints.
+Drag the points it runs through to reshape it; drag the curve to move it. Convert it, or draw a Control-Point Spline, for control points, weights and a degree to choose.
+Major radius
+Minor radius
+Center X
+Center Y
+Delete selected
+line ·
+rectangle ·
+circle ·
+arc ·
+spline ·
+polygon ·
+dimension ·
+trim ·
+construction ·
+select ·
+delete ·
+Fit gears to the lines
+Set the line lengths to the mesh distance (driving dimensions)
+Delete gear train
+Custom (parameters below)
+Type a NACA 4-digit (e.g. 2412) or 5-digit (e.g. 23012) designation
+out of range
+% chord
+Design lift coefficient
+Reflexed camber line (third digit 1)
+The chord line's length is fixed by other relations or dimensions
+Sharp (closed) trailing edge
+Camber to the other side of the line
+Leading edge at the other end of the line
+Sheet Metal Blade
+Nose radius
+Not changed — the nose radius can't be negative
+Open at the trailing edge
+Delete airfoil
+Sketch Plane
+(now)
+Use this section too
+The arrow in the view moves this section.
+Selected face
+Or click a flat face or a plane in the view to cut from it.
+Or drag the arrow in the view.
+Flip side to view
+Zoom to Fit (F)
+Normal To (Ctrl+8)
+View Orientation
+Perspective view (off: orthographic)
+Filter Faces (X)
+Filter Edges (E)
+Filter Vertices (V)
+Filter Solid Bodies (B)
+Filter Planes
+Clear Selection Filters (F5)
+Undo (Ctrl+Z) · its arrow or a right-click: the list of steps
+Redo (Ctrl+Y)
+In a 3D sketch, Ctrl+Z and Ctrl+Y undo and redo its steps one at a time.
+Undo history
+Undone: click to redo up to here
+Click to undo back to just after this step
+Standard planes (Front, Top, Right)
+Show in the view
+Select all
+Deselect all
+not saved yet
+Not saved yet
+Close this part
+New part (Ctrl+N)
+Click up to two items on the components: vertices, edges, faces or the origin planes (turn on Filter Solid Bodies above the view to pick whole components). Click an item again to remove it.
+Click up to two items: vertices, snap points, edges, faces, planes, sketch points or lines (turn on the body filter, B, to pick whole bodies). The point a click would pick is marked as you move. Click an item again to remove it.
+Snap To
+Keep the first item (from it to each next click)
+Pick a second item to measure the distance
+The items touch or intersect.
+Exit Sketch (save)
+Discard changes and exit
+Stack-Up 1
+New stack-up
+Nominal
++ Tol.
+− Tol.
+Sense
+Share (RSS)
++ adds to the gap
+− takes from it
+Add dimension
+Gap required: at least
+at most
+✔ within the requirement
+✘ outside the requirement
+Give each dimension a nominal size (numbers or expressions).
+Add Group
+— click lines in the view
+As the feature
+Line runs through
+Back to Settings
+Timber US
+Timber AU
+Timber NZ
+Example Part
+Splines, a guided loft and a sheet metal tray (the tutorial in the manual)
+an earlier version

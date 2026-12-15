@@ -2937,3 +2937,572 @@
 2937|Nouvelle révision
 2938|Version initiale
 2939|Le document actuel est conservé avec la révision.
+2940|Perçage d'assemblage : cliquez des points sur une face plane d'un composant pour les perçages ; ils traversent les composants situés derrière.
+2941|Configuration(s)
+2942|Insère une pièce comme composant. Elle est placée à côté de l'existant ; faites-la ensuite glisser ou ajoutez des contraintes.
+2943|dans cet assemblage
+2944|a des configurations : laquelle le composant doit-il utiliser ?
+2945|Mise en place créée : ses esquisses sont celles de l'assemblage, dans ses coordonnées ; les pièces modifiées en contexte les reprennent.
+2946|Plan YZ (x = 0)
+2947|Plan XZ (y = 0)
+2948|Plan XY (z = 0)
+2949|Volume de recouvrement
+2950|En fichiers séparés, chaque pièce est enregistrée en fichier .rcad et chaque sous-assemblage en fichier .rasm à côté de l'assemblage, afin que chacun puisse être ouvert et modifié seul ; l'assemblage utilise ces fichiers. En un seul fichier, tout reste dans le fichier d'assemblage.
+2951|Mise en place : les esquisses propres de l'assemblage, dans ses coordonnées (double-clic pour les modifier) ; les pièces modifiées en contexte les reprennent
+2952|La contrainte est montrée appliquée. ✔ la conserve et passe à la suivante ; Échap ferme.
+2953|Cliquez des arêtes, cercles ou points ; puis cliquez l'emplacement de la cote. Échap pour terminer.
+2954|Cliquez la fin : les lignes continuent à partir de là ; Échap termine la chaîne. Proche de l'horizontale ou de la verticale, la ligne se verrouille d'équerre (maintenez Alt pour dessiner librement).
+2955|Choisissez une pièce RazorCAD (.rcad) ou un assemblage (.rasm) ; ouvrez d'abord un fichier STEP / STL et enregistrez-le
+2956|Cliquez les coins du contour autour de la pièce à rompre ; cliquez de nouveau le premier coin pour fermer.
+2957|Lettre
+2958|Caractéristique
+2959|Tolérance
+2960|Zone de diamètre (Ø)
+2961|Condition de matière
+2962|Référence primaire
+2963|Référence secondaire
+2964|Référence tertiaire
+2965|Rugosité / texte
+2966|Soudure
+2967|Longueur (- pas)
+2968|Tout autour
+2969|Soudure sur chantier
+2970|Queue (procédé)
+2971|Cotes parallèles (chacune depuis l'arête)
+2972|Cotes en chaîne (élément à élément)
+2973|Cotes ordonnées (valeurs depuis un coin)
+2974|Écarter les étiquettes qui se chevaucheraient
+2975|Pour les vues sélectionnées, ou toutes les vues de la feuille. Les cotes déjà présentes dans une vue ne sont pas ajoutées de nouveau ; Ctrl+Z les retire toutes.
+2976|Valeurs saisies dans le tableau
+2977|Ajouter une colonne
+2978|Tableau placé : faites-le glisser où vous voulez ; double-cliquez dessus pour le modifier.
+2979|Type de ligne
+2980|Valeur :
+2981|Préfixe
+2982|Suffixe
+2983|Remplacer le texte
+2984|Format de la feuille
+2985|Paysage
+2986|Portrait
+2987|Premier dièdre (ISO / Europe)
+2988|Troisième dièdre (ANSI / USA)
+2989|Les vues placées avec l'échelle de la feuille la suivent. Changer la projection échange le côté où s'affichent les vues projetées.
+2990|Nom de la mise en plan
+2991|Hauteur du texte
+2992|Décimales
+2993|Ils remplissent le cartouche. Le titre, le numéro de plan et le matériau sont repris de la pièce quand vous ajoutez sa première vue.
+2994|Certaines vues n'ont pas pu être tracées ; le PDF les omet
+2995|S'accroche aux points des vues et aux extrémités, coins et centres des autres lignes d'esquisse. Proche de l'horizontale ou de la verticale, la ligne se verrouille d'équerre ; maintenez Alt pour dessiner librement. Une esquisse commencée sur un point d'une vue suit cette vue.
+2996|Angle en degrés (sens antihoraire) ; Entrée l'applique
+2997|Cliquez d'abord l'arête ou le point de base, puis chaque point ou arête à coter depuis celui-ci ; les cotes s'empilent les unes au-dessus des autres.
+2998|Omet le milieu d'une longue pièce ; les cotes qui la traversent gardent la vraie longueur.
+2999|Cliquez sur la feuille pour une note ; cliquez d'abord une arête pour ajouter une ligne de repère.
+3000|Cliquez deux lignes (ou deux points) ; l'axe passe entre elles.
+3001|Le bouton central ou droit de la souris déplace la feuille, la molette zoome, F ajuste la feuille. Faites glisser les vues et annotations pour les déplacer ; double-clic pour modifier ; Suppr supprime.
+3002|N° de plan
+3003|Dessiné
+3004|Vérifié
+3005|Approuvé
+3006|Tolérances générales
+3007|Cliquez une étape pour la modifier. ✔ conserve la vue éclatée (affichée éclatée) ; le modèle lui-même ne bouge pas.
+3008|rassembler
+3009|éclater
+3010|premier
+3011|troisième
+3012|Deuxième angle
+3013|aucun pli formé
+3014|, et le pré-perçage (la collerette mise à plat).
+3015|Genre
+3016|Deuxième profondeur
+3017|Longueur totale
+3018|Diamètre extérieur
+3019|Épaisseur de l'aile
+3020|Rond vers rectangle
+3021|Selon X
+3022|Selon Y
+3023|Selon Z
+3024|Faces de corps volumiques ou surfaciques, planes ou courbes. Les copies deviennent des corps surfaciques ; les corps eux-mêmes ne sont pas modifiés.
+3025|Choisissez les corps surfaciques qui enferment ensemble un volume (ou un maillage STL arrivé comme surface). Ils sont cousus ensemble et transformés en un seul solide. S'il reste des jeux, le message indique combien d'arêtes sont ouvertes : augmentez la tolérance de jeu, ou fermez les trous avec Réparer le maillage.
+3026|Choisissez le corps surfacique à réparer, par ex. un STL avec de petits morceaux manquants (un STL non fermé arrive comme corps surfacique). Chaque trou — une boucle d'arêtes avec une face d'un seul côté — est fermé : les trous plans par une face plane, les trous courbes par une surface de remplissage, les trous d'un maillage par des triangles. Il est ensuite transformé en solide.
+3027|Les gros maillages (ex. modèles d'impression 3D) sont simplifiés à l'import : les triangles qui changent le moins la forme sont fusionnés. Environ 80 000 conservent le détail et restent rapides ; beaucoup plus devient lent et peut manquer de mémoire.
+3028|Définition
+3029|Tout afficher
+3030|Y (plan de dessus XZ, face XY)
+3031|Z (plan de dessus XY, face XZ)
+3032|selon le réglage de Windows
+3033|Général
+3034|Unités et axes
+3035|cet assemblage
+3036|cette mise en plan
+3037|cette pièce
+3038|Unités
+3039|Unités des nouvelles pièces
+3040|Les nouvelles pièces et assemblages démarrent dans ces unités.
+3041|Axe vertical
+3042|Pour les nouvelles pièces.
+3043|Mémoriser les derniers réglages de chaque outil
+3044|Chaque outil redémarre avec ses propres réglages.
+3045|Les oublier
+3046|Une nouvelle fonction démarre avec les options de la dernière utilisation de son outil (condition de fin, direction, profondeur, tailles et cases cochées), chaque outil séparément, Enlèvement d'extrusion distinct d'Extrusion. Ce sur quoi elle est faite (esquisse, faces, arêtes) est choisi à chaque fois, et une valeur écrite comme expression n'est pas conservée.
+3047|Enregistrement
+3048|Enregistrement automatique
+3049|Toutes les 20 secondes
+3050|Toutes les minutes
+3051|Toutes les 5 minutes
+3052|Les modifications non enregistrées d'une pièce déjà enregistrée sont conservées à côté de son fichier (Nom.autosave.rcad), pour la récupérer après un plantage.
+3053|Dans l'application de bureau (RazorCAD.exe).
+3054|Mises à jour
+3055|Rechercher les mises à jour au démarrage de RazorCAD (une fois par jour ; seul GitHub est interrogé)
+3056|Rechercher les mises à jour maintenant…
+3057|Fenêtre
+3058|Icônes de la barre d'outils
+3059|Barre d'outils d'esquisse
+3060|Vue 3D
+3061|Pour chaque pièce et assemblage (Affichage ▸ Perspective). Les rendus l'utilisent aussi.
+3062|Boutons de la souris
+3063|Souris seule : le bouton central déplace, central + gauche ou droit fait tourner
+3064|(aucun trouvé)
+3065|Utiliser une souris 3D
+3066|Souris 3D
+3067|Vitesse de la souris 3D
+3068|Déplacer la vue, pas le modèle (chaque axe dans l'autre sens)
+3069|Poussez, tirez, inclinez et tournez le capuchon pour déplacer, zoomer et tourner la vue ; un bouton ajuste la vue. Dans l'application Windows l'appareil est trouvé seul ; dans un navigateur, Chrome ou Edge demande lequel.
+3070|Ce navigateur ne peut pas lire une souris 3D (utilisez l'application Windows, ou Chrome ou Edge).
+3071|Souris seule : glissez avec le bouton central pour déplacer ; maintenez le bouton central et aussi le gauche (ou le droit) pour tourner ; maintenez le bouton central et cliquez le gauche (ou le droit), puis glissez de haut en bas, pour zoomer. La molette zoome dans les deux cas.
+3072|Format
+3073|AP242 est le plus récent et celui que lisent la plupart des programmes. AP214 et AP203 sont pour d'anciens programmes. Les PMI sémantiques (références, tolérances) sont écrites dans les fichiers AP242 en millimètres.
+3074|Unités dans le fichier
+3075|Écrire les couleurs des corps
+3076|Auteur
+3077|votre nom
+3078|Organisation
+3079|Écrit dans l'en-tête du fichier. Pour les pièces, corps et assemblages.
+3080|Qualité
+3081|Finesse de découpe des faces courbes en triangles. L'impression 3D utilise son profil d'impression.
+3082|Calques, couleurs, types de ligne et options des développés et des faces écrits en DXF.
+3083|Calibres de tôle
+3084|Aucun à vous pour l'instant : enregistrez-en un depuis la ligne Calibre d'une fonction de tôlerie (Enregistrer…).
+3085|Tôles en stock
+3086|Écrivez les tôles sous la forme largeur x longueur, séparées par des virgules : 1200 x 2400, 1500 x 3000
+3087|Tôles (mm)
+3088|Marge tout autour (mm)
+3089|Un développé plus grand que toutes les tôles est signalé dans Propriétés du corps, Déplier et l'aperçu DXF : divisez-le en pièces, ou découpez-le dans une bobine.
+3090|Estimation des coûts
+3091|Devise
+3092|Matière, par kg
+3093|Découpe, par mètre
+3094|Par perçage
+3095|Par pli
+3096|Mise en route, par pièce
+3097|Matière d'après le rectangle du développé (ce qui est coupé dans la tôle), pas sa surface
+3098|Affiché dans Propriétés du corps pour chaque corps de tôlerie. Coût de tôlerie (onglet Tôlerie) liste tous les corps de tôlerie de la pièce et l'enregistre en CSV.
+3099|Ouvrir la pièce d'exemple (tutoriel)
+3100|Importer un nuage de points (PLY, XYZ)…
+3101|Exporter ▸ glTF (.glb) pour le web et la RA…
+3102|Exporter ▸ Développés de conduits (DXF)…
+3103|Propriétés de la pièce modifiées.
+3104|Historique des annulations…
+3105|Fin de l'affichage des corps masqués
+3106|Annotations 3D…
+3107|Rendu…
+3108|Décalcomanies…
+3109|Manuel d'utilisation
+3110|Signaler un problème…
+3111|Enregistrer sous… (Ctrl+Maj+S)
+3112|Noyau et cavité
+3113|Carotte et canaux
+3114|Plan de câblage
+3115|Planche de câblage
+3116|Bord d'extrémité
+3117|Coin cassé
+3118|Pièce de décharge
+3119|Coût de tôlerie
+3120|Taille du flan (pièce emboutie)
+3121|Imbriquer les développés
+3122|Profil d'impression
+3123|Placer sur le plateau
+3124|Afficher le plateau
+3125|Orientation automatique
+3126|Vérifier l'imprimabilité
+3127|Carte des surplombs
+3128|Carte des épaisseurs
+3129|Exporter pour l'impression
+3130|Exporter le STL pour l'impression
+3131|Ouvrir dans le trancheur
+3132|Calibrer les ajustements
+3133|Rendu
+3134|Rendu rapide
+3135|Vue réaliste
+3136|Éclairage
+3137|Projecteurs
+3138|Ajouter un projecteur
+3139|Ajouter une apparence
+3140|Apparences
+3141|Décalcomanie
+3142|Décalcomanies
+3143|Exporter en glTF
+3144|Annotation 3D
+3145|Vérification DFM
+3146|Analyse d'épaisseur
+3147|Vérification de contre-dépouille
+3148|Modéliser avec Claude : décrivez une pièce ou une modification
+3149|Votre propre barre d'outils (clic droit pour la renommer ou la supprimer)
+3150|Nouvelle barre d'outils (la vôtre, avec les outils de votre choix)
+3151|Plus de commandes
+3152|Plus
+3153|RazorCAD dans votre navigateur.
+3154|Enregistrer télécharge le fichier et Ouvrir en lit un depuis votre PC. Il n'y a ici ni enregistrement automatique, ni polices Windows, ni connexion à Demander à Claude :
+3155|prenez l'application Windows
+3156|pour cela.
+3157|Impression 3D
+3158|Nom de la barre d'outils (elle apparaît comme un onglet à côté des autres) :
+3159|Mes outils
+3160|Renommer la barre d'outils
+3161|Nouveau nom :
+3162|Ruban masqué : cliquez un onglet (ou Affichage ▸ Afficher le ruban) pour le rétablir. Les menus, la recherche de commandes (Ctrl+K) et vos propres raccourcis atteignent toutes les commandes.
+3163|Ruban affiché.
+3164|Afficher le ruban
+3165|Masquer le ruban
+3166|Modules…
+3167|Retirée de la barre d'outils.
+3168|(la vôtre)
+3169|Barre d'outils
+3170|Nouvelle…
+3171|Ajouter un séparateur
+3172|Réinitialiser
+3173|Disposition de la barre d'esquisse
+3174|Ajoutez n'importe quelle commande à votre barre d'outils. Faites glisser ses boutons pour les réorganiser, ou hors de la barre pour en retirer un.
+3175|Barre d'outils intégrée : faites glisser ses boutons pour les réorganiser ; les boutons masqués peuvent être réaffichés ici. Pour réunir des outils de plusieurs barres, créez votre propre barre (Nouvelle…).
+3176|Une nouvelle apparence sur les faces ou corps sélectionnés (rien de sélectionné : toute la pièce)
+3177|+ Ajouter une apparence
+3178|Rendre la vue avec ses apparences
+3179|Projecteurs pour les rendus et la vue réaliste : placez-les et orientez-les dans la vue
+3180|+ Projecteur
+3181|Les matériaux et couleurs des corps (Modifier le matériau, Propriétés du corps) : chaque apparence ci-dessous passe par-dessus
+3182|Modifier l'apparence
+3183|Renommer l'apparence
+3184|Copier l'apparence
+3185|Monter
+3186|Descendre
+3187|Chaque apparence passe par-dessus celles qui la précèdent : la plus basse de la liste l'emporte là où elles se rencontrent (faites glisser pour changer l'ordre). Double-cliquez pour en modifier une ; clic droit pour la désactiver, la copier ou la supprimer.
+3188|Appliquer à
+3189|Chaque face de chaque corps. (Cliquez une face dans la vue pour l'appliquer aux faces à la place.)
+3190|Catégorie
+3191|Couleur
+3192|Retour à la couleur de la bibliothèque
+3193|Texture
+3194|Ses trous sont transparents (dans la vue et dans les rendus, ombres comprises) : la face ressemble au maillage sans qu'il soit modélisé.
+3195|Lumières
+3196|Désactivé (supprimé)
+3197|+ Ajouter un projecteur
+3198|Chaud (tungstène, environ 2700 K)
+3199|Blanc chaud (environ 3500 K)
+3200|Blanc neutre
+3201|Lumière du jour (environ 6500 K)
+3202|Bleu froid
+3203|Vert
+3204|Bleu
+3205|Luminosité
+3206|Angle du cône
+3207|Bord doux
+3208|Projette des ombres
+3209|Placer et orienter
+3210|Lumière en
+3211|Orientée vers
+3212|Diriger la lumière vers le milieu de la pièce
+3213|Viser la pièce
+3214|Placer la lumière là d'où la vue regarde, orientée où elle regarde (aussi loin qu'elle l'est maintenant)
+3215|Lumière depuis la vue
+3216|Éclairage de la scène
+3217|Lumière de la scène
+3218|Lumière principale de la scène (rendus)
+3219|Projecteurs : ils éclairent les rendus et la vue réaliste (Rendu ▸ Projecteurs)
+3220|(désactivé)
+3221|Modifier les projecteurs
+3222|Activer
+3223|Désactiver
+3224|Toutes les configurations dans un tableau : valeurs des variables et fonctions supprimées (CSV en entrée / sortie)
+3225|Tableau de conception…
+3226|la pièce telle que modélisée
+3227|Double-cliquez sur une configuration pour l'afficher. Tant qu'elle est affichée, Supprimer / Rétablir dans l'arbre ne modifie que cette configuration ; ses valeurs de variables se règlent dans le Tableau de conception.
+3228|Corps de tôlerie
+3229|non spécifié
+3230|(matériau de la pièce)
+3231|, épaisseur et développé
+3232|Revenu en arrière (sous la barre de retour)
+3233|Barre de retour : faites-la glisser vers le haut pour revenir en arrière et insérer des fonctions à cet endroit ; vers le bas pour avancer
+3234|Répétition linéaire du dossier…
+3235|Répétition circulaire du dossier…
+3236|Enregistrer comme fonction de bibliothèque…
+3237|Supprimer le dossier (garder ses fonctions)
+3238|Fermez le panneau de propriétés ou l'esquisse avant de réorganiser l'arbre
+3239|Calques
+3240|Calque
+3241|Inclure
+3242|Texte de la note de pliage
+3243|Mots pour votre presse plieuse, avec
+3244|Déplacer les lignes sélectionnées vers un autre calque (sa couleur et son type de ligne)
+3245|Type de ligne des lignes sélectionnées (Par calque : celui du calque)
+3246|Par calque
+3247|Supprimer les lignes sélectionnées (Suppr)
+3248|Annuler la dernière modification (Ctrl+Z)
+3249|Remettre chaque ligne supprimée ou modifiée
+3250|Tout restaurer
+3251|Ajuster à l'écran (double-clic)
+3252|Rien de sélectionné
+3253|Utiliser ces réglages pour les exports suivants
+3254|Réglages DXF enregistrés.
+3255|Nouvelle conversation. Décrivez une pièce ou une modification.
+3256|Modèle
+3257|Démarrer une nouvelle conversation (Claude oublie les messages précédents)
+3258|Nouveau chat
+3259|Vous
+3260|Mon abonnement Claude (Claude Code sur ce PC)
+3261|Une clé API Anthropic
+3262|La clé est conservée sur ce PC dans le dossier de données de RazorCAD et n'est envoyée qu'à api.anthropic.com.
+3263|La clé est conservée dans ce navigateur et n'est envoyée qu'à api.anthropic.com.
+3264|Une clé est enregistrée (saisissez-en une nouvelle pour la remplacer)
+3265|Une clé API est enregistrée.
+3266|Aucune clé API enregistrée pour l'instant.
+3267|Recherche de Claude Code…
+3268|✓ Connecté à votre abonnement Claude.
+3269|Pas encore connecté.
+3270|Se reconnecter…
+3271|Se connecter…
+3272|Terminez la connexion dans la fenêtre ouverte (et votre navigateur), puis cliquez Vérifier de nouveau.
+3273|Vérifier de nouveau
+3274|Clé API Claude supprimée.
+3275|Cela ne ressemble pas à une clé API Anthropic (elles commencent par « sk-ant- »). L'enregistrer quand même ?
+3276|Réglages de Claude enregistrés.
+3277|Ce corps n'existe plus
+3278|Géométrie
+3279|(aucun matériau : 1,00 supposé)
+3280|Nom de la propriété
+3281|Aucune propriété personnalisée pour l'instant (ex. Référence, Fournisseur, Finition).
+3282|Supprimer la propriété
+3283|État
+3284|Déplié (à plat)
+3285|Estimation du coût
+3286|Réglez les tarifs dans Paramètres ▸ Tôlerie (par kg, par mètre découpé, par perçage, par pli, mise en route).
+3287|Chaque
+3288|Masquer les lignes de construction
+3289|Afficher les lignes de construction
+3290|Accepter les références trouvées
+3291|Mettre à jour le contexte
+3292|Dossier
+3293|les deux points
+3294|le point
+3295|OK et en démarrer un autre
+3296|Enregistrer ces réglages sous…
+3297|Enregistrer les réglages
+3298|Sélectionnez d'abord les arêtes : leurs sommets sont listés ici.
+3299|Points le long des arêtes
+3300|L'arête sur laquelle se trouve le point
+3301|Supprimer ce point
+3302|Où le long de l'arête, depuis son début (le point est marqué dans la vue)
+3303|Une part de la longueur de l'arête, ou une distance depuis son début
+3304|% de sa longueur
+3305|mm depuis son début
+3306|Rayon à cet endroit
+3307|Un point à mi-chemin d'une arête, avec le rayon du congé : réglez ensuite sa position et son rayon
+3308|Ajouter un point
+3309|Cliquez ensuite sur une des arêtes du congé dans la vue, là où va le point
+3310|Cliquez l'arête…
+3311|Ajouter par clic
+3312|Cliquez sur une des arêtes du congé là où va le point
+3313|Le rayon varie en douceur le long de chaque arête, de son début jusqu'à sa fin en passant par ses points. Un point se place par la part de la longueur de l'arête depuis son début, ou par une distance depuis son début (chaque point est marqué dans la vue) ; Ajouter par clic en place un là où vous cliquez sur une arête.
+3314|Sélectionnez d'abord les arêtes, puis ajoutez des points le long.
+3315|Ouvrir son panneau de propriétés
+3316|Il n'a aucune taille à changer ici : Modifier la fonction pour ses réglages.
+3317|Saisissez une taille et appuyez sur Entrée. Échap ferme.
+3318|Repère de cote
+3319|Les valeurs qui l'utilisent sont changées vers le nouveau nom.
+3320|Cliquez des sommets sur le modèle.
+3321|Aucun coin sélectionné
+3322|(manquant)
+3323|Cliquez un segment (ou point) d'une esquisse ou d'une esquisse 3D dans la vue, puis le dernier de la suite : les segments entre les deux forment le trajet. Ou choisissez ci-dessus une esquisse pour tout le trajet.
+3324|: cliquez le dernier de cette suite
+3325|L'esquisse entière est le trajet. Cliquez un segment (ou point) dans la vue, puis le dernier de la suite, pour n'en utiliser qu'une partie.
+3326|Utiliser toute l'esquisse
+3327|Aucune courbe pour l'instant
+3328|+ Ajouter une courbe…
+3329|— choisir la limite —
+3330|— choisir l'outil d'ajustement —
+3331|(aucun fichier)
+3332|STEP (solide B-rep exact)
+3333|Parallèle (0°)
+3334|Perpendiculaire (90°)
+3335|une arête
+3336|un sommet
+3337|une face cylindrique ou conique
+3338|un alésage ou un arbre (une face cylindrique)
+3339|une face (plane ou courbe)
+3340|une face plane
+3341|✔ Ligne d'esquisse (choisie dans la vue)
+3342|✔ Arête du modèle (choisie sur le modèle)
+3343|✔ Face cylindrique (choisie sur le modèle)
+3344|— choisir un point de référence —
+3345|✔ Sommet choisi sur le modèle
+3346|— cliquez un sommet sur le modèle —
+3347|✔ Face choisie sur le modèle
+3348|— cliquez une face sur le modèle (plane ou courbe) —
+3349|— cliquez une face plane sur le modèle —
+3350|— Aucun —
+3351|— choisir une ligne d'esquisse —
+3352|Condition
+3353|Cliquez le sommet jusqu'où vont les perçages.
+3354|Sélectionnez le plan ou la face plane jusqu'où vont les perçages.
+3355|Cliquez des points sur une face pour les perçages.
+3356|Choisir le sommet de fin dans la vue
+3357|Choisir la surface de fin dans la vue
+3358|Cliquez le sommet jusqu'où va la révolution.
+3359|Sélectionnez le plan ou la face plane jusqu'où va la révolution.
+3360|fin du second côté
+3361|Choisir la surface de début dans la vue
+3362|Choisir la surface du second côté dans la vue
+3363|Modifier la répétition d'esquisse
+3364|Répétition d'esquisse
+3365|Entités à répéter
+3366|Sélectionnez des entités dans l'esquisse
+3367|Direction / trajet
+3368|Par angle
+3369|Choisissez une ligne ou une courbe
+3370|; espacement mesuré le long du trajet (les copies s'arrêtent à une extrémité ouverte)
+3371|Instances 1 (original inclus)
+3372|Espacement 1
+3373|Angle 1
+3374|Faire tourner les instances avec le trajet
+3375|Instances 2 (1 désactive)
+3376|Espacement 2
+3377|Angle 2
+3378|Répétitions d'esquisse
+3379|Source de projection
+3380|Source de projection
+3381|Toute la géométrie précédente
+3382|Arêtes / coupes du modèle seulement
+3383|Source
+3384|Utiliser la distance de la souris
+3385|Décalage lié
+3386|Activé : le décalage suit sa source (entités d'esquisse ou arêtes du modèle) et garde une cote de décalage modifiable. Désactivé : un décalage unique — géométrie simple sans lien.
+3387|Sélectionner la chaîne
+3388|Décale une chaîne connectée de courbes d'esquisse ou d'arêtes du modèle. Désactivez pour ne décaler que l'entité cliquée.
+3389|Lié : le décalage se met à jour quand la source change ; sa distance reste modifiable.
+3390|Unique : le décalage est créé une fois comme géométrie simple et ne suit pas la source.
+3391|1 (droite)
+3392|2 (quadratique)
+3393|3 (cubique)
+3394|Degré
+3395|(sur la courbe)
+3396|Un poids doit être un nombre supérieur à 0
+3397|Un nouveau point de contrôle à mi-chemin du segment après celui-ci (la courbe change un peu de forme)
+3398|Insérer après
+3399|Retirer ce point de contrôle de la spline ; ses deux segments sont réunis
+3400|Points de contrôle
+3401|Fermée : la courbe boucle en douceur, sans raccord, près de ses points de contrôle (le polygone se ferme aussi). Ouverte : elle commence et finit sur le premier et le dernier point de contrôle.
+3402|Fermée
+3403|Points de contrôle pondérés
+3404|La spline quitte chaque extrémité le long du dernier segment du polygone, donc une relation sur ce segment (tangence, colinéarité) y fixe sa direction.
+3405|En faire une spline à points de contrôle (cubique) qui passe par les mêmes points ; son polygone de contrôle peut alors être coté et contraint
+3406|Convertir en spline à points de contrôle
+3407|Faites glisser un point d'ajustement pour le déplacer avec sa poignée de tangente. Faites glisser une poignée pour changer direction et intensité de la tangente. Les lignes pointillées des poignées acceptent des contraintes de longueur, d'angle, de parallélisme et autres contraintes de ligne.
+3408|Faites glisser les points qu'elle traverse pour la remodeler ; faites glisser la courbe pour la déplacer. Convertissez-la, ou tracez une spline à points de contrôle, pour choisir points de contrôle, poids et degré.
+3409|Rayon majeur
+3410|Rayon mineur
+3411|Centre X
+3412|Centre Y
+3413|Supprimer la sélection
+3414|ligne ·
+3415|rectangle ·
+3416|cercle ·
+3417|arc ·
+3418|spline ·
+3419|polygone ·
+3420|cote ·
+3421|ajuster ·
+3422|construction ·
+3423|sélection ·
+3424|supprimer ·
+3425|Ajuster les engrenages aux lignes
+3426|Régler les longueurs de ligne sur la distance du maillage (cotes pilotes)
+3427|Supprimer le train d'engrenages
+3428|Personnalisé (paramètres ci-dessous)
+3429|Saisissez une désignation NACA à 4 chiffres (ex. 2412) ou à 5 chiffres (ex. 23012)
+3430|hors plage
+3431|% de corde
+3432|Coefficient de portance de conception
+3433|Ligne de cambrure réfléchie (troisième chiffre 1)
+3434|La longueur de la corde est fixée par d'autres relations ou cotes
+3435|Bord de fuite pointu (fermé)
+3436|Cambrure de l'autre côté de la ligne
+3437|Bord d'attaque à l'autre bout de la ligne
+3438|Lame de tôlerie
+3439|Rayon du bord d'attaque
+3440|Non modifié — le rayon du bord d'attaque ne peut pas être négatif
+3441|Ouvert au bord de fuite
+3442|Supprimer le profil d'aile
+3443|Plan d'esquisse
+3444|(maintenant)
+3445|Utiliser aussi cette coupe
+3446|La flèche dans la vue déplace cette coupe.
+3447|Face sélectionnée
+3448|Ou cliquez une face plane ou un plan dans la vue pour couper depuis celui-ci.
+3449|Ou faites glisser la flèche dans la vue.
+3450|Inverser le côté à voir
+3451|Ajuster à l'écran (F)
+3452|Normale à (Ctrl+8)
+3453|Orientation de la vue
+3454|Vue en perspective (désactivée : orthographique)
+3455|Filtrer les faces (X)
+3456|Filtrer les arêtes (E)
+3457|Filtrer les sommets (V)
+3458|Filtrer les corps volumiques (B)
+3459|Filtrer les plans
+3460|Effacer les filtres de sélection (F5)
+3461|Annuler (Ctrl+Z) · sa flèche ou un clic droit : la liste des étapes
+3462|Rétablir (Ctrl+Y)
+3463|Dans une esquisse 3D, Ctrl+Z et Ctrl+Y annulent et rétablissent ses étapes une à une.
+3464|Historique des annulations
+3465|Annulé : cliquez pour rétablir jusqu'ici
+3466|Cliquez pour annuler jusqu'à juste après cette étape
+3467|Plans standard (Face, Dessus, Droite)
+3468|Afficher dans la vue
+3469|Tout sélectionner
+3470|Tout désélectionner
+3471|pas encore enregistré
+3472|Pas encore enregistré
+3473|Fermer cette pièce
+3474|Nouvelle pièce (Ctrl+N)
+3475|Cliquez jusqu'à deux éléments sur les composants : sommets, arêtes, faces ou plans d'origine (activez Filtrer les corps volumiques au-dessus de la vue pour choisir des composants entiers). Cliquez de nouveau un élément pour le retirer.
+3476|Cliquez jusqu'à deux éléments : sommets, points d'accrochage, arêtes, faces, plans, points ou lignes d'esquisse (activez le filtre de corps, B, pour choisir des corps entiers). Le point qu'un clic choisirait est marqué pendant le déplacement. Cliquez de nouveau un élément pour le retirer.
+3477|Accrocher à
+3478|Garder le premier élément (de lui vers chaque clic suivant)
+3479|Choisissez un deuxième élément pour mesurer la distance
+3480|Les éléments se touchent ou se coupent.
+3481|Quitter l'esquisse (enregistrer)
+3482|Annuler les modifications et quitter
+3483|Chaîne de cotes 1
+3484|Nouvelle chaîne de cotes
+3485|Nominal
+3486|+ Tol.
+3487|− Tol.
+3488|Sens
+3489|Quadratique (RSS)
+3490|+ s'ajoute à l'intervalle
+3491|− le réduit
+3492|Ajouter une cote
+3493|Intervalle exigé : au moins
+3494|au plus
+3495|✔ dans l'exigence
+3496|✘ hors de l'exigence
+3497|Donnez à chaque cote une taille nominale (nombres ou expressions).
+3498|Ajouter un groupe
+3499|— cliquez des lignes dans la vue
+3500|Comme la fonction
+3501|La ligne passe par
+3502|Retour aux réglages
+3503|Bois US
+3504|Bois AU
+3505|Bois NZ
+3506|Pièce d'exemple
+3507|Splines, un lissage guidé et un bac de tôlerie (le tutoriel du manuel)
+3508|une version antérieure
