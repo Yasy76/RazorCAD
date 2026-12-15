@@ -3804,3 +3804,276 @@ A one-minute look round the window. Use <b>Next</b> (or → / Enter); <b>Esc</b>
 <b>Middle mouse</b>: turn · <b>Shift + right mouse</b>: pan · <b>wheel</b>: zoom · <b>F</b>: zoom to fit. Click faces, edges and vertices to pick them; the arrows turn the view in steps.
 Click <b>Top Plane</b> here, then <b>Sketch</b> (Sketch tab). Draw with <b>R</b> (rectangle), <b>L</b> (line) or <b>C</b> (circle), dimension with <b>D</b>, close the sketch and click <b>Extrude</b>.
 Press <b>Ctrl+K</b> (or click the magnifier) and type part of a command's name. Help ▸ Keyboard Shortcuts lists the controls, and you can give commands keys of your own.
+Starting…
+Loading the geometry kernel…
+Crash reports are written by the desktop app (RazorCAD.exe) to %APPDATA%\RazorCAD\crashes
+Deleted dimensions are used by others
+Not saved yet — auto-save starts once the part is saved
+Rebuilding…
+Kernel error
+Working…
+Click to see and fix the features with errors
+Spotlights are set in a part (close the sketch first)
+There is no body to light yet
+Spotlights: drag a lamp to move it (Shift+drag: nearer or farther along its beam); drag its ring onto the part to aim it. ✔ keeps them.
+The realistic view is for parts
+Realistic view: appearances as they render (metals, glass, textures), lit by the render scene (Lighting…). Click Realistic View again to go back.
+Appearances are set in a part (close the sketch first)
+There is no body to put an appearance on yet
+Appearance: click faces (or bodies) in the view to add or remove them; pick the look in the panel. ✔ keeps it.
+Close the sketch first
+An exploded view needs a part with two or more bodies
+Collapsed (the exploded view is kept: right-click it to explode again).
+Zebra stripes: smooth (tangent / curvature-continuous) joins show stripes running on without a kink. Click again to turn them off.
+Select the face to lie on the bed, then Place on Bed
+Pick a flat face to lie on the bed
+The face is down on the bed: the checks and Export for Printing use this orientation
+There is no solid body to check
+Checking printability…
+There is no solid body to export
+Exporting for printing…
+Name your slicer program first: 3D Print ▸ Print Profile ▸ Slicer program
+Open in Slicer works in the Windows app; in the browser, open the exported file in your slicer
+There is no solid body to orient
+Trying build orientations…
+Making the fit test piece…
+Interference Check needs two or more solid bodies
+No interference: none of the solid bodies overlap.
+Exit the sketch first
+Select the sheet metal body to flatten (click it, or pick it in Sheet Metal Bodies)
+There is no sheet metal body to flatten
+Flattening…
+Export DXF…
+Flat pattern. Red bend lines bend up, blue ones down (seen from this side). Export DXF… saves it; Esc or Flatten again goes back.
+Make a pipe route first (Weldments ▸ Pipe Route)
+Spool drawing: the isometric view, the cut list of the straight pipes and the fittings. Add dimensions and balloons as you need.
+There are no sheet metal bodies to nest
+Sheet width
+Sheet height
+Margin (round the sheet)
+Gap between parts
+Parts placed by
+Their true outlines (into each other’s gaps and holes)
+The rectangles round them (fast)
+Not at all
+By 90° steps
+By 45° steps (outlines)
+By 15° steps (outlines)
+Sets (each part’s quantity times this)
+True outlines take longer and use the sheet better on parts that are not rectangles.
+Nesting…
+There are no cables (Weldments ▸ Cable)
+There are no duct fittings
+There are no sheet metal bodies to export
+Select a sheet metal body (or use Export All DXF)
+Point at a body in the view and press Tab to hide it; Shift+Tab over a hidden body shows it again.
+No hidden body under the cursor (right-click the view ▸ Show Hidden Bodies shows them all).
+Tab hides bodies in the normal view: press Esc to leave Show Hidden Bodies first.
+No body under the cursor.
+Select a body, or point at one, first.
+No body is hidden.
+There are no hidden bodies
+Hidden bodies — click a body to show it again.
+Measure: click vertices, snap points (midpoints, centres, sketch points), edges, faces, planes or sketch lines (two items: the distance between them). Use the body filter (B) to pick whole bodies.
+Sketch point
+Click a segment or a point of a sketch or 3D sketch for the route
+Those are not connected along the sketch: click a segment or point on the same path
+Segment taken off the route.
+Now click the last segment (or point) of the run: the segments between are added.
+The geometry kernel hit an internal error and was restarted; rebuilding the model.
+Open the assembly the context came from, then update it
+Updating the context…
+The context is up to date.
+New assembly: Insert Components (the parts open in tabs, or part files), then Mate them.
+The assembly is empty: insert components first
+Open the part or assembly first, then use Make Drawing
+The part is empty: model something first
+Drawing not made.
+New drawing: pick a part (open in another tab, or browse for its file), then click on the sheet to place a view.
+(never saved)
+Not closed: a file was not saved
+The STEP file could not be read
+Locate the imported bodies: for each mate pick an entity on them, then one on the part. ✔ applies; Cancel leaves them where they are.
+Add or clear the current contour before switching sweep roles
+The circular profile uses its diameter
+The selected sweep source is unavailable
+Choose a sketch contour for the profile
+The selected sketch is unavailable
+Choose different entities for the sweep profile, path and guide
+Add or clear the current contour first
+Click the desired start vertex of this profile, or a point on its circle.
+The profile sketch is unavailable
+Drag this connector endpoint onto another vertex of the same profile.
+Choose a profile vertex, or a point on its circle
+Select profile edges from a body before this loft
+This edge borders several profiles; click inside the desired region or select its segments manually
+Select model edges as Surface Loft profiles
+The source sketch is unavailable
+Planar Surface requires a closed contour
+A solid loft needs a closed profile. Use Surface Loft for open sections
+Selected profiles must lie in the same plane
+That contour is already selected.
+Click a sketch contour, or inside a closed profile.
+Finish the current contour before selecting another sketch
+Those segments are not connected along the sketch
+A solid loft needs flat profile faces. Use Surface Loft for curved face boundaries
+Click a flat face of the model, or a sketch profile
+Face profile removed.
+Chain stopped at a branch; pick the remaining edges individually.
+Click one of the fillet's own edges (select the edge first)
+Choose an earlier, unsuppressed reference
+This geometry is already used in another reference slot
+All three slots are filled. Select a reference slot to replace it.
+Only solid bodies can be combined
+Select surface bodies to knit
+Select surface bodies (a solid is already closed)
+Select a surface body to thicken
+Select solid bodies
+Select straight structural members
+Select surface bodies (use Delete Body for solids)
+Cuts only act on solid bodies
+Select a sheet metal body
+Select a surface body or pick a model face as the splitting tool
+A body cannot split itself
+Sketch entity selected.
+Face selected. Click Sketch to sketch on it, Normal To to look at it, or right-click ▸ Export Face as DXF.
+Face selected.
+Parallel · in one plane
+Parallel faces, in one plane
+Perpendicular · 90°
+Perpendicular faces (90°)
+Two faces
+Selection filter cleared — anything can be selected
+Body Appearance…
+Select the desired contour in the canvas; a sketch can contain several profiles or guides.
+Use Select profiles in canvas to pick a contour, or Select axis in canvas to pick an axis line.
+Activate a sweep slot and select its contour in the canvas.
+Choose a start vertex on this profile, or a point on its circle
+Click a line or arc of a sketch or 3D sketch to put it in the group
+Click a line of a sketch or 3D sketch for the axis (bottom centre to top centre)
+Click a flat face or a plane to cut from it
+Click a vertex (corner) of the model, or choose a reference point in the Property panel
+Select a flat face
+Select a bore or a shaft (a cylindrical face)
+Select a cylindrical or conical face
+Select a flat face or a plane
+Select a flat face (or a plane) to sketch on
+Click a sketch line, a straight edge or a cylindrical face for the axis
+There is nothing under the cursor to cycle through
+Export All Flat Patterns as DXF…
+DXF Settings…
+Hide Surface
+Hide Body
+Move/Copy Surface…
+Move/Copy Body…
+Convert to Solid…
+Repair Mesh…
+Export Flat Pattern as DXF…
+Export Body as STEP…
+Face Appearance…
+Part Appearance…
+Export Face as DXF…
+Fillet…
+Chamfer…
+Select a plane or a flat face on which to create a sketch.
+Select a plane or flat face to sketch on
+That plane
+Opening sketch…
+Cannot open this sketch
+Sketching. Pick a tool from the Sketch tab — Line, Rectangle, Circle…
+Editing sketch. Click a dimension to change it.
+3D Sketch: click points to draw lines in space. Tab switches the drawing plane (XY / YZ / ZX); lines snap to X, Y and Z.
+Click the axis line (bottom centre to top centre) in a sketch or 3D sketch, or choose it under Axis.
+Select a reference plane (or flat face) and sketch the axis line: from the bottom centre to the top centre (its length is the height). The transition continues when you exit the sketch.
+Select a plane to sketch the transition's axis line on
+A loft needs two or more sketches: draw the profiles on different planes first.
+Create a feature to pattern first (e.g. an extrude, a cut, a hole or a fillet).
+There is no sheet metal body yet: start with a Base Flange (or Convert to Sheet Metal)
+There is no body to put holes in
+Select a plane (or flat face) and sketch the frame, a line for each member; the Structural Member continues when you exit the sketch.
+Import a point cloud first (File ▸ Import Point Cloud)
+There is no solid body
+There is no part to put a flange on
+There is no solid body to shell
+Combine needs at least two solid bodies (untick Merge result on a boss to make a separate body)
+There are no surface bodies to delete
+There are no bodies to delete
+Add or clear the current contour selection before accepting the feature
+Rolled forward to the end.
+Smallest cutter radius
+Smallest hole
+Deepest hole (× its diameter)
+Smallest face (mm²)
+Checks the solids for machining: sharp inside corners, small inside rounds, small or deep holes, hole sizes that are not standard drills, and very small faces. Thin walls: Evaluate ▸ Thickness Analysis; draft and undercuts: Draft Analysis and Undercut Check.
+Checking…
+Nothing found: no sharp inside corners, small or deep holes, odd hole sizes or very small faces.
+Looking for where it is used…
+Save it to look in its folder too.
+There is no model to render
+As the view
+Shadow on the floor
+Draft (one pass)
+Good (16 passes: smooth edges, soft shadows)
+Best (64 passes)
+One frame of the view as it is now. Each body’s look is kept with it (faces and bodies with an appearance, from the Appearances tab, render with it).
+Rendering…
+Scene light (0 to 1)
+Turn the place (degrees, photographed places)
+For renders and the realistic view. Kept with the part. Spotlights (Render ▸ Spotlights) add to the scene’s light. The photographed places (outdoors, forest, workshop, warehouse, office, store…) are real 360° photographs: the part stands on their ground, lit by them, with the sun (or the brightest light) at the view’s right. Turn the place to choose what is behind the part (the sun and the shadow turn with it).
+That picture could not be read
+Turned (°)
+Then click the flat face for it: it is centred where you click.
+Click the flat face for the decal
+Click a flat face of the model
+A decal goes on a flat face
+No decals yet: View ▸ Decal puts one on a face
+Dimension (between two points)
+Geometric tolerance
+Surface finish
+Value (empty: as measured)
++ Tolerance
+− Tolerance
+Datums (e.g. A B C)
+Datum letter
+Roughness Ra (µm)
+Process / note
+Then click the two points on the model.
+Then click the point on the model it is about.
+Click the first point of the dimension on the model
+Click the point on the model for the annotation
+Click on the model
+Click the second point of the dimension
+No 3D annotations yet: Evaluate ▸ 3D Annotation adds them
+Hide the annotations in the view
+3D Annotations
+Save as Library Feature
+Name of the library feature (it is kept with your settings, for any part):
+No library features yet: right-click a feature or a folder in the tree and Save as Library Feature
+Library feature
+Delete it from the library instead
+Turned about the face’s normal (°)
+Then click the plane or flat face to put it on (its first sketch goes there).
+That plane could not be found
+Open a part or an assembly first
+Front is already the standard one
+Set as Front
+This view (or the plane or flat face selected, looked at straight) becomes Front
+Reset Front
+Select a plane, flat face or sketch first
+Showing what is ticked in the Visibility list (right-click the eye to change it)
+Planes, sketches, axes, points and surfaces hidden: click the eye again to show them
+Perspective view: near things look bigger. Renders use it too.
+Orthographic view
+Exit the sketch before using Section View
+Section View: drag the arrow (or set the offset); click a flat face or a plane to cut from it instead.
+Section View: drag the arrow (or set the offset); OK keeps the cut, ✗ removes it.
+Drag the point along its edge; let go to rebuild.
+Drag the handle in or out of the face; let go to rebuild.
+New part. Select a plane in the tree (e.g. Top Plane) and click Sketch.
+Still opening the previous file…
+Not a RazorCAD part file
+There is no previous session to recover
+The previous session is damaged
+Recovered your previous session. Save it to keep it (auto-save starts once it is saved).
+Select a flat face on the model first, then export it as DXF
+Exporting DXF…

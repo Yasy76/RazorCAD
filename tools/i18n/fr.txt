@@ -3111,7 +3111,7 @@
 3111|Enregistrer sous… (Ctrl+Maj+S)
 3112|Noyau et cavité
 3113|Carotte et canaux
-3114|Plan de câblage
+3114|Plan de tuyauterie
 3115|Planche de câblage
 3116|Bord d'extrémité
 3117|Coin cassé
@@ -3804,3 +3804,276 @@
 3804|<b>Bouton central</b> : tourner · <b>Maj + clic droit</b> : déplacer · <b>molette</b> : zoom · <b>F</b> : ajuster le zoom. Cliquez sur les faces, arêtes et sommets pour les sélectionner ; les flèches font tourner la vue par pas.
 3805|Cliquez ici sur <b>Plan de dessus</b>, puis sur <b>Esquisse</b> (onglet Esquisse). Dessinez avec <b>R</b> (rectangle), <b>L</b> (ligne) ou <b>C</b> (cercle), cotez avec <b>D</b>, fermez l'esquisse et cliquez sur <b>Extrusion</b>.
 3806|Appuyez sur <b>Ctrl+K</b> (ou cliquez sur la loupe) et tapez une partie du nom d'une commande. Aide ▸ Raccourcis clavier liste les commandes, et vous pouvez attribuer vos propres touches.
+3807|Démarrage…
+3808|Chargement du noyau géométrique…
+3809|Les rapports de plantage sont écrits par l'application de bureau (RazorCAD.exe) dans %APPDATA%\RazorCAD\crashes
+3810|Des cotes supprimées sont utilisées par d'autres
+3811|Pas encore enregistré : l'enregistrement automatique démarre dès que la pièce est enregistrée
+3812|Reconstruction…
+3813|Erreur du noyau
+3814|Traitement en cours…
+3815|Cliquez pour voir et réparer les fonctions en erreur
+3816|Les projecteurs se règlent dans une pièce (fermez d'abord l'esquisse)
+3817|Aucun corps à éclairer pour l'instant
+3818|Projecteurs : faites glisser une lampe pour la déplacer (Maj+glisser : plus près ou plus loin le long de son faisceau) ; faites glisser son anneau sur la pièce pour la diriger. ✔ les conserve.
+3819|La vue réaliste concerne les pièces
+3820|Vue réaliste : les apparences telles qu'elles seront rendues (métaux, verre, textures), éclairées par la scène de rendu (Éclairage…). Cliquez de nouveau sur Vue réaliste pour revenir.
+3821|Les apparences se définissent dans une pièce (fermez d'abord l'esquisse)
+3822|Aucun corps à qui donner une apparence pour l'instant
+3823|Apparence : cliquez des faces (ou des corps) dans la vue pour les ajouter ou les retirer ; choisissez l'aspect dans le panneau. ✔ le conserve.
+3824|Fermez d'abord l'esquisse
+3825|Une vue éclatée exige une pièce de deux corps ou plus
+3826|Rassemblé (la vue éclatée est conservée : clic droit dessus pour l'éclater de nouveau).
+3827|Bandes zébrées : les raccords lisses (tangents / continus en courbure) montrent des bandes qui se prolongent sans cassure. Cliquez de nouveau pour les désactiver.
+3828|Sélectionnez la face à poser sur le plateau, puis Poser sur le plateau
+3829|Choisissez une face plane à poser sur le plateau
+3830|La face est posée sur le plateau : les vérifications et l'export pour impression utilisent cette orientation
+3831|Aucun corps volumique à vérifier
+3832|Vérification de l'imprimabilité…
+3833|Aucun corps volumique à exporter
+3834|Export pour impression…
+3835|Indiquez d'abord votre trancheur : Impression 3D ▸ Profil d'impression ▸ Programme de tranchage
+3836|Ouvrir dans le trancheur fonctionne dans l'application Windows ; dans le navigateur, ouvrez le fichier exporté dans votre trancheur
+3837|Aucun corps volumique à orienter
+3838|Essai des orientations de fabrication…
+3839|Création de la pièce d'essai d'ajustement…
+3840|La détection d'interférences exige au moins deux corps volumiques
+3841|Aucune interférence : aucun corps volumique ne se chevauche.
+3842|Quittez d'abord l'esquisse
+3843|Sélectionnez le corps de tôlerie à mettre à plat (cliquez-le, ou choisissez-le dans Corps de tôlerie)
+3844|Aucun corps de tôlerie à mettre à plat
+3845|Mise à plat…
+3846|Exporter en DXF…
+3847|Mise à plat. Les lignes de pli rouges plient vers le haut, les bleues vers le bas (vu de ce côté). Exporter en DXF… l'enregistre ; Échap ou une nouvelle mise à plat revient en arrière.
+3848|Créez d'abord une tuyauterie (Mécano-soudure ▸ Tuyauterie)
+3849|Plan de tuyauterie : la vue isométrique, la liste de débit des tuyaux droits et les raccords. Ajoutez cotes et bulles selon vos besoins.
+3850|Aucun corps de tôlerie à imbriquer
+3851|Largeur de la feuille
+3852|Hauteur de la feuille
+3853|Marge (autour de la feuille)
+3854|Écart entre les pièces
+3855|Placement des pièces
+3856|Leurs contours réels (dans les creux et les trous les uns des autres)
+3857|Les rectangles qui les entourent (rapide)
+3858|Pas du tout
+3859|Par pas de 90°
+3860|Par pas de 45° (contours)
+3861|Par pas de 15° (contours)
+3862|Séries (la quantité de chaque pièce multipliée par ce nombre)
+3863|Les contours réels prennent plus de temps et utilisent mieux la feuille pour les pièces non rectangulaires.
+3864|Imbrication…
+3865|Aucun câble (Mécano-soudure ▸ Câble)
+3866|Aucun raccord de gaine
+3867|Aucun corps de tôlerie à exporter
+3868|Sélectionnez un corps de tôlerie (ou utilisez Tout exporter en DXF)
+3869|Pointez un corps dans la vue et appuyez sur Tab pour le masquer ; Maj+Tab sur un corps masqué le réaffiche.
+3870|Aucun corps masqué sous le curseur (clic droit dans la vue ▸ Afficher les corps masqués les montre tous).
+3871|Tab masque les corps dans la vue normale : appuyez d'abord sur Échap pour quitter Afficher les corps masqués.
+3872|Aucun corps sous le curseur.
+3873|Sélectionnez d'abord un corps, ou pointez-en un.
+3874|Aucun corps n'est masqué.
+3875|Aucun corps masqué
+3876|Corps masqués : cliquez un corps pour le réafficher.
+3877|Mesure : cliquez des sommets, points d'accrochage (milieux, centres, points d'esquisse), arêtes, faces, plans ou lignes d'esquisse (deux éléments : la distance entre eux). Utilisez le filtre de corps (B) pour choisir des corps entiers.
+3878|Point d'esquisse
+3879|Cliquez un segment ou un point d'une esquisse ou d'une esquisse 3D pour le tracé
+3880|Ils ne sont pas reliés le long de l'esquisse : cliquez un segment ou un point du même chemin
+3881|Segment retiré du tracé.
+3882|Cliquez maintenant le dernier segment (ou point) du tronçon : les segments intermédiaires sont ajoutés.
+3883|Le noyau géométrique a rencontré une erreur interne et a été relancé ; reconstruction du modèle.
+3884|Ouvrez l'assemblage d'où vient le contexte, puis mettez-le à jour
+3885|Mise à jour du contexte…
+3886|Le contexte est à jour.
+3887|Nouvel assemblage : Insérer des composants (les pièces ouvertes dans des onglets, ou des fichiers pièce), puis contraignez-les.
+3888|L'assemblage est vide : insérez d'abord des composants
+3889|Ouvrez d'abord la pièce ou l'assemblage, puis utilisez Créer une mise en plan
+3890|La pièce est vide : modélisez d'abord quelque chose
+3891|Mise en plan non créée.
+3892|Nouvelle mise en plan : choisissez une pièce (ouverte dans un autre onglet, ou parcourez pour son fichier), puis cliquez sur la feuille pour placer une vue.
+3893|(jamais enregistré)
+3894|Non fermé : un fichier n'a pas été enregistré
+3895|Le fichier STEP n'a pas pu être lu
+3896|Positionnez les corps importés : pour chaque contrainte, choisissez une entité sur eux, puis une sur la pièce. ✔ applique ; Annuler les laisse où ils sont.
+3897|Ajoutez ou effacez le contour actuel avant de changer de rôle de balayage
+3898|Le profil circulaire utilise son diamètre
+3899|La source de balayage sélectionnée n'est pas disponible
+3900|Choisissez un contour d'esquisse pour le profil
+3901|L'esquisse sélectionnée n'est pas disponible
+3902|Choisissez des entités différentes pour le profil, la trajectoire et le guide du balayage
+3903|Ajoutez ou effacez d'abord le contour actuel
+3904|Cliquez le sommet de départ voulu de ce profil, ou un point de son cercle.
+3905|L'esquisse du profil n'est pas disponible
+3906|Faites glisser cette extrémité de connecteur sur un autre sommet du même profil.
+3907|Choisissez un sommet du profil, ou un point de son cercle
+3908|Sélectionnez des arêtes de profil d'un corps avant ce lissage
+3909|Cette arête borde plusieurs profils ; cliquez dans la région voulue ou sélectionnez ses segments à la main
+3910|Sélectionnez des arêtes du modèle comme profils du lissage de surface
+3911|L'esquisse source n'est pas disponible
+3912|Une surface plane exige un contour fermé
+3913|Un lissage volumique exige un profil fermé. Utilisez le lissage de surface pour les sections ouvertes
+3914|Les profils sélectionnés doivent être dans le même plan
+3915|Ce contour est déjà sélectionné.
+3916|Cliquez un contour d'esquisse, ou l'intérieur d'un profil fermé.
+3917|Terminez le contour actuel avant de sélectionner une autre esquisse
+3918|Ces segments ne sont pas reliés le long de l'esquisse
+3919|Un lissage volumique exige des faces de profil planes. Utilisez le lissage de surface pour des limites de face courbes
+3920|Cliquez une face plane du modèle, ou un profil d'esquisse
+3921|Profil de face retiré.
+3922|Chaîne arrêtée à une bifurcation ; choisissez les arêtes restantes une à une.
+3923|Cliquez une des arêtes propres du congé (sélectionnez d'abord l'arête)
+3924|Choisissez une référence antérieure et non désactivée
+3925|Cette géométrie est déjà utilisée dans un autre emplacement de référence
+3926|Les trois emplacements sont remplis. Sélectionnez un emplacement de référence pour le remplacer.
+3927|Seuls des corps volumiques peuvent être combinés
+3928|Sélectionnez les corps surfaciques à coudre
+3929|Sélectionnez des corps surfaciques (un volume est déjà fermé)
+3930|Sélectionnez un corps surfacique à épaissir
+3931|Sélectionnez des corps volumiques
+3932|Sélectionnez des profilés droits
+3933|Sélectionnez des corps surfaciques (utilisez Supprimer le corps pour les volumes)
+3934|Les enlèvements de matière ne s'appliquent qu'aux corps volumiques
+3935|Sélectionnez un corps de tôlerie
+3936|Sélectionnez un corps surfacique ou choisissez une face du modèle comme outil de division
+3937|Un corps ne peut pas se diviser lui-même
+3938|Entité d'esquisse sélectionnée.
+3939|Face sélectionnée. Cliquez Esquisse pour y esquisser, Normale à pour la regarder de face, ou clic droit ▸ Exporter la face en DXF.
+3940|Face sélectionnée.
+3941|Parallèles · dans un même plan
+3942|Faces parallèles, dans un même plan
+3943|Perpendiculaires · 90°
+3944|Faces perpendiculaires (90°)
+3945|Deux faces
+3946|Filtre de sélection effacé : tout peut être sélectionné
+3947|Apparence du corps…
+3948|Sélectionnez le contour voulu dans la vue ; une esquisse peut contenir plusieurs profils ou guides.
+3949|Utilisez Sélectionner les profils dans la vue pour choisir un contour, ou Sélectionner l'axe dans la vue pour choisir une ligne d'axe.
+3950|Activez un emplacement de balayage et sélectionnez son contour dans la vue.
+3951|Choisissez un sommet de départ sur ce profil, ou un point de son cercle
+3952|Cliquez une ligne ou un arc d'une esquisse ou d'une esquisse 3D pour l'ajouter au groupe
+3953|Cliquez une ligne d'une esquisse ou d'une esquisse 3D pour l'axe (du centre bas au centre haut)
+3954|Cliquez une face plane ou un plan pour couper à partir de là
+3955|Cliquez un sommet (coin) du modèle, ou choisissez un point de référence dans le panneau Propriétés
+3956|Sélectionnez une face plane
+3957|Sélectionnez un alésage ou un arbre (une face cylindrique)
+3958|Sélectionnez une face cylindrique ou conique
+3959|Sélectionnez une face plane ou un plan
+3960|Sélectionnez une face plane (ou un plan) pour y esquisser
+3961|Cliquez une ligne d'esquisse, une arête droite ou une face cylindrique pour l'axe
+3962|Il n'y a rien sous le curseur à parcourir
+3963|Exporter tous les développés en DXF…
+3964|Réglages DXF…
+3965|Masquer la surface
+3966|Masquer le corps
+3967|Déplacer/copier la surface…
+3968|Déplacer/copier le corps…
+3969|Convertir en volume…
+3970|Réparer le maillage…
+3971|Exporter le développé en DXF…
+3972|Exporter le corps en STEP…
+3973|Apparence de la face…
+3974|Apparence de la pièce…
+3975|Exporter la face en DXF…
+3976|Congé…
+3977|Chanfrein…
+3978|Sélectionnez un plan ou une face plane sur lequel créer une esquisse.
+3979|Sélectionnez un plan ou une face plane pour y esquisser
+3980|Ce plan
+3981|Ouverture de l'esquisse…
+3982|Impossible d'ouvrir cette esquisse
+3983|Esquisse en cours. Choisissez un outil dans l'onglet Esquisse : Ligne, Rectangle, Cercle…
+3984|Modification de l'esquisse. Cliquez une cote pour la changer.
+3985|Esquisse 3D : cliquez des points pour tracer des lignes dans l'espace. Tab change le plan de dessin (XY / YZ / ZX) ; les lignes s'accrochent à X, Y et Z.
+3986|Cliquez la ligne d'axe (du centre bas au centre haut) dans une esquisse ou une esquisse 3D, ou choisissez-la sous Axe.
+3987|Sélectionnez un plan de référence (ou une face plane) et esquissez la ligne d'axe : du centre bas au centre haut (sa longueur est la hauteur). La transition continue quand vous quittez l'esquisse.
+3988|Sélectionnez un plan pour y esquisser la ligne d'axe de la transition
+3989|Un lissage exige au moins deux esquisses : dessinez d'abord les profils sur des plans différents.
+3990|Créez d'abord une fonction à répéter (par ex. une extrusion, un enlèvement de matière, un trou ou un congé).
+3991|Il n'y a pas encore de corps de tôlerie : commencez par une Tôle de base (ou Convertir en tôlerie)
+3992|Aucun corps où percer des trous
+3993|Sélectionnez un plan (ou une face plane) et esquissez l'ossature, une ligne par élément ; le profilé continue quand vous quittez l'esquisse.
+3994|Importez d'abord un nuage de points (Fichier ▸ Importer un nuage de points)
+3995|Aucun corps volumique
+3996|Aucune pièce où mettre un bord
+3997|Aucun corps volumique à évider
+3998|Combiner exige au moins deux corps volumiques (décochez Fusionner le résultat sur un bossage pour obtenir un corps séparé)
+3999|Aucun corps surfacique à supprimer
+4000|Aucun corps à supprimer
+4001|Ajoutez ou effacez la sélection de contour actuelle avant de valider la fonction
+4002|Retour à la fin de l'historique.
+4003|Plus petit rayon de fraise
+4004|Plus petit trou
+4005|Trou le plus profond (× son diamètre)
+4006|Plus petite face (mm²)
+4007|Vérifie les volumes pour l'usinage : angles intérieurs vifs, petits congés intérieurs, trous petits ou profonds, tailles de trou qui ne sont pas des forets standard, et très petites faces. Parois minces : Évaluer ▸ Analyse d'épaisseur ; dépouille et contre-dépouilles : Analyse de dépouille et Vérification des contre-dépouilles.
+4008|Vérification…
+4009|Rien trouvé : aucun angle intérieur vif, trou petit ou profond, taille de trou inhabituelle ni très petite face.
+4010|Recherche des endroits où il est utilisé…
+4011|Enregistrez-le pour chercher aussi dans son dossier.
+4012|Aucun modèle à rendre
+4013|Comme la vue
+4014|Ombre sur le sol
+4015|Brouillon (une passe)
+4016|Bon (16 passes : arêtes lisses, ombres douces)
+4017|Meilleur (64 passes)
+4018|Une image de la vue telle qu'elle est maintenant. L'aspect de chaque corps est conservé (les faces et corps ayant une apparence, de l'onglet Apparences, sont rendus avec elle).
+4019|Rendu…
+4020|Lumière de la scène (0 à 1)
+4021|Tourner le lieu (degrés, lieux photographiés)
+4022|Pour les rendus et la vue réaliste. Conservé avec la pièce. Les projecteurs (Rendu ▸ Projecteurs) s'ajoutent à la lumière de la scène. Les lieux photographiés (extérieur, forêt, atelier, entrepôt, bureau, magasin…) sont de vraies photographies à 360° : la pièce se tient sur leur sol, éclairée par eux, avec le soleil (ou la lumière la plus vive) à droite de la vue. Tournez le lieu pour choisir ce qui est derrière la pièce (le soleil et l'ombre tournent avec lui).
+4023|Cette image n'a pas pu être lue
+4024|Tourné (°)
+4025|Cliquez ensuite la face plane : il est centré là où vous cliquez.
+4026|Cliquez la face plane pour la décalcomanie
+4027|Cliquez une face plane du modèle
+4028|Une décalcomanie se pose sur une face plane
+4029|Pas encore de décalcomanies : Affichage ▸ Décalcomanie en place une sur une face
+4030|Cote (entre deux points)
+4031|Tolérance géométrique
+4032|État de surface
+4033|Valeur (vide : telle que mesurée)
+4034|+ Tolérance
+4035|− Tolérance
+4036|Références (par ex. A B C)
+4037|Lettre de référence
+4038|Rugosité Ra (µm)
+4039|Procédé / note
+4040|Cliquez ensuite les deux points sur le modèle.
+4041|Cliquez ensuite le point du modèle concerné.
+4042|Cliquez le premier point de la cote sur le modèle
+4043|Cliquez le point du modèle pour l'annotation
+4044|Cliquez sur le modèle
+4045|Cliquez le second point de la cote
+4046|Pas encore d'annotations 3D : Évaluer ▸ Annotation 3D les ajoute
+4047|Masquer les annotations dans la vue
+4048|Annotations 3D
+4049|Enregistrer comme fonction de bibliothèque
+4050|Nom de la fonction de bibliothèque (conservée avec vos réglages, pour toute pièce) :
+4051|Pas encore de fonctions de bibliothèque : clic droit sur une fonction ou un dossier dans l'arbre, puis Enregistrer comme fonction de bibliothèque
+4052|Fonction de bibliothèque
+4053|La supprimer plutôt de la bibliothèque
+4054|Tourné autour de la normale de la face (°)
+4055|Cliquez ensuite le plan ou la face plane où la placer (sa première esquisse y va).
+4056|Ce plan est introuvable
+4057|Ouvrez d'abord une pièce ou un assemblage
+4058|La face est déjà la face standard
+4059|Définir comme Face
+4060|Cette vue (ou le plan ou la face plane sélectionné, regardé de face) devient Face
+4061|Réinitialiser Face
+4062|Sélectionnez d'abord un plan, une face plane ou une esquisse
+4063|Affichage de ce qui est coché dans la liste Visibilité (clic droit sur l'œil pour changer)
+4064|Plans, esquisses, axes, points et surfaces masqués : cliquez de nouveau sur l'œil pour les afficher
+4065|Vue en perspective : les objets proches paraissent plus grands. Les rendus l'utilisent aussi.
+4066|Vue orthographique
+4067|Quittez l'esquisse avant d'utiliser la Vue en coupe
+4068|Vue en coupe : faites glisser la flèche (ou réglez le décalage) ; cliquez une face plane ou un plan pour couper à partir de là.
+4069|Vue en coupe : faites glisser la flèche (ou réglez le décalage) ; OK garde la coupe, ✗ la retire.
+4070|Faites glisser le point le long de son arête ; relâchez pour reconstruire.
+4071|Faites glisser la poignée vers l'intérieur ou l'extérieur de la face ; relâchez pour reconstruire.
+4072|Nouvelle pièce. Sélectionnez un plan dans l'arbre (par ex. Plan de dessus) et cliquez Esquisse.
+4073|Ouverture du fichier précédent en cours…
+4074|Ce n'est pas un fichier pièce RazorCAD
+4075|Aucune session précédente à récupérer
+4076|La session précédente est endommagée
+4077|Session précédente récupérée. Enregistrez-la pour la conserver (l'enregistrement automatique démarre dès qu'elle est enregistrée).
+4078|Sélectionnez d'abord une face plane du modèle, puis exportez-la en DXF
+4079|Export DXF…
