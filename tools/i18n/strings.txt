@@ -3506,3 +3506,295 @@ Timber NZ
 Example Part
 Splines, a guided loft and a sheet metal tray (the tutorial in the manual)
 an earlier version
+RazorCAD did not close normally last time
+RazorCAD crashed last time
+RazorCAD ran into an error
+Open crash reports folder
+Dismiss
+Report on GitHub…
+Recover
+Open saved version
+file not found
+There are auto-saved changes that were never saved
+The tour shows the part window: open or start a part first
+Welcome to RazorCAD
+Next
+Commands
+The toolbar holds the commands of each tab: Features, Sketch, Surfaces, Sheet Metal, Fast Structure, Timber Works, Evaluate. Point at a button for its name. The menus above have them all as well.
+The feature tree
+Your part as you built it, one feature after another. Double-click a feature to change it, right-click for more, and drag the bar at the end to roll the part back.
+Middle mouse
+: turn ·
+Shift + right mouse
+: pan ·
+Your first part
+here, then
+(Sketch tab). Draw with
+(line) or
+(circle), dimension with
+, close the sketch and click
+Find any command
+Millimetres or inches, for each part, assembly or drawing: click here to change.
+That's it
+The sample part shows many features at work. Help ▸ Getting Started Tour shows this tour again.
+Skip the tour
+Open the Sample Part
+Thinnest wall allowed (mm)
+Thickest wall allowed (mm)
+The model is coloured by its wall thickness, measured from each point straight in through the material: red thinner than allowed, blue thicker (sinks and voids when moulded), green to yellow between.
+Give a thinnest wall and a thicker thickest one
+Each point is looked at along the pull direction and against it: green can be pulled out one way (one mould half), blue the other, red neither (an undercut: it needs a side action or a change).
+Faces are coloured by their angle to the pull direction: green has the draft, red has it the other way (the other mould half), yellow needs more.
+There are no members yet (Fast Structure ▸ Structural Member, or Timber Works ▸ Timber Member)
+There is no sheet metal body to cost
+by the flat's rectangle
+by the flat's area
+No rates set yet: Settings ▸ Sheet Metal ▸ Cost Estimate.
+Rates…
+Blank Size
+A plain cup (sizes below)
+Thickness (mm)
+Cup diameter, to the middle of the wall (mm)
+Cup height, to the middle of the bottom (mm)
+Bottom corner radius, to the middle (mm)
+Trim allowance, all round (mm)
+Limiting draw ratio (first draw)
+Redraw ratio
+The area stays the same as the part is drawn, so the blank comes from the body's volume over the thickness (or a cup's size). The limiting draw ratio is how far the first draw can take the blank down (D / d): about 2.0 for mild steel, 1.8 to 2.2 by material and lubrication; each redraw about 1.25.
+Set the thickness and the cup diameter
+No blank fits those sizes
+Colour of the whole body (over its material colour).
+Colour of this face (it stays with the face when the model changes, found again by where it is).
+Face Appearance
+Each configuration is the part with other values for the global variables (blank: the value from Equations) and with features suppressed. Pick the active one with the round button.
++ Add configuration
+Copy the design table as CSV (paste into Excel)
+Paste a design table (CSV or tab separated, e.g. copied from Excel)
+Paste design table…
+Suppressed
+Design table copied as CSV.
+Could not copy to the clipboard
+Paste Design Table
+Paste the table: a header row (Configuration, variable names…, Suppressed) and one row per configuration, comma or tab separated.
+, then set a depth to
+Under Defined
+Conflicting
+— existing construction preserved; edit a relation to use the constraint definition
+— select references and their relations
+The path length will appear after preview.
+(missing sketch)
+(missing plane)
+(missing reference)
+Planar face
+Cylindrical / conical face
+Model edge
+Select geometry
+Remove reference
+Choose relation
+Distance from start
+Position along path
+Fraction
+Arc distance
+Reverse path direction
+Choose reference geometry…
+Geometric solution
+Solution 1
+Solution 2
+Solution
+Select faces in canvas
+Done Picking Rip Edges
+Pick Rip Edges
+Done Picking Edges
+Pick Edges
+Done Picking Faces to Keep
+Pick Faces to Keep
+Select support faces
+Click faces on the model to add or remove them.
+This wall’s thickness
+From the left edge of the face (looking at it, its up as the part’s)
+From the bottom edge of the face
+Choose one connected path or guide; construction curves are allowed. Different contours from one sketch can fill different roles.
+From one segment to another
+Now click the last segment: the segments between are added.
+Click the first segment, then the last: the segments between are added.
+Use selected contour
+Clear current selection
+Manual connectors currently require sketch (or, in a Loft, 3D sketch) profiles.
+Add or clear the current contour before editing connectors
+Thin: each wall starts at its vertex nearest the start.
+Pick start in canvas
+Seam angle
+Profile start vertex
+Automatic start
+Inside a curve…
+Start vertex
+Remove this connector
+Add connector
+Reverse traversal
+Automatic for this profile
+Reset all to Automatic
+Along it
+Click the guide curves in the canvas.
+Click the section contours or inside closed profiles in the canvas.
+Click only the model edges of the split portion, then add them as one profile. Repeat for the next section. Edges in each profile must form one connected chain.
+Select open or closed contours, regions or individual sketch entities. Closed contours stay uncapped. For Revolve, select the axis separately.
+Select closed profiles or enable Thin Feature for open contours. Select the revolution axis separately.
+Click inside closed regions or select sketch contours. Turn off Chain selection to pick individual entities, then add the closed contour. Select model edges in the section below.
+Guide curves require a smooth loft. Remove the guides or untick straight (ruled) sides.
+Pick open or closed sketch contours, or model faces (including split faces). A face contributes its outer boundary. All sections must be open, or all closed.
+Move up
+Move down
+Add selected contour
+Add a guide from a whole sketch or curve
+Add a profile from a whole sketch or curve
+Two or more sketches with one closed profile each, in order. Click sketches in the tree or add them here. A circle is split to match the other profiles’ corners; other profiles must have the same number of segments.
+No profiles yet
++ Add a profile sketch…
+Select target bodies in canvas
+sheet metal body
+— select a splitting tool —
+A plane or a flat face.
+Select a sketch, construction plane, model face or surface body. Extend Splitting Tool uses the underlying surface and extends open sketch ends.
+Clear tool face
+— click to pick —
+Face (flat)
+Delete mate
+Entity 1
+Entity 2
+◉ picking — click on the model…
+Flip alignment
++ Add mate
+There is no sheet metal body to check
+· formed (rolled) curves, no bend lines
+Inside R
+Down
+Your gauges
+— (custom values) —
+— custom values —
+Save the thickness, radius and K-factor below as a gauge of your own
+Set the thickness and K-factor first
+Save Gauge
+Select boundary edges
+Click a face: all its edges are added (or removed when they are all in already).
+Click edges on the model.
+An edge can have a size of its own (leave it blank for the feature’s).
+Own size (blank: the feature’s)
+Use boundary setting
+G1 Tangent
+G2 Curvature
+Tangent reach
+Open a part to see its feature errors
+Every feature rebuilds without errors.
+Problem
+Open the feature to pick its references again
+Remove missing
+Keep the references that are still found and drop the others
+Leave the feature out of the model for now
+Print profile
+(default)
+A starting profile: copy it to change its numbers.
+Your profile: its numbers can be changed here; every part that uses it follows.
+Printer
+Sizes of your own
+(check the size)
+The material shrinks and warps (ABS, ASA, nylon)
+Copy Print Profile
+Name of the new profile:
+A profile of that name is already there
+Make default
+Used by this part
+Use for this part
+No slicer program chosen
+Slicer program
+Choose slicer program…
+Use
+Save the fits
+Fail
+Warning
+Pass
+Clear the marks
+There is no solid body to evaluate
+There are only surface bodies; mass properties need a solid body
+Several (per body, see below)
+(part)
+They have different materials now: pick one for them all.
+Body Material
+Sketching
+split body
+split (with a surface)
+split face
+split line
+hide ribbon
+show ribbon
+No command found
+Filter commands…
+press the keys…
+Set
+Remove this shortcut
+Remove all your own shortcuts?
+Search commands
+Ctrl+K or /
+Move through the tree
+Click the tree, then ↑ / ↓ · ← / → close / open folders · Enter opens · Home / End
+Rotate view (free, about the point under the cursor)
+Middle-drag (or left-drag outside sketches)
+Pan
+Zoom
+Mouse wheel (toward the cursor), or Shift + middle-drag
+Roll
+Rotate in steps
+Arrow keys 15° · Shift + arrows 90°
+Pan in steps
+Ctrl + arrow keys
+Zoom to fit
+Standard views
+Normal to
+Undo / Redo
+Save / Open / New
+Delete feature or entity
+Accept / Cancel Property panel
+Enter / Esc
+Sketch tools (in sketch)
+Sketch tool wheel (in sketch)
+Hold the right mouse button (or drag with it), move toward a tool, release · a quick right click opens the menu
+Selection filters (part)
+X faces · E edges · V vertices · B bodies · F5 clear
+Hide / show a body
+Tab hides the body under the cursor · Shift+Tab shows the hidden body under the cursor
+Body properties / rename
+Right-click a body in Solid Bodies (or on the model) · double-click to rename
+Edit a feature
+Double-click it in the tree, or right-click ▸ Edit Feature
+Sketch on a face
+Click a flat face, then Sketch (or right-click the face)
+This works in the desktop app (RazorCAD.exe).
+These file types are not registered with Windows yet.
+this RazorCAD.exe
+Register Again
+Register
+That file is not a drawing template
+Dimension the views (Auto Dimension)
+The drawing keeps its views, dimensions and title block entries. The template brings its sheet format, sheet size and projection (on every sheet), drawing settings and notes.
+My templates
+Browse…
+That file is not a drawing template (.rdrt)
+Open Templates Folder
+Standard templates
+Apply Template
+Create Drawing
+Download
+Skip this version
+The update check is part of the desktop app (RazorCAD.exe)
+Some parts, assemblies or drawings have unsaved changes. RazorCAD closes to update, so save them first.
+Not everything was saved: the update waits
+The update could not start
+(Windows asks for permission first)
+Report a Problem
+Report one of the crash reports RazorCAD kept, or a problem without one.
+Without a crash report
+The report could not be read
+This opens a new issue on RazorCAD's GitHub page in your browser, filled in with the text below. Nothing is sent until you submit it there (with a GitHub account). Your user name and folders are taken out, and your part is not included. Read it, and add what you were doing.
+Open GitHub Issue
+The issue page opened in your browser: submit it there to send the report.
+Copy Text
+Report copied.

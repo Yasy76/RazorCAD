@@ -3506,3 +3506,295 @@
 3506|Pièce d'exemple
 3507|Splines, un lissage guidé et un bac de tôlerie (le tutoriel du manuel)
 3508|une version antérieure
+3509|RazorCAD ne s'est pas fermé normalement la dernière fois
+3510|RazorCAD a planté la dernière fois
+3511|RazorCAD a rencontré une erreur
+3512|Ouvrir le dossier des rapports de plantage
+3513|Ignorer
+3514|Signaler sur GitHub…
+3515|Récupérer
+3516|Ouvrir la version enregistrée
+3517|fichier introuvable
+3518|Des modifications enregistrées automatiquement n'ont jamais été sauvegardées
+3519|La visite montre la fenêtre de pièce : ouvrez ou démarrez d'abord une pièce
+3520|Bienvenue dans RazorCAD
+3521|Suivant
+3522|Commandes
+3523|La barre d'outils contient les commandes de chaque onglet : Fonctions, Esquisse, Surfaces, Tôlerie, Structure rapide, Charpente bois, Évaluer. Pointez un bouton pour voir son nom. Les menus au-dessus les contiennent toutes aussi.
+3524|L'arbre de construction
+3525|Votre pièce telle que vous l'avez construite, fonction après fonction. Double-cliquez une fonction pour la modifier, clic droit pour plus d'options, et faites glisser la barre de fin pour revenir en arrière.
+3526|Bouton central de la souris
+3527|: tourner ·
+3528|Maj + bouton droit
+3529|: déplacer ·
+3530|Votre première pièce
+3531|ici, puis
+3532|(onglet Esquisse). Dessinez avec
+3533|(ligne) ou
+3534|(cercle), cotez avec
+3535|, fermez l'esquisse et cliquez
+3536|Trouver une commande
+3537|Millimètres ou pouces, pour chaque pièce, assemblage ou mise en plan : cliquez ici pour changer.
+3538|C'est tout
+3539|La pièce d'exemple montre de nombreuses fonctions à l'œuvre. Aide ▸ Visite de démarrage montre de nouveau cette visite.
+3540|Passer la visite
+3541|Ouvrir la pièce d'exemple
+3542|Paroi la plus fine autorisée (mm)
+3543|Paroi la plus épaisse autorisée (mm)
+3544|Le modèle est coloré selon l'épaisseur de sa paroi, mesurée depuis chaque point droit vers l'intérieur de la matière : rouge plus mince que permis, bleu plus épais (retassures et vides au moulage), du vert au jaune entre les deux.
+3545|Indiquez une paroi minimale et une paroi maximale plus grande
+3546|Chaque point est regardé dans le sens du démoulage et en sens inverse : vert peut sortir dans un sens (une moitié de moule), bleu dans l'autre, rouge aucun (une contre-dépouille : il faut un tiroir ou un changement).
+3547|Les faces sont colorées selon leur angle avec la direction de démoulage : vert a la dépouille, rouge l'a dans l'autre sens (l'autre moitié du moule), jaune en demande plus.
+3548|Aucun profilé pour l'instant (Structure rapide ▸ Profilé structurel, ou Charpente bois ▸ Pièce de bois)
+3549|Aucun corps de tôlerie à chiffrer
+3550|d'après le rectangle du développé
+3551|d'après la surface du développé
+3552|Aucun tarif défini : Paramètres ▸ Tôlerie ▸ Estimation des coûts.
+3553|Tarifs…
+3554|Taille du flan
+3555|Un godet simple (tailles ci-dessous)
+3556|Épaisseur (mm)
+3557|Diamètre du godet, au milieu de la paroi (mm)
+3558|Hauteur du godet, au milieu du fond (mm)
+3559|Rayon du coin du fond, au milieu (mm)
+3560|Surépaisseur de détourage, tout autour (mm)
+3561|Rapport limite d'emboutissage (premier passage)
+3562|Rapport de reprise
+3563|La surface reste la même pendant l'emboutissage, donc le flan se déduit du volume du corps divisé par l'épaisseur (ou de la taille d'un godet). Le rapport limite d'emboutissage est jusqu'où le premier passage peut descendre le flan (D / d) : environ 2,0 pour l'acier doux, 1,8 à 2,2 selon la matière et la lubrification ; chaque reprise environ 1,25.
+3564|Réglez l'épaisseur et le diamètre du godet
+3565|Aucun flan ne convient à ces tailles
+3566|Couleur de tout le corps (par-dessus la couleur de sa matière).
+3567|Couleur de cette face (elle reste avec la face quand le modèle change, retrouvée par son emplacement).
+3568|Apparence de la face
+3569|Chaque configuration est la pièce avec d'autres valeurs pour les variables globales (vide : la valeur des Équations) et avec des fonctions supprimées. Choisissez la configuration active avec le bouton rond.
+3570|+ Ajouter une configuration
+3571|Copier le tableau de conception en CSV (à coller dans Excel)
+3572|Coller un tableau de conception (CSV ou séparé par tabulations, par ex. copié depuis Excel)
+3573|Coller le tableau de conception…
+3574|Supprimé
+3575|Tableau de conception copié en CSV.
+3576|Copie dans le presse-papiers impossible
+3577|Coller le tableau de conception
+3578|Collez le tableau : une ligne d'en-tête (Configuration, noms des variables…, Supprimé) et une ligne par configuration, séparées par des virgules ou des tabulations.
+3579|, puis réglez une profondeur à
+3580|Sous-défini
+3581|En conflit
+3582|— construction existante conservée ; modifiez une relation pour utiliser la définition de la contrainte
+3583|— sélectionnez des références et leurs relations
+3584|La longueur du trajet apparaîtra après l'aperçu.
+3585|(esquisse manquante)
+3586|(plan manquant)
+3587|(référence manquante)
+3588|Face plane
+3589|Face cylindrique / conique
+3590|Arête du modèle
+3591|Sélectionner la géométrie
+3592|Retirer la référence
+3593|Choisir la relation
+3594|Distance depuis le début
+3595|Position le long du trajet
+3596|Fraction
+3597|Distance d'arc
+3598|Inverser le sens du trajet
+3599|Choisir la géométrie de référence…
+3600|Solution géométrique
+3601|Solution 1
+3602|Solution 2
+3603|Solution
+3604|Sélectionner des faces dans la vue
+3605|Fin du choix des arêtes de déchirure
+3606|Choisir les arêtes de déchirure
+3607|Fin du choix des arêtes
+3608|Choisir les arêtes
+3609|Fin du choix des faces à garder
+3610|Choisir les faces à garder
+3611|Sélectionner les faces d'appui
+3612|Cliquez des faces sur le modèle pour les ajouter ou les retirer.
+3613|Épaisseur de cette paroi
+3614|Depuis l'arête gauche de la face (en la regardant, son haut est celui de la pièce)
+3615|Depuis l'arête du bas de la face
+3616|Choisissez un trajet ou un guide connecté ; les courbes de construction sont permises. Des contours différents d'une même esquisse peuvent remplir des rôles différents.
+3617|D'un segment à un autre
+3618|Cliquez maintenant le dernier segment : les segments entre les deux sont ajoutés.
+3619|Cliquez le premier segment, puis le dernier : les segments entre les deux sont ajoutés.
+3620|Utiliser le contour sélectionné
+3621|Effacer la sélection en cours
+3622|Les connecteurs manuels exigent pour l'instant des profils d'esquisse (ou, dans un lissage, d'esquisse 3D).
+3623|Ajoutez ou effacez le contour actuel avant de modifier les connecteurs
+3624|Mince : chaque paroi commence à son sommet le plus proche du début.
+3625|Choisir le début dans la vue
+3626|Angle de couture
+3627|Sommet de début du profil
+3628|Début automatique
+3629|Dans une courbe…
+3630|Sommet de début
+3631|Retirer ce connecteur
+3632|Ajouter un connecteur
+3633|Inverser le parcours
+3634|Automatique pour ce profil
+3635|Tout remettre en automatique
+3636|Le long
+3637|Cliquez les courbes guides dans la vue.
+3638|Cliquez les contours de section ou l'intérieur de profils fermés dans la vue.
+3639|Cliquez seulement les arêtes du modèle de la partie divisée, puis ajoutez-les comme un seul profil. Répétez pour la section suivante. Les arêtes de chaque profil doivent former une chaîne connectée.
+3640|Sélectionnez des contours ouverts ou fermés, des régions ou des entités d'esquisse individuelles. Les contours fermés restent sans fond. Pour une révolution, sélectionnez l'axe séparément.
+3641|Sélectionnez des profils fermés ou activez Fonction mince pour des contours ouverts. Sélectionnez l'axe de révolution séparément.
+3642|Cliquez dans des régions fermées ou sélectionnez des contours d'esquisse. Désactivez la sélection de chaîne pour choisir des entités individuelles, puis ajoutez le contour fermé. Sélectionnez les arêtes du modèle dans la section ci-dessous.
+3643|Les courbes guides exigent un lissage doux. Retirez les guides ou décochez les côtés droits (réglés).
+3644|Choisissez des contours d'esquisse ouverts ou fermés, ou des faces du modèle (y compris des faces divisées). Une face apporte sa limite extérieure. Toutes les sections doivent être ouvertes, ou toutes fermées.
+3645|Monter
+3646|Descendre
+3647|Ajouter le contour sélectionné
+3648|Ajouter un guide depuis une esquisse ou une courbe entière
+3649|Ajouter un profil depuis une esquisse ou une courbe entière
+3650|Deux esquisses ou plus avec un profil fermé chacune, dans l'ordre. Cliquez des esquisses dans l'arbre ou ajoutez-les ici. Un cercle est divisé pour correspondre aux coins des autres profils ; les autres profils doivent avoir le même nombre de segments.
+3651|Aucun profil pour l'instant
+3652|+ Ajouter une esquisse de profil…
+3653|Sélectionner les corps cibles dans la vue
+3654|corps de tôlerie
+3655|— choisir un outil de division —
+3656|Un plan ou une face plane.
+3657|Sélectionnez une esquisse, un plan de construction, une face du modèle ou un corps surfacique. Prolonger l'outil de division utilise la surface sous-jacente et prolonge les extrémités ouvertes de l'esquisse.
+3658|Effacer la face de l'outil
+3659|— cliquez pour choisir —
+3660|Face (plane)
+3661|Supprimer la contrainte
+3662|Entité 1
+3663|Entité 2
+3664|◉ choix en cours — cliquez sur le modèle…
+3665|Inverser l'alignement
+3666|+ Ajouter une contrainte
+3667|Aucun corps de tôlerie à vérifier
+3668|· courbes formées (roulées), sans lignes de pliage
+3669|R intérieur
+3670|Bas
+3671|Vos calibres
+3672|— (valeurs personnalisées) —
+3673|— valeurs personnalisées —
+3674|Enregistrer l'épaisseur, le rayon et le facteur K ci-dessous comme calibre personnel
+3675|Réglez d'abord l'épaisseur et le facteur K
+3676|Enregistrer le calibre
+3677|Sélectionner les arêtes de limite
+3678|Cliquez une face : toutes ses arêtes sont ajoutées (ou retirées si elles y sont toutes déjà).
+3679|Cliquez des arêtes sur le modèle.
+3680|Une arête peut avoir sa propre taille (laissez vide pour celle de la fonction).
+3681|Taille propre (vide : celle de la fonction)
+3682|Utiliser le réglage de limite
+3683|G1 Tangence
+3684|G2 Courbure
+3685|Portée de la tangente
+3686|Ouvrez une pièce pour voir les erreurs de ses fonctions
+3687|Chaque fonction se reconstruit sans erreur.
+3688|Problème
+3689|Ouvrez la fonction pour choisir de nouveau ses références
+3690|Retirer les manquantes
+3691|Garder les références encore trouvées et abandonner les autres
+3692|Laisser la fonction hors du modèle pour l'instant
+3693|Profil d'impression
+3694|(par défaut)
+3695|Un profil de départ : copiez-le pour changer ses valeurs.
+3696|Votre profil : ses valeurs peuvent être changées ici ; chaque pièce qui l'utilise suit.
+3697|Imprimante
+3698|Vos propres tailles
+3699|(vérifiez la taille)
+3700|La matière se rétracte et se déforme (ABS, ASA, nylon)
+3701|Copier le profil d'impression
+3702|Nom du nouveau profil :
+3703|Un profil de ce nom existe déjà
+3704|Mettre par défaut
+3705|Utilisé par cette pièce
+3706|Utiliser pour cette pièce
+3707|Aucun programme de tranchage choisi
+3708|Programme de tranchage
+3709|Choisir le programme de tranchage…
+3710|Utiliser
+3711|Enregistrer les ajustements
+3712|Échec
+3713|Avertissement
+3714|Réussite
+3715|Effacer les marques
+3716|Aucun corps volumique à évaluer
+3717|Il n'y a que des corps surfaciques ; les propriétés de masse exigent un corps volumique
+3718|Plusieurs (par corps, voir ci-dessous)
+3719|(pièce)
+3720|Ils ont maintenant des matériaux différents : choisissez-en un pour tous.
+3721|Matériau du corps
+3722|Esquisse
+3723|diviser le corps
+3724|diviser (avec une surface)
+3725|diviser la face
+3726|diviser la ligne
+3727|masquer le ruban
+3728|afficher le ruban
+3729|Aucune commande trouvée
+3730|Filtrer les commandes…
+3731|appuyez sur les touches…
+3732|Définir
+3733|Retirer ce raccourci
+3734|Retirer tous vos propres raccourcis ?
+3735|Rechercher des commandes
+3736|Ctrl+K ou /
+3737|Parcourir l'arbre
+3738|Cliquez l'arbre, puis ↑ / ↓ · ← / → ferment / ouvrent les dossiers · Entrée ouvre · Début / Fin
+3739|Faire tourner la vue (libre, autour du point sous le curseur)
+3740|Glisser avec le bouton central (ou glisser à gauche hors des esquisses)
+3741|Déplacer
+3742|Zoomer
+3743|Molette (vers le curseur), ou Maj + glisser avec le bouton central
+3744|Rouler
+3745|Tourner par pas
+3746|Touches fléchées 15° · Maj + flèches 90°
+3747|Déplacer par pas
+3748|Ctrl + touches fléchées
+3749|Ajuster à l'écran
+3750|Vues standard
+3751|Normale à
+3752|Annuler / Rétablir
+3753|Enregistrer / Ouvrir / Nouveau
+3754|Supprimer une fonction ou une entité
+3755|Valider / Annuler le panneau de propriétés
+3756|Entrée / Échap
+3757|Outils d'esquisse (en esquisse)
+3758|Roue d'outils d'esquisse (en esquisse)
+3759|Maintenez le bouton droit de la souris (ou glissez avec), déplacez vers un outil, relâchez · un clic droit rapide ouvre le menu
+3760|Filtres de sélection (pièce)
+3761|X faces · E arêtes · V sommets · B corps · F5 effacer
+3762|Masquer / afficher un corps
+3763|Tab masque le corps sous le curseur · Maj+Tab affiche le corps masqué sous le curseur
+3764|Propriétés du corps / renommer
+3765|Clic droit sur un corps dans Corps volumiques (ou sur le modèle) · double-clic pour renommer
+3766|Modifier une fonction
+3767|Double-cliquez-la dans l'arbre, ou clic droit ▸ Modifier la fonction
+3768|Esquisse sur une face
+3769|Cliquez une face plane, puis Esquisse (ou clic droit sur la face)
+3770|Cela fonctionne dans l'application de bureau (RazorCAD.exe).
+3771|Ces types de fichier ne sont pas encore enregistrés dans Windows.
+3772|ce RazorCAD.exe
+3773|Enregistrer de nouveau
+3774|Enregistrer
+3775|Ce fichier n'est pas un modèle de mise en plan
+3776|Coter les vues (Cotation automatique)
+3777|La mise en plan garde ses vues, cotes et entrées de cartouche. Le modèle apporte son format de feuille, la taille de feuille et la projection (sur chaque feuille), les réglages de mise en plan et les notes.
+3778|Mes modèles
+3779|Parcourir…
+3780|Ce fichier n'est pas un modèle de mise en plan (.rdrt)
+3781|Ouvrir le dossier des modèles
+3782|Modèles standard
+3783|Appliquer le modèle
+3784|Créer la mise en plan
+3785|Télécharger
+3786|Ignorer cette version
+3787|La recherche de mises à jour fait partie de l'application de bureau (RazorCAD.exe)
+3788|Certaines pièces, certains assemblages ou certaines mises en plan ont des modifications non enregistrées. RazorCAD se ferme pour se mettre à jour : enregistrez-les d'abord.
+3789|Tout n'a pas été enregistré : la mise à jour attend
+3790|La mise à jour n'a pas pu démarrer
+3791|(Windows demande d'abord l'autorisation)
+3792|Signaler un problème
+3793|Signalez un des rapports de plantage conservés par RazorCAD, ou un problème sans rapport.
+3794|Sans rapport de plantage
+3795|Le rapport n'a pas pu être lu
+3796|Ceci ouvre un nouveau ticket sur la page GitHub de RazorCAD dans votre navigateur, rempli avec le texte ci-dessous. Rien n'est envoyé tant que vous ne le validez pas là-bas (avec un compte GitHub). Votre nom d'utilisateur et vos dossiers sont retirés, et votre pièce n'est pas incluse. Relisez-le et ajoutez ce que vous faisiez.
+3797|Ouvrir le ticket GitHub
+3798|La page du ticket s'est ouverte dans votre navigateur : validez-la là-bas pour envoyer le rapport.
+3799|Copier le texte
+3800|Rapport copié.
