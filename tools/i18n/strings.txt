@@ -2317,3 +2317,623 @@ the nose radius is too big for this airfoil and chord
 The radius must be greater than zero
 Pick a corner where exactly two lines, a line and an arc, or two arcs meet
 The radius is too large for these lines
+Screw
+Cam
+Insert at least two components first
+Collapsed to edit (the exploded view is kept).
+Insert and mate at least two components first
+Make flexible
+Make rigid
+Insert components first
+Cylindrical face
+Config
+the assembly as built
+same as Default
+A new configuration, starting as the one shown
++ Add Configuration
+Rename Configuration
+Double-click a configuration to show it. While one is shown, these change it only: a component's part configuration, Hide / Show, Suppress, and a mate's Suppress or value (Edit Mate).
+Editing Assembly
+Editing Part
+Ready
+Speed mode: simplifying the parts shown…
+Speed mode off: loading the parts in full…
+Every mate finds its faces and edges.
+Not found
+Reference
+That face is not flat, cylindrical, conical or spherical: pick another face, an edge or a vertex
+Close the exploded view, motion study or assembly feature first, then Measure
+Measure: click vertices, edges, faces or the origin planes of the components (two items: the distance between them). Turn on Filter Solid Bodies to pick whole components.
+Measuring…
+Select a component, or point at one, first.
+No component is hidden.
+Nothing is isolated.
+Click a flat face to cut from it
+Collision detection off.
+Collision detection: dragged components stop where they would run into others.
+Collision detection: parts that run into others are shown in red while dragging.
+Mate…
+Insert Components…
+open, not saved
+open assembly
+open assembly, not saved
+No parts open — browse for a part file.
+Configuration
+Not a RazorCAD part or assembly file
+An assembly cannot go inside itself
+Could not insert it:
+Browse for a Part or Assembly…
+Hole end
+Placed beside the assembly. To put it in a hole, mated, select the hole (its round face or edge) first.
+Washer under the head
+Washer and nut on the other side
+Length (in)
+the hole
+sets each part's
++ Add variable
+Value / Equation
+Evaluates to
+Drives the parts
+Duplicate name
+Invalid name
+(no part has it)
+Fix invalid or duplicate names first
+Assembly equations changed.
+Assembly Equations
+Update Open Parts
+The open parts have these values already.
+Part
+fixed where it is
+floating: it moves within its mates
+suppressed (left out, with its mates)
+Rename Component
+Part Number
+Number parts
+Number Parts
+Before the number
+First number
+Step
+Digits
+Number again those with a part number
+Each part and sub-assembly gets a Part Number property (shown in the bill of materials and title blocks), in the order of the bill of materials. Save the parts kept in files of their own to keep it there.
+Every part has a part number already.
+Save position
+Restore position
+Do
+Keep where the components are now as a position
+Name (a new position)
+A position keeps where every component is (e.g. a lid open, after changing a mate). A drawing view of the assembly can show a position as an alternate position, in phantom lines.
+Delete position
+the part
+Edit Part works on parts made here (not sub-assemblies or library parts): open those instead
+the assembly
+Back to the Assembly
+Edit in Context works on parts made here (not sub-assemblies or library parts)
+A part can only take its shape from parts that do not depend on it. Remove the reference in the other part first (its Context feature) to use it here.
+Circular reference not allowed
+The parts ticked come into the part as transparent context bodies, where they are in the assembly.
+Bringing in the context…
+Layout: click Sketch on a plane (the layout's planes are the assembly's) or on a face of the other parts. Back to the Assembly when done.
+Edit Layout
+Edit Part
+Open Sub-assembly
+Make Rigid
+Make Flexible
+Edit in Context…
+Mate to Origin
+Hide Its Planes
+Show Its Planes
+Make Opaque
+Make Transparent
+No stacks of holes to fasten (or each has a fastener already).
+Fasten All Holes
+Fastener
+Washer and nut on the far side
+Also holes through one component only
+Every stack of lined-up holes through two or more components gets a fastener sized to the holes and as long as the stack, mated in it. Stacks with a fastener already are left alone.
+Select the component to pattern first
+The selected face
+The selected edge / axis
+Spacing (mm)
+Second direction
+Second spacing (mm)
+Second instances
+Angle (°)
+Mirror plane
+As it is
+Component Pattern
+Circular Component Pattern
+Mirror Components
+Mirror places copies as the mirror image (the parts are not mirrored: for parts the same both ways round).
+Pattern
+The spacing
+The instances
+The second spacing
+The second instances
+The angle
+Between 1 and 400 instances
+Insert a component first
+Mate: click two faces, edges or vertices on different components.
+Now the second component’s face that touches the first
+Now a flat face of the first component (square to the axis)
+Now the second component’s other face
+Now the first component’s other face (parallel to its first)
+Pick the plane (or flat face) between them
+Pick the second entity on another component
+Now click the entity on the other component.
+This mate conflicts with the others (over-defined) or can't be reached: try Flip, another type or other entities.
+A width mate needs the other face of each component too
+A hinge needs a face of each component that touch too
+A symmetric mate needs the plane between them
+Mate deleted.
+Flipped, the mates can't all be met: left as it was
+Interference Check needs two or more components
+Checking for interference…
+Interference Check failed:
+No interference: no two components overlap.
+Faces that only touch (such as mated faces) are not counted.
+Item
+Qty
+(a sub-assembly's quantities are for one of it)
+Bill of materials columns changed.
+Column Heading
+Heading
+Enter
+Bill of materials copied (CSV).
+Save CSV…
+Exporting STEP…
+STEP export failed:
+Save Parts as Separate Files
+Saved
+Save failed:
+Collect Files
+Before each name
+After each name
+Every part and sub-assembly of the assembly is copied, with the assembly, into the folder you choose next (to send it on, or to start a variant of it).
+Collect Files…
+Collect Files failed:
+Replace
+Layout Sketch
+Assembly Hole
+Assembly Cut
+Show Component
+Hide Component
+Edit in Context
+Tolerance Stack-Up
+Tolerance stack-up
+Collision Detection
+Speed Mode
+Open…
+Recent Files / Start…
+Save As…
+Revisions…
+Revision
+Where Used…
+Export ▸ STEP…
+Properties…
+Assembly properties changed.
+Speed Mode (large assemblies)
+Components…
+New Part (in place)
+Standard Parts…
+Assembly Hole…
+Assembly Cut…
+Exploded View…
+Settings…
+Bill of Materials…
+Equations…
+Interference Check…
+Measure…
+Section View…
+Collision Detection Off
+Show Collisions While Dragging
+Stop at Collisions While Dragging
+Motion Study…
+Fix Mates…
+Shown — click to hide
+Hidden — click to show
+Fully placed
+mates conflict
+Rename Assembly
+Z up
+Y up
+the sub-assembly
+(layout)
+(envelope)
+Envelope: a reference for modelling, not in the BOM, mass, drawings, exports or interference checks
+Fixed in place
+Fully defined by its mates
+Edit Pattern
+A face or edge of this mate is no longer in its part: edit the mate to pick it again (Tools ▸ Fix Mates)
+Reverse Direction
+Flip Alignment
+Animate Collapse
+Animate Explode
+Double-click to play
+Close (Esc)
+other face
+touching face
+mirror plane
+Click the entity on the other component.
+Click a face, edge or vertex of one component, then one of another.
+Ratio (turns of entity 2 per turn of entity 1)
+Rack travel per pinion turn
+Advance per turn (pitch)
+Distance from the edge (0: on it)
+Ratio (slide of entity 2 per mm of entity 1)
+Pick the two gears' cylinders (their pitch circles): the ratio starts as their radii's. Turn one gear and the other follows. Use Reverse for an internal gear, or pulleys on a belt or sprockets on a chain (both turn the same way).
+Pick an axis, edge or flat face of each component (a face slides along its normal): as one slides, the other slides the ratio of it. Reverse makes it slide the other way.
+Pick the pinion's cylinder and a straight edge (or the flat face) of the rack along which it runs: the travel starts as the pinion's circumference (π × diameter).
+Pick the two shafts (round faces or their axes): the joint is where their axes meet. Mate each shaft so it can only turn (Concentric or Hinge), then turn one: the other follows, unevenly when the shafts are at an angle, as a real universal joint does.
+Hinge: the axes are concentric. Now click a flat face of the first component (square to the axis), then the face of the second that sits on it.
+Now click the second component’s face that sits on it.
+Concentric and touching: it turns about the axis only.
+Width: now click the first component’s other face (parallel to its first): the second component is centred between them.
+Now click the second component’s other face.
+The second component’s two faces are centred between the first’s.
+Symmetric: now click the plane (or flat face) between them: the second entity is kept where the first one’s mirror image is.
+Mirrored about the plane.
+Limit the turn (0° where it is now, between a minimum and a maximum)
+Limit (free between a minimum and a maximum)
+Minimum
+Maximum
+Reverse the direction
+Reversed — click for the usual direction
+Aligned — click for Anti-Aligned
+Anti-Aligned — click for Aligned
+Conical face
+Toroidal face
+Spherical face
+Circular edge
+Edge middle
+Assembly Cut: click points on a flat face of a component for the cut, then set its size.
+Pick a face of a part in this assembly (not inside a sub-assembly)
+Pick a flat face
+Click a point on a flat face for the cut first
+Click points on a flat face for the holes first
+The depth must be greater than zero
+The cut needs a width and a length
+Click points on a flat face of a component.
+Clear the points
+Counterbore Ø
+Countersink Ø
+Fit
+Components cut
+The components it passes through are found when you click.
+Fasteners
+Fasteners go in standard-size clearance holes (pick a size).
+Nut (not with a tapped last component)
+Nut on the far side
+Each hole gets one, as long as the components it holds (to a standard length), mated in it.
+Made in the assembly: the parts' own files are not changed. The components cut can be changed after.
+Exploded View: click components / bodies, pick a direction, then drag them (or type the distance) and Add Step. The middle button turns the view.
+Click the components / bodies to move first
+Drag them, or type a distance, first
+Step added. Pick the next items to move, or ✔ to finish.
+Click the components / bodies to spread out first
+Keep the exploded view
+Change Step
+Explode Step
+Click the items to move in the view (click again to drop one).
+Click a flat face…
+Click a flat face: its normal becomes the direction.
+Distance (or drag a selected item)
+Done Changing Step
+Add Step
+Each selected item its own step, spaced out one after the other along the direction (the distance is the spacing)
+Spread Out
+No steps yet.
+Explode lines
+Turning needs an axis (a round face or edge of one of its mates)
+Choose the mate to drive
+the driver
+Motion Study: choose what drives the motion, then Play. The assembly goes back as it was when the panel closes.
+Keep this motion study
+— every component is fixed —
+Along
+— mate it on an axis first (Concentric) —
+— mate it first —
+Changing a mate's value
+— no Distance or Angle mate —
+Remove this driver
+Every component that can move has a driver already
+Each driver turns or slides its component by its own amount over the same steps, all at once (two motors, a crank and a slide).
+Clearance
+— none —
+— choose —
+■ Stop
+▶ Play
+Back to the start
+(the motion stops just before it)
+(shown in red)
+No collisions.
+The motion is worked out step by step: the mates (gear, rack-pinion, screw, hinge, universal joint, cam and slot mates too) carry the other components along. The assembly goes back as it was when the panel closes.
+(not saved)
+Mass (kg)
+Total mass (kg)
+Cost
+Total cost
+Insert Column Left
+Insert Column Right
+Move Left
+Move Right
+Rename Heading…
+Remove Column
+Continuous
+Hidden (dashed)
+Phantom
+Drawing Template
+Editing Drawing
+The drawing was closed
+Could not make the cut list:
+Drawing the views fast
+Fast views failed
+the part or assembly is missing
+Updating drawing views…
+Could not make the drawing views:
+the title block
+the view
+the sheet
+Edit Dimension Text…
+Edit Note…
+Edit…
+DXF Scale
+Scale (e.g. 1:2, 2:1 or 0.5)
+Enter a scale such as 1:2
+Item Number…
+Item number
+Shows ▸
+Columns…
+Top Level Only
+Show Sub-assembly Parts (Indented)
+View Properties…
+Remove Crop
+Remove Broken-out Section
+Broken-out Section
+Sheet Properties…
+Drawing Properties (Title Block)…
+Pick the part or assembly and its orientation, then click on the sheet to place the view.
+Pick the part or assembly, then click Place (or click on the sheet) to add its three standard views.
+Move the cursor to a side of the view and click to place the projected view.
+Click the view to project from.
+Click the view to cut.
+Click on the view where the cutting line goes.
+Move to the side the arrows point and click to place the section view.
+Click the view to take the detail from.
+Click the centre of the detail circle.
+Click to set the circle size.
+Click to place the detail view.
+Click where the note goes (click an edge first for a leader).
+Click the start of the line (it snaps to the views’ points and other sketch lines’ ends).
+Click the first corner.
+Click the opposite corner.
+Click the centre.
+Click a point on the circle.
+Click the start of the arc.
+Click the end of the arc.
+Click a point the arc passes through.
+Click circles or arcs to add center marks. Esc to finish.
+Click two lines (or two points) to add a centerline between them. Esc to finish.
+Click a hole (its circle) in a view, then where the callout goes.
+Click the base: a point or edge every dimension is measured from.
+Click the first point or edge, then where its dimension goes.
+Click more points or edges: each gets a dimension from the base, stacked. Esc to finish.
+Click the origin point (zero).
+Click where the row of values goes.
+Click points: each gets its distance from the origin. Esc to finish.
+Click the chamfer edge.
+Click one of the edges next to it.
+Click where the dimension goes.
+Click the edge the datum is on, then where the datum letter goes.
+Click the edge (or click on the sheet for a frame without a leader), then where the frame goes.
+Click the surface edge, then where the symbol goes (or click on the sheet to place it on its own).
+Click the joint (an edge), then where the weld symbol goes.
+Click a straight edge of a view: the auxiliary view looks square at it.
+Move to the side of the edge and click to place the auxiliary view.
+Click the view to break.
+Click where the break starts.
+Click where the break ends.
+Click the view to crop.
+Click one corner of the area to keep.
+(assembly)
+Could not open file:
+That file is not a RazorCAD part or assembly
+This part has no sheet metal body to flatten
+Pick a part first (the view is still being made)
+Move to the side of the cutting line the arrows point to, and click there when the section view shows.
+Click where the hole callout goes.
+Click where it goes.
+Depth (from the front of the model)
+Click on a part in a view.
+Click where the balloon goes.
+Item number (the part could not be told at that point)
+Click where the note text goes.
+Note text
+Symbol
+Maximum (M)
+Least (L)
+Overall sizes
+Hole diameters
+Hole positions
+Arc radii
+Place a view of a part first
+The views are still being drawn: try again in a moment
+to the selected view
+Nothing more to dimension: the views have the sizes already.
+Nothing to fix.
+The title block is filled in and the views are dimensioned.
+To fix
+To look at
+A note
+Title Block…
+Check Drawing
+Check Drawing: nothing to fix.
+Give the parts custom properties (File ▸ Properties… in a part: Part Number, Description, Vendor…) to show them here.
+A bill of materials needs a view of an assembly
+Select the view whose holes go in the table
+Add a view of the part first
+Cut list table added: drag it where you want it.
+Edit Table
+Table
+Title (empty: none)
+The first row is a header
+Delete the table
+Next: the rows.
+The table needs a row
+One revision per line: REV | DESCRIPTION | DATE | APPROVED (the latest revision goes into the title block).
+Exported
+DXF export failed:
+Pick a part first
+The part could not be drawn
+Edit Note
+Sketch Line
+Leader only (one arrow, not across the circle)
+Leader only (onto the arc, not from the centre)
+and the views made from it
+Move to Sheet
+A new sheet
+The view
+A drawing keeps at least one sheet
+Right-click for sheet properties
+Add a sheet
+Enter a scale like 1 : 2
+Open the other drawing too (an earlier version, say), then Compare With
+Other drawing
+Comparing…
+Red
+the same
+Compare Drawings
+Template name (shown in the New Drawing dialog)
+Could not save the template:
+Template saved
+PDF export failed:
+Change Template…
+(copy kept in the drawing)
+Sheet Format
+Pick a drawing command (View Layout or Annotation tab) or double-click a view to edit it.
+Sketch Rectangle
+Sketch Circle
+Sketch Arc
+Weight
+Thin
+Thick
+Part or Assembly
+No parts yet: open a part or assembly in another tab, or browse for its file.
+Browse for a part or assembly file…
+The sheet metal body unfolded, with its bend lines (up / down) and bend notes, for making it.
+Display Style
+Style
+Place the three views
+Click the view to start from.
+Cutting Line
+Horizontal
+Vertical
+At an angle
+Angle from horizontal (°, counter-clockwise)
+Projected from its parent view (the direction follows the sheet's first / third angle projection).
+Rotate View
+Turn clockwise by 90°
+Turn counter-clockwise by 90°
+Turn by 180°
+Back to unrotated
+Counter-clockwise on the sheet. Dimensions on the view turn with it.
+Bend lines
+Bend notes (direction, angle, radius)
+Bend table (bends numbered B1, B2 … instead of notes)
+Bend region lines
+Etch lines
+Cut length and pierces under the view
+Alternate position
+Positions kept in the assembly (Assembly ▸ Positions) can be shown here as alternate positions, in phantom lines.
+Exploded
+Not exploded
+Exploded views made in the assembly (Exploded View) can be shown here.
+Hidden lines
+a projected view
+(Break from Parent View, in its right-click menu, scales it on its own)
+Flip the direction
+How
+Click a part in a view, then where the balloon goes. Its number is the part's item in the bill of materials (asked for when the part can't be told).
+Click a hole in a view: the callout gives its size and depth (counterbore, countersink, thread) from the Hole feature, and how many of the same holes the view shows.
+Click the origin, then where the values line up, then the points to dimension.
+Click the chamfer edge and an edge next to it, then place the text (distance × angle).
+A datum letter in a box, with a triangle on the feature.
+A feature control frame: characteristic, tolerance (Ø zone, material condition) and datums.
+A surface finish symbol with its roughness.
+A weld symbol on a reference line with an arrow to the joint.
+A view looking square at an inclined edge (shows its true shape).
+Shows only the area you draw round.
+Click a line for its length, a circle for its diameter (an arc: radius), two points, lines or circles for the distance between them (two lines at an angle: the angle), then click where the text goes.
+Click circles or arcs.
+Hole Table
+Hidden
+Save as Template…
+Export ▸ PDF…
+Export ▸ DXF (this sheet)…
+Drawing View ▸ Model View…
+Drawing View ▸ Standard Views
+Drawing View ▸ Projected View
+Drawing View ▸ Flat Pattern
+Drawing View ▸ Section View
+Drawing View ▸ Detail View
+Annotations ▸ Dimension
+Annotations ▸ Auto Dimension
+Annotations ▸ Note
+Annotations ▸ Center Mark
+Annotations ▸ Centerline
+Sketch ▸ Line
+Sketch ▸ Rectangle
+Sketch ▸ Circle
+Sketch ▸ 3 Point Arc
+DXF Drawing…
+Check Drawing…
+Place views of a part with
+Projected
+Detail
+Dimensions
+Notes
+Center Marks
+Centerlines
+) and export a PDF.
+Dimetric
+(updating view…)
+Straightness
+Flatness
+Circularity
+Cylindricity
+Profile of a line
+Profile of a surface
+Perpendicularity
+Angularity
+Parallelism
+Concentricity
+Symmetry
+Circular runout
+Total runout
+(no holes seen end on in the view)
+(updating…)
+(the assembly is missing)
+A4 portrait
+A4 landscape
+A3 landscape
+A2 landscape
+A1 landscape
+A0 landscape
+A3 landscape, third angle
+A4 portrait, third angle
+Template
+Title block
+(to be filled in when it is signed off)
+A dimension
+An annotation
+A dimension has lost what it measures
+Dimensions per view
+Undimensioned features
+No revisions yet. New Revision releases the document as it is now as revision A.
+Rev
+Description
+By
+Open the document as it was at this revision (a new, unsaved copy)
+New Revision
+Initial release
+The document as it is now is kept with the revision.

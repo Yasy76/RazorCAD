@@ -78,6 +78,6 @@ function trNode(n) {
 if (typeof document !== 'undefined') {
   new MutationObserver((list) => {
     if (!dict) return;
-    for (const m of list) if (m.target.closest?.('#pm, #toast, #status-msg, #vp-banner, #modal-root')) m.addedNodes.forEach(trNode);
+    for (const m of list) if (m.target.closest?.('#pm, #toast, #status-msg, #vp-banner, #modal-root, #ctxmenu, #confirm-corner')) m.addedNodes.forEach(trNode);
   }).observe(document.documentElement, { childList: true, subtree: true });
 }

@@ -2317,3 +2317,623 @@
 2317|Le rayon doit être supérieur à zéro
 2318|Choisissez un coin où se rejoignent exactement deux lignes, une ligne et un arc, ou deux arcs
 2319|Le rayon est trop grand pour ces lignes
+2320|Vis
+2321|Came
+2322|Insérez d'abord au moins deux composants
+2323|Rassemblé pour l'édition (la vue éclatée est conservée).
+2324|Insérez et contraignez d'abord au moins deux composants
+2325|Rendre flexible
+2326|Rendre rigide
+2327|Insérez d'abord des composants
+2328|Face cylindrique
+2329|Config
+2330|l'assemblage tel que construit
+2331|identique à Default
+2332|Une nouvelle configuration, créée à partir de celle affichée
+2333|+ Ajouter une configuration
+2334|Renommer la configuration
+2335|Double-cliquez sur une configuration pour l'afficher. Tant qu'elle est affichée, ces actions ne modifient qu'elle : la configuration de pièce d'un composant, Masquer / Afficher, Supprimer (désactiver), et la valeur ou la désactivation d'une contrainte (Modifier la contrainte).
+2336|Édition de l'assemblage
+2337|Édition de la pièce
+2338|Prêt
+2339|Mode rapide : simplification des pièces affichées…
+2340|Mode rapide désactivé : chargement complet des pièces…
+2341|Toutes les contraintes trouvent leurs faces et arêtes.
+2342|Introuvable
+2343|Référence
+2344|Cette face n'est ni plane, ni cylindrique, ni conique, ni sphérique : choisissez une autre face, une arête ou un sommet
+2345|Fermez d'abord la vue éclatée, l'étude de mouvement ou la fonction d'assemblage, puis Mesurer
+2346|Mesurer : cliquez des sommets, arêtes, faces ou les plans d'origine des composants (deux éléments : la distance entre eux). Activez le filtre de corps volumiques pour sélectionner des composants entiers.
+2347|Mesure en cours…
+2348|Sélectionnez ou pointez d'abord un composant.
+2349|Aucun composant n'est masqué.
+2350|Aucun élément n'est isolé.
+2351|Cliquez sur une face plane pour y faire l'enlèvement
+2352|Détection des collisions désactivée.
+2353|Détection des collisions : les composants déplacés s'arrêtent avant d'en traverser d'autres.
+2354|Détection des collisions : les pièces qui en traversent d'autres s'affichent en rouge pendant le déplacement.
+2355|Contrainte…
+2356|Insérer des composants…
+2357|ouvert, non enregistré
+2358|assemblage ouvert
+2359|assemblage ouvert, non enregistré
+2360|Aucune pièce ouverte : parcourez pour choisir un fichier pièce.
+2361|Configuration
+2362|Ce n'est pas un fichier pièce ou assemblage RazorCAD
+2363|Un assemblage ne peut pas être inséré dans lui-même
+2364|Insertion impossible :
+2365|Choisir une pièce ou un assemblage…
+2366|Extrémité du perçage
+2367|Placé à côté de l'assemblage. Pour le monter dans un perçage, contraint, sélectionnez d'abord le perçage (sa face cylindrique ou son arête).
+2368|Rondelle sous la tête
+2369|Rondelle et écrou de l'autre côté
+2370|Longueur (po)
+2371|le perçage
+2372|définit pour chaque pièce
+2373|+ Ajouter une variable
+2374|Valeur / Équation
+2375|Résultat
+2376|Pilote les pièces
+2377|Nom en double
+2378|Nom non valide
+2379|(aucune pièce ne l'a)
+2380|Corrigez d'abord les noms non valides ou en double
+2381|Équations d'assemblage modifiées.
+2382|Équations d'assemblage
+2383|Mettre à jour les pièces ouvertes
+2384|Les pièces ouvertes ont déjà ces valeurs.
+2385|Pièce
+2386|fixé en place
+2387|libre : se déplace selon ses contraintes
+2388|désactivé (ignoré, avec ses contraintes)
+2389|Renommer le composant
+2390|Référence pièce
+2391|Numéroter les pièces
+2392|Numéroter les pièces
+2393|Préfixe
+2394|Premier numéro
+2395|Pas
+2396|Chiffres
+2397|Renuméroter les pièces déjà référencées
+2398|Chaque pièce et sous-assemblage reçoit une propriété Référence pièce (affichée dans la nomenclature et les cartouches), dans l'ordre de la nomenclature. Enregistrez les pièces ayant leur propre fichier pour l'y conserver.
+2399|Toutes les pièces ont déjà une référence.
+2400|Enregistrer la position
+2401|Restaurer la position
+2402|Action
+2403|Conserver la position actuelle des composants
+2404|Nom (nouvelle position)
+2405|Une position mémorise l'emplacement de tous les composants (ex. couvercle ouvert, après modification d'une contrainte). Une vue de mise en plan de l'assemblage peut l'afficher comme position alternative, en traits fantômes.
+2406|Supprimer la position
+2407|la pièce
+2408|Modifier la pièce ne s'applique qu'aux pièces créées ici (pas aux sous-assemblages ni aux pièces de bibliothèque) : ouvrez-les plutôt
+2409|l'assemblage
+2410|Retour à l'assemblage
+2411|L'édition en contexte ne s'applique qu'aux pièces créées ici (pas aux sous-assemblages ni aux pièces de bibliothèque)
+2412|Une pièce ne peut prendre sa forme que de pièces qui ne dépendent pas d'elle. Supprimez d'abord la référence dans l'autre pièce (sa fonction Contexte) pour l'utiliser ici.
+2413|Référence circulaire interdite
+2414|Les pièces cochées sont importées dans la pièce comme corps de contexte transparents, à leur place dans l'assemblage.
+2415|Import du contexte…
+2416|Mise en place : cliquez sur Esquisse sur un plan (ceux de l'assemblage) ou sur une face des autres pièces. Retour à l'assemblage une fois terminé.
+2417|Modifier l'esquisse de mise en place
+2418|Modifier la pièce
+2419|Ouvrir le sous-assemblage
+2420|Rendre rigide
+2421|Rendre flexible
+2422|Modifier en contexte…
+2423|Contraindre à l'origine
+2424|Masquer ses plans
+2425|Afficher ses plans
+2426|Rendre opaque
+2427|Rendre transparent
+2428|Aucun empilement de perçages à fixer (ou chacun a déjà sa visserie).
+2429|Fixer tous les perçages
+2430|Visserie
+2431|Rondelle et écrou du côté opposé
+2432|Aussi les perçages traversant un seul composant
+2433|Chaque empilement de perçages alignés traversant au moins deux composants reçoit une visserie adaptée au diamètre et à la longueur, contrainte dedans. Les empilements déjà équipés sont ignorés.
+2434|Sélectionnez d'abord le composant à répéter
+2435|Face sélectionnée
+2436|Arête / axe sélectionné
+2437|Espacement (mm)
+2438|Deuxième direction
+2439|Deuxième espacement (mm)
+2440|Deuxième nombre d'instances
+2441|Angle (°)
+2442|Plan de symétrie
+2443|Tel quel
+2444|Répétition de composants
+2445|Répétition circulaire de composants
+2446|Symétrie de composants
+2447|La symétrie place des copies à l'image miroir (les pièces elles-mêmes ne sont pas symétrisées : valable pour des pièces identiques dans les deux sens).
+2448|Répétition
+2449|L'espacement
+2450|Le nombre d'instances
+2451|Le deuxième espacement
+2452|Le deuxième nombre d'instances
+2453|L'angle
+2454|Entre 1 et 400 instances
+2455|Insérez d'abord un composant
+2456|Contrainte : cliquez deux faces, arêtes ou sommets sur des composants différents.
+2457|Maintenant la face du deuxième composant qui touche la première
+2458|Maintenant une face plane du premier composant (perpendiculaire à l'axe)
+2459|Maintenant l'autre face du deuxième composant
+2460|Maintenant l'autre face du premier composant (parallèle à la première)
+2461|Choisissez le plan (ou la face plane) entre eux
+2462|Choisissez la deuxième entité sur un autre composant
+2463|Cliquez maintenant l'entité sur l'autre composant.
+2464|Cette contrainte entre en conflit avec les autres (surcontraint) ou est impossible : essayez Inverser, un autre type ou d'autres entités.
+2465|Une contrainte de largeur exige aussi l'autre face de chaque composant
+2466|Une charnière exige aussi une face de chaque composant en contact
+2467|Une contrainte symétrique exige le plan entre les deux
+2468|Contrainte supprimée.
+2469|Une fois inversées, les contraintes ne peuvent pas toutes être respectées : rien n'a changé
+2470|La détection d'interférences exige au moins deux composants
+2471|Recherche d'interférences…
+2472|Échec de la détection d'interférences :
+2473|Aucune interférence : aucun composant n'en chevauche un autre.
+2474|Les faces qui se touchent seulement (faces contraintes) ne sont pas comptées.
+2475|Rép.
+2476|Qté
+2477|(les quantités d'un sous-assemblage sont pour un exemplaire)
+2478|Colonnes de la nomenclature modifiées.
+2479|Titre de colonne
+2480|Titre
+2481|Entrée
+2482|Nomenclature copiée (CSV).
+2483|Enregistrer en CSV…
+2484|Export STEP…
+2485|Échec de l'export STEP :
+2486|Enregistrer les pièces en fichiers séparés
+2487|Enregistré
+2488|Échec de l'enregistrement :
+2489|Rassembler les fichiers
+2490|Avant chaque nom
+2491|Après chaque nom
+2492|Toutes les pièces et sous-assemblages sont copiés, avec l'assemblage, dans le dossier choisi à l'étape suivante (pour le transmettre ou créer une variante).
+2493|Rassembler les fichiers…
+2494|Échec du rassemblement des fichiers :
+2495|Remplacer
+2496|Esquisse de mise en place
+2497|Perçage d'assemblage
+2498|Enlèvement d'assemblage
+2499|Afficher le composant
+2500|Masquer le composant
+2501|Modifier en contexte
+2502|Chaîne de cotes
+2503|Chaîne de cotes
+2504|Détection des collisions
+2505|Mode rapide
+2506|Ouvrir…
+2507|Fichiers récents / Démarrage…
+2508|Enregistrer sous…
+2509|Révisions…
+2510|Révision
+2511|Cas d'emploi…
+2512|Exporter ▸ STEP…
+2513|Propriétés…
+2514|Propriétés de l'assemblage modifiées.
+2515|Mode rapide (grands assemblages)
+2516|Composants…
+2517|Nouvelle pièce (en place)
+2518|Éléments standard…
+2519|Perçage d'assemblage…
+2520|Enlèvement d'assemblage…
+2521|Vue éclatée…
+2522|Paramètres…
+2523|Nomenclature…
+2524|Équations…
+2525|Détection d'interférences…
+2526|Mesurer…
+2527|Vue en coupe…
+2528|Détection des collisions désactivée
+2529|Montrer les collisions pendant le déplacement
+2530|Arrêter aux collisions pendant le déplacement
+2531|Étude de mouvement…
+2532|Réparer les contraintes…
+2533|Affiché : cliquer pour masquer
+2534|Masqué : cliquer pour afficher
+2535|Entièrement contraint
+2536|contraintes en conflit
+2537|Renommer l'assemblage
+2538|Z vers le haut
+2539|Y vers le haut
+2540|le sous-assemblage
+2541|(mise en place)
+2542|(enveloppe)
+2543|Enveloppe : référence de modélisation, exclue de la nomenclature, de la masse, des plans, des exports et des interférences
+2544|Fixé en place
+2545|Entièrement défini par ses contraintes
+2546|Modifier la répétition
+2547|Une face ou arête de cette contrainte n'existe plus dans sa pièce : modifiez la contrainte pour la resélectionner (Outils ▸ Réparer les contraintes)
+2548|Inverser la direction
+2549|Inverser l'alignement
+2550|Animer le rassemblement
+2551|Animer l'éclatement
+2552|Double-cliquez pour lire
+2553|Fermer (Échap)
+2554|autre face
+2555|face en contact
+2556|plan de symétrie
+2557|Cliquez l'entité sur l'autre composant.
+2558|Cliquez une face, arête ou sommet d'un composant, puis d'un autre.
+2559|Rapport (tours de l'entité 2 par tour de l'entité 1)
+2560|Course de la crémaillère par tour de pignon
+2561|Avance par tour (pas)
+2562|Distance à l'arête (0 : dessus)
+2563|Rapport (glissement de l'entité 2 par mm de l'entité 1)
+2564|Choisissez les cylindres des deux engrenages (cercles primitifs) : le rapport part de celui des rayons. Tournez un engrenage, l'autre suit. Utilisez Inverser pour un engrenage intérieur, des poulies à courroie ou des pignons à chaîne (même sens de rotation).
+2565|Choisissez un axe, une arête ou une face plane de chaque composant (une face glisse selon sa normale) : quand l'un glisse, l'autre glisse selon le rapport. Inverser change son sens.
+2566|Choisissez le cylindre du pignon et une arête droite (ou la face plane) de la crémaillère le long de laquelle il roule : la course part de la circonférence du pignon (π × diamètre).
+2567|Choisissez les deux arbres (faces cylindriques ou leurs axes) : le joint est à l'intersection des axes. Contraignez chaque arbre pour qu'il ne puisse que tourner (Coaxiale ou Charnière), puis tournez-en un : l'autre suit, irrégulièrement si les arbres font un angle, comme un vrai cardan.
+2568|Charnière : les axes sont coaxiaux. Cliquez maintenant une face plane du premier composant (perpendiculaire à l'axe), puis la face du second qui s'appuie dessus.
+2569|Cliquez maintenant la face du deuxième composant qui s'appuie dessus.
+2570|Coaxial et en contact : ne peut que tourner autour de l'axe.
+2571|Largeur : cliquez maintenant l'autre face du premier composant (parallèle à la première) : le second est centré entre elles.
+2572|Cliquez maintenant l'autre face du deuxième composant.
+2573|Les deux faces du second composant sont centrées entre celles du premier.
+2574|Symétrique : cliquez maintenant le plan (ou la face plane) entre eux : la seconde entité est maintenue à l'image miroir de la première.
+2575|Symétrique par rapport au plan.
+2576|Limiter la rotation (0° à la position actuelle, entre un minimum et un maximum)
+2577|Limite (libre entre un minimum et un maximum)
+2578|Minimum
+2579|Maximum
+2580|Inverser le sens
+2581|Inversé : cliquer pour le sens habituel
+2582|Alignées : cliquer pour anti-alignées
+2583|Anti-alignées : cliquer pour alignées
+2584|Face conique
+2585|Face torique
+2586|Face sphérique
+2587|Arête circulaire
+2588|Milieu d'arête
+2589|Enlèvement d'assemblage : cliquez des points sur une face plane d'un composant, puis fixez les dimensions.
+2590|Choisissez une face d'une pièce de cet assemblage (pas dans un sous-assemblage)
+2591|Choisissez une face plane
+2592|Cliquez d'abord un point sur une face plane pour l'enlèvement
+2593|Cliquez d'abord des points sur une face plane pour les perçages
+2594|La profondeur doit être supérieure à zéro
+2595|L'enlèvement exige une largeur et une longueur
+2596|Cliquez des points sur une face plane d'un composant.
+2597|Effacer les points
+2598|Ø lamage
+2599|Ø fraisure
+2600|Ajustement
+2601|Composants coupés
+2602|Les composants traversés sont détectés au clic.
+2603|Visserie
+2604|La visserie va dans des trous de passage normalisés (choisissez une taille).
+2605|Écrou (pas avec un dernier composant taraudé)
+2606|Écrou du côté opposé
+2607|Chaque perçage en reçoit une, aussi longue que les composants serrés (longueur normalisée), contrainte dedans.
+2608|Fait dans l'assemblage : les fichiers des pièces ne sont pas modifiés. Les composants coupés peuvent être changés ensuite.
+2609|Vue éclatée : cliquez des composants / corps, choisissez une direction, puis faites-les glisser (ou saisissez la distance) et Ajouter une étape. Le bouton central fait tourner la vue.
+2610|Cliquez d'abord les composants / corps à déplacer
+2611|Faites-les glisser ou saisissez d'abord une distance
+2612|Étape ajoutée. Choisissez les éléments suivants à déplacer, ou ✔ pour terminer.
+2613|Cliquez d'abord les composants / corps à répartir
+2614|Conserver la vue éclatée
+2615|Modifier l'étape
+2616|Étape d'éclatement
+2617|Cliquez dans la vue les éléments à déplacer (re-cliquez pour en retirer un).
+2618|Cliquez une face plane…
+2619|Cliquez une face plane : sa normale devient la direction.
+2620|Distance (ou faites glisser un élément sélectionné)
+2621|Modification de l'étape terminée
+2622|Ajouter une étape
+2623|Une étape par élément sélectionné, espacés l'un après l'autre selon la direction (la distance est l'espacement)
+2624|Répartir
+2625|Aucune étape.
+2626|Lignes d'éclatement
+2627|La rotation exige un axe (face cylindrique ou arête d'une de ses contraintes)
+2628|Choisissez la contrainte à piloter
+2629|le moteur
+2630|Étude de mouvement : choisissez ce qui entraîne le mouvement, puis Lecture. L'assemblage reprend son état initial à la fermeture du panneau.
+2631|Conserver cette étude de mouvement
+2632|— tous les composants sont fixes —
+2633|Suivant
+2634|— contraignez-le d'abord sur un axe (Coaxiale) —
+2635|— contraignez-le d'abord —
+2636|Variation de la valeur d'une contrainte
+2637|— aucune contrainte Distance ou Angle —
+2638|Supprimer ce moteur
+2639|Tous les composants mobiles ont déjà un moteur
+2640|Chaque moteur fait tourner ou glisser son composant de sa propre amplitude sur les mêmes pas, tous en même temps (deux moteurs, une manivelle et un coulisseau).
+2641|Jeu
+2642|— aucun —
+2643|— choisir —
+2644|■ Arrêt
+2645|▶ Lecture
+2646|Retour au début
+2647|(le mouvement s'arrête juste avant)
+2648|(en rouge)
+2649|Aucune collision.
+2650|Le mouvement est calculé pas à pas : les contraintes (engrenage, pignon-crémaillère, vis, charnière, cardan, came et rainure comprises) entraînent les autres composants. L'assemblage reprend son état initial à la fermeture du panneau.
+2651|(non enregistré)
+2652|Masse (kg)
+2653|Masse totale (kg)
+2654|Coût
+2655|Coût total
+2656|Insérer une colonne à gauche
+2657|Insérer une colonne à droite
+2658|Déplacer à gauche
+2659|Déplacer à droite
+2660|Renommer le titre…
+2661|Supprimer la colonne
+2662|Continu
+2663|Caché (interrompu)
+2664|Fantôme
+2665|Modèle de mise en plan
+2666|Édition de la mise en plan
+2667|La mise en plan a été fermée
+2668|Impossible de créer la liste de débit :
+2669|Tracé rapide des vues
+2670|Échec du tracé rapide
+2671|la pièce ou l'assemblage est introuvable
+2672|Mise à jour des vues…
+2673|Impossible de créer les vues :
+2674|le cartouche
+2675|la vue
+2676|la feuille
+2677|Modifier le texte de la cote…
+2678|Modifier la note…
+2679|Modifier…
+2680|Échelle DXF
+2681|Échelle (ex. 1:2, 2:1 ou 0.5)
+2682|Saisissez une échelle telle que 1:2
+2683|Numéro de repère…
+2684|Numéro de repère
+2685|Affiche ▸
+2686|Colonnes…
+2687|Premier niveau seulement
+2688|Afficher les pièces des sous-assemblages (indentées)
+2689|Propriétés de la vue…
+2690|Supprimer le rognage
+2691|Supprimer la coupe locale
+2692|Coupe locale
+2693|Propriétés de la feuille…
+2694|Propriétés du plan (cartouche)…
+2695|Choisissez la pièce ou l'assemblage et son orientation, puis cliquez sur la feuille pour placer la vue.
+2696|Choisissez la pièce ou l'assemblage, puis cliquez Placer (ou sur la feuille) pour ajouter ses trois vues standard.
+2697|Déplacez le curseur d'un côté de la vue et cliquez pour placer la vue projetée.
+2698|Cliquez la vue à partir de laquelle projeter.
+2699|Cliquez la vue à couper.
+2700|Cliquez sur la vue à l'endroit du plan de coupe.
+2701|Allez du côté indiqué par les flèches et cliquez pour placer la coupe.
+2702|Cliquez la vue dont tirer le détail.
+2703|Cliquez le centre du cercle de détail.
+2704|Cliquez pour fixer la taille du cercle.
+2705|Cliquez pour placer la vue de détail.
+2706|Cliquez l'emplacement de la note (cliquez d'abord une arête pour une ligne de repère).
+2707|Cliquez le début de la ligne (accrochage aux points des vues et aux extrémités des autres lignes).
+2708|Cliquez le premier coin.
+2709|Cliquez le coin opposé.
+2710|Cliquez le centre.
+2711|Cliquez un point du cercle.
+2712|Cliquez le début de l'arc.
+2713|Cliquez la fin de l'arc.
+2714|Cliquez un point de passage de l'arc.
+2715|Cliquez des cercles ou arcs pour ajouter des marques de centre. Échap pour terminer.
+2716|Cliquez deux lignes (ou deux points) pour ajouter un axe entre eux. Échap pour terminer.
+2717|Cliquez un perçage (son cercle) dans une vue, puis l'emplacement de l'annotation.
+2718|Cliquez la base : point ou arête d'où partent toutes les cotes.
+2719|Cliquez le premier point ou arête, puis l'emplacement de sa cote.
+2720|Cliquez d'autres points ou arêtes : chacun reçoit une cote depuis la base, empilée. Échap pour terminer.
+2721|Cliquez le point d'origine (zéro).
+2722|Cliquez l'emplacement de la rangée de valeurs.
+2723|Cliquez des points : chacun reçoit sa distance à l'origine. Échap pour terminer.
+2724|Cliquez l'arête du chanfrein.
+2725|Cliquez une des arêtes voisines.
+2726|Cliquez l'emplacement de la cote.
+2727|Cliquez l'arête portant la référence, puis l'emplacement de la lettre de référence.
+2728|Cliquez l'arête (ou la feuille pour un cadre sans ligne de repère), puis l'emplacement du cadre.
+2729|Cliquez l'arête de la surface, puis l'emplacement du symbole (ou la feuille pour le placer seul).
+2730|Cliquez le joint (une arête), puis l'emplacement du symbole de soudure.
+2731|Cliquez une arête droite d'une vue : la vue auxiliaire la regarde de face.
+2732|Allez du côté de l'arête et cliquez pour placer la vue auxiliaire.
+2733|Cliquez la vue à interrompre.
+2734|Cliquez le début de l'interruption.
+2735|Cliquez la fin de l'interruption.
+2736|Cliquez la vue à rogner.
+2737|Cliquez un coin de la zone à conserver.
+2738|(assemblage)
+2739|Impossible d'ouvrir le fichier :
+2740|Ce fichier n'est pas une pièce ou un assemblage RazorCAD
+2741|Cette pièce n'a aucun corps de tôlerie à déplier
+2742|Choisissez d'abord une pièce (la vue est en cours de création)
+2743|Allez du côté du plan de coupe indiqué par les flèches et cliquez quand la coupe apparaît.
+2744|Cliquez l'emplacement de l'annotation de perçage.
+2745|Cliquez son emplacement.
+2746|Profondeur (depuis l'avant du modèle)
+2747|Cliquez une pièce dans une vue.
+2748|Cliquez l'emplacement de la bulle.
+2749|Numéro de repère (pièce non identifiable à ce point)
+2750|Cliquez l'emplacement du texte de la note.
+2751|Texte de la note
+2752|Symbole
+2753|Maximum (M)
+2754|Minimum (L)
+2755|Dimensions hors tout
+2756|Diamètres des perçages
+2757|Positions des perçages
+2758|Rayons des arcs
+2759|Placez d'abord une vue d'une pièce
+2760|Les vues sont encore en cours de tracé : réessayez dans un instant
+2761|sur la vue sélectionnée
+2762|Plus rien à coter : les vues ont déjà les dimensions.
+2763|Rien à corriger.
+2764|Le cartouche est rempli et les vues sont cotées.
+2765|À corriger
+2766|À vérifier
+2767|Une note
+2768|Cartouche…
+2769|Vérifier la mise en plan
+2770|Vérification de la mise en plan : rien à corriger.
+2771|Donnez aux pièces des propriétés personnalisées (Fichier ▸ Propriétés… dans une pièce : Référence, Description, Fournisseur…) pour les afficher ici.
+2772|Une nomenclature exige une vue d'un assemblage
+2773|Sélectionnez la vue dont les perçages vont dans le tableau
+2774|Ajoutez d'abord une vue de la pièce
+2775|Liste de débit ajoutée : faites-la glisser où vous voulez.
+2776|Modifier le tableau
+2777|Tableau
+2778|Titre (vide : aucun)
+2779|La première ligne est un en-tête
+2780|Supprimer le tableau
+2781|Suivant : les lignes.
+2782|Le tableau exige une ligne
+2783|Une révision par ligne : REV | DESCRIPTION | DATE | APPROUVÉ (la dernière va dans le cartouche).
+2784|Exporté
+2785|Échec de l'export DXF :
+2786|Choisissez d'abord une pièce
+2787|Impossible de dessiner la pièce
+2788|Modifier la note
+2789|Ligne d'esquisse
+2790|Ligne de repère seule (une flèche, sans traverser le cercle)
+2791|Ligne de repère seule (sur l'arc, pas depuis le centre)
+2792|et les vues qui en sont issues
+2793|Déplacer vers la feuille
+2794|Nouvelle feuille
+2795|La vue
+2796|Une mise en plan conserve au moins une feuille
+2797|Clic droit : propriétés de la feuille
+2798|Ajouter une feuille
+2799|Saisissez une échelle comme 1 : 2
+2800|Ouvrez aussi l'autre plan (une version antérieure, par ex.), puis Comparer avec
+2801|Autre mise en plan
+2802|Comparaison…
+2803|Rouge
+2804|identique
+2805|Comparer les mises en plan
+2806|Nom du modèle (affiché dans la boîte Nouvelle mise en plan)
+2807|Impossible d'enregistrer le modèle :
+2808|Modèle enregistré
+2809|Échec de l'export PDF :
+2810|Changer de modèle…
+2811|(copie conservée dans le plan)
+2812|Fond de plan
+2813|Choisissez une commande de mise en plan (onglet Disposition ou Annotation) ou double-cliquez une vue pour la modifier.
+2814|Rectangle d'esquisse
+2815|Cercle d'esquisse
+2816|Arc d'esquisse
+2817|Épaisseur de trait
+2818|Fin
+2819|Fort
+2820|Pièce ou assemblage
+2821|Aucune pièce : ouvrez une pièce ou un assemblage dans un autre onglet, ou parcourez pour choisir son fichier.
+2822|Choisir un fichier pièce ou assemblage…
+2823|Le corps de tôlerie déplié, avec ses lignes (haut / bas) et notes de pliage, pour la fabrication.
+2824|Style d'affichage
+2825|Style
+2826|Placer les trois vues
+2827|Cliquez la vue de départ.
+2828|Ligne de coupe
+2829|Horizontale
+2830|Verticale
+2831|Inclinée
+2832|Angle avec l'horizontale (°, sens antihoraire)
+2833|Projetée depuis sa vue parente (la direction suit la projection premier / troisième dièdre de la feuille).
+2834|Faire pivoter la vue
+2835|Pivoter de 90° sens horaire
+2836|Pivoter de 90° sens antihoraire
+2837|Pivoter de 180°
+2838|Annuler la rotation
+2839|Sens antihoraire sur la feuille. Les cotes de la vue tournent avec.
+2840|Lignes de pliage
+2841|Notes de pliage (sens, angle, rayon)
+2842|Table de pliage (plis numérotés B1, B2… au lieu des notes)
+2843|Lignes de zone de pliage
+2844|Lignes de gravure
+2845|Longueur de découpe et perçages sous la vue
+2846|Position alternative
+2847|Les positions conservées dans l'assemblage (Assemblage ▸ Positions) peuvent être affichées ici comme positions alternatives, en traits fantômes.
+2848|Éclatée
+2849|Non éclatée
+2850|Les vues éclatées créées dans l'assemblage (Vue éclatée) peuvent être affichées ici.
+2851|Arêtes cachées
+2852|une vue projetée
+2853|(Détacher de la vue parente, dans son menu contextuel, lui donne sa propre échelle)
+2854|Inverser la direction
+2855|Méthode
+2856|Cliquez une pièce dans une vue, puis l'emplacement de la bulle. Son numéro est le repère de la pièce dans la nomenclature (demandé si la pièce ne peut être identifiée).
+2857|Cliquez un perçage dans une vue : l'annotation donne taille et profondeur (lamage, fraisure, filetage) d'après la fonction Perçage, et le nombre de perçages identiques dans la vue.
+2858|Cliquez l'origine, puis l'alignement des valeurs, puis les points à coter.
+2859|Cliquez l'arête du chanfrein et une arête voisine, puis placez le texte (distance × angle).
+2860|Lettre de référence encadrée, avec un triangle sur l'élément.
+2861|Cadre de tolérance géométrique : caractéristique, tolérance (zone Ø, condition de matière) et références.
+2862|Symbole d'état de surface avec sa rugosité.
+2863|Symbole de soudure sur une ligne de référence avec une flèche vers le joint.
+2864|Vue de face d'une arête inclinée (montre sa vraie grandeur).
+2865|N'affiche que la zone que vous entourez.
+2866|Cliquez une ligne pour sa longueur, un cercle pour son diamètre (un arc : rayon), deux points, lignes ou cercles pour leur distance (deux lignes sécantes : l'angle), puis l'emplacement du texte.
+2867|Cliquez des cercles ou des arcs.
+2868|Table de perçages
+2869|Caché
+2870|Enregistrer comme modèle…
+2871|Exporter ▸ PDF…
+2872|Exporter ▸ DXF (cette feuille)…
+2873|Vue de mise en plan ▸ Vue du modèle…
+2874|Vue de mise en plan ▸ Vues standard
+2875|Vue de mise en plan ▸ Vue projetée
+2876|Vue de mise en plan ▸ Développé
+2877|Vue de mise en plan ▸ Vue en coupe
+2878|Vue de mise en plan ▸ Vue de détail
+2879|Annotations ▸ Cote
+2880|Annotations ▸ Cotation automatique
+2881|Annotations ▸ Note
+2882|Annotations ▸ Marque de centre
+2883|Annotations ▸ Axe
+2884|Esquisse ▸ Ligne
+2885|Esquisse ▸ Rectangle
+2886|Esquisse ▸ Cercle
+2887|Esquisse ▸ Arc par 3 points
+2888|Mise en plan DXF…
+2889|Vérifier la mise en plan…
+2890|Placez les vues d'une pièce avec
+2891|Projetée
+2892|Détail
+2893|Cotes
+2894|Notes
+2895|Marques de centre
+2896|Axes
+2897|) et exportez un PDF.
+2898|Dimétrique
+2899|(mise à jour de la vue…)
+2900|Rectitude
+2901|Planéité
+2902|Circularité
+2903|Cylindricité
+2904|Forme d'une ligne
+2905|Forme d'une surface
+2906|Perpendicularité
+2907|Inclinaison
+2908|Parallélisme
+2909|Concentricité
+2910|Symétrie
+2911|Battement circulaire
+2912|Battement total
+2913|(aucun perçage vu de face dans la vue)
+2914|(mise à jour…)
+2915|(l'assemblage est introuvable)
+2916|A4 portrait
+2917|A4 paysage
+2918|A3 paysage
+2919|A2 paysage
+2920|A1 paysage
+2921|A0 paysage
+2922|A3 paysage, troisième dièdre
+2923|A4 portrait, troisième dièdre
+2924|Modèle
+2925|Cartouche
+2926|(à remplir à la signature)
+2927|Une cote
+2928|Une annotation
+2929|Une cote a perdu ce qu'elle mesure
+2930|Cotes par vue
+2931|Éléments non cotés
+2932|Aucune révision. Nouvelle révision fige le document actuel comme révision A.
+2933|Rév.
+2934|Description
+2935|Par
+2936|Ouvrir le document tel qu'il était à cette révision (nouvelle copie non enregistrée)
+2937|Nouvelle révision
+2938|Version initiale
+2939|Le document actuel est conservé avec la révision.
