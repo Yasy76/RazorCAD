@@ -4077,3 +4077,70 @@ The previous session is damaged
 Recovered your previous session. Save it to keep it (auto-save starts once it is saved).
 Select a flat face on the model first, then export it as DXF
 Exporting DXF…
+Visibility: click to hide what is ticked (planes, sketches, construction lines, axes, points, surfaces); right-click to choose
+World axes: Y up (Top plane XZ, Front XY, Right YZ) — click to change
+World axes: Y up (Top plane XZ, Front XY, Right YZ). Right-click to change.
+Units: millimetres — click to change
+Close this assembly
+Feature tree
+Property panel
+User manual (F1)
+Claude settings (API key, model)
+Send
+Forward
+Search the manual…
+Open in a window of its own (move it anywhere, onto another monitor too)
+Close the manual (your files stay open)
+Drag to make the manual wider or narrower
+Stop this operation (the feature that takes too long is suppressed)
+Stop
+Sketch tools
+On Edge (projected)
+Coincident (on curve)
+Fixed
+Remove from selection
+Hidden (click the eye, or right-click ▸ Show)
+Front Plane: the XY plane (Y up)
+Top Plane: the XZ plane (Y up)
+Right Plane: the YZ plane (Y up)
+Click the edges to add flanges to (straight edges on the top or bottom face of the sheet)
+Click the edges to add the flange to (straight edges on the top or bottom face of the sheet)
+Select a plane or flat face to sketch the profile on; Base-Flange continues when you exit the sketch.
+Draw the profile for the Base Flange, then exit the sketch: the Base Flange continues with it.
+Draft analysis: green ≥ 1° draft toward the pull direction, red ≥ 1° away from it, yellow needs draft. Click Draft Analysis again to turn it off.
+Horizontal relation added
+Separating the imported bodies…
+Meshing…
+Suppressed features
+Default
+Gap: nominal
+Add global variables in Equations first (e.g.
+), then each configuration can give them other values. Configurations can also suppress features.
+Start with
+: the first part is fixed at the origin; insert more and
+them.
+Assembly Front Plane
+Assembly Top Plane
+Assembly Right Plane
+Body Properties…
+Round bar
+Plain Carbon Steel
+AISI 304 Stainless
+S2205 Duplex Stainless
+AS/NZS 3678 Grade 250 Steel
+AS/NZS 3678 Grade 350 Steel
+Corten-O Weathering Steel
+6061 Aluminum Alloy
+Brass
+Copper
+ABS Plastic
+PLA Plastic
+Top left
+Top centre
+Top right
+Middle left
+Middle centre
+Middle right
+Bottom left
+Bottom centre
+Bottom right

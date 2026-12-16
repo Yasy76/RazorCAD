@@ -653,11 +653,129 @@ const TPL = [
 [
 "Revision ${} recorded.",
 "Révision {1} enregistrée."
-]
+],
+["Rebuild ${} ms · ${} errors", "Reconstruction {1} ms · {2} erreurs"],
+["Rebuild ${} ms · ${} error", "Reconstruction {1} ms · {2} erreur"],
+["Rebuild ${} ms", "Reconstruction {1} ms"],
+["Rebuilding ${}…", "Reconstruction de {1}…"],
+["Building ${}…", "Construction de {1}…"],
+["Meshing body ${} of ${}…", "Maillage du corps {1} sur {2}…"],
+["Reading ${}…", "Lecture de {1}…"],
+["Exporting ${}…", "Export de {1}…"],
+["Exported ${}", "Exporté : {1}"],
+["Opened ${}", "Ouvert : {1}"],
+["Editing ${}", "Édition : {1}"],
+["Grid ${} mm", "Grille {1} mm"],
+["${}: set parameters, then click ✔ (or press Enter).", "{1} : réglez les paramètres, puis cliquez ✔ (ou appuyez sur Entrée)."],
+["${} saved. Choose a feature such as Extrude to use it.", "{1} enregistrée. Choisissez une fonction comme Extrusion pour l'utiliser."],
+["${} selected. Click Sketch to start a sketch on it.", "{t1} sélectionné. Cliquez Esquisse pour y démarrer une esquisse."],
+["${} moved.", "{1} déplacé."],
+["${} floating: it moves within its mates.", "{1} flottant : il se déplace dans ses contraintes."],
+["${} fixed where it is.", "{1} fixé là où il est."],
+["Face area ${} mm² · Ctrl+click a second face for the distance or angle between them", "Aire de la face {1} mm² · Ctrl+clic sur une seconde face pour la distance ou l'angle entre elles"],
+["Context from ${}: ${} items brought up to date.", "Contexte de {1} : {2} éléments mis à jour."],
+["Context from ${}: 1 item brought up to date.", "Contexte de {1} : 1 élément mis à jour."],
+["Context: ${}", "Contexte : {1}"],
+["Configuration: ${}", "Configuration : {t1}"],
+["Body Properties… (Context: ${})", "Propriétés du corps… (Contexte : {1})"],
+["Selected Entities (${})", "Entités sélectionnées ({1})"],
+["Coincident (on curve): ${}", "Coïncident (sur la courbe) : {1}"],
+["Horizontal: ${}", "Horizontale : {1}"],
+["${} segments on ${} edges: ${} bends", "{1} segments sur {2} arêtes : {3} plis"],
+["${} segments on ${} edge: ${} bends", "{1} segments sur {2} arête : {3} plis"],
+["${} members: ${}", "{1} profilés : {2}"],
+["${} member: ${}", "{1} profilé : {2}"],
+["${}. Cylindrical face of ${}", "{1}. Face cylindrique de {2}"],
+["${}. Planar face of ${}", "{1}. Face plane de {2}"],
+["Concentric${}", "Concentrique{1}"],
+["• Coincident ${} · type a size", "• Coïncident {1} · saisissez une taille"],
+["◦ On edge ${} · type a size", "◦ Sur l'arête {1} · saisissez une taille"],
+["◦ On curve ${} · type a size", "◦ Sur la courbe {1} · saisissez une taille"],
+["• Coincident ${}", "• Coïncident {1}"],
+["◦ On edge ${}", "◦ Sur l'arête {1}"],
+["◦ On curve ${}", "◦ Sur la courbe {1}"],
+["${} · type a size", "{1} · saisissez une taille"],
+["Area ${} mm²", "Aire {1} mm²"],
+["Profile ${}", "Profil {1}"],
+[", mean ${}", ", moyenne {1}"],
+["Worst case: ${} to ${}", "Pire cas : {1} à {2}"],
+["Statistical (RSS): ${} to ${}", "Statistique (RSS) : {1} à {2}"],
+["${} interferences (shown in red on the model):", "{1} interférences (en rouge sur le modèle) :"],
+["1 interference (shown in red on the model):", "1 interférence (en rouge sur le modèle) :"],
+["${}: not saved yet", "{t1} : pas encore enregistré"],
+["Under defined: ${} degrees of freedom Hidden (click the eye, or right-click ▸ Show)", "Sous-défini : {1} degrés de liberté Masqué (cliquez l'œil, ou clic droit ▸ Afficher)"],
+["Under defined: 1 degree of freedom Hidden (click the eye, or right-click ▸ Show)", "Sous-défini : 1 degré de liberté Masqué (cliquez l'œil, ou clic droit ▸ Afficher)"],
+["Under defined: ${} degrees of freedom", "Sous-défini : {1} degrés de liberté"],
+["Under defined: 1 degree of freedom", "Sous-défini : 1 degré de liberté"],
+["${} (sheet metal, ${} mm, ${} bends) Material: ${} (part material) Double-click to rename, right-click for Body Properties", "{1} (tôlerie, {2} mm, {3} plis) Matériau : {t4} (matériau de la pièce) Double-clic pour renommer, clic droit pour les propriétés du corps"],
+["${} (sheet metal, ${} mm, 1 bend) Material: ${} (part material) Double-click to rename, right-click for Body Properties", "{1} (tôlerie, {2} mm, 1 pli) Matériau : {t3} (matériau de la pièce) Double-clic pour renommer, clic droit pour les propriétés du corps"],
+["${} Material: ${} (part material) Double-click to rename, right-click for Body Properties", "{1} Matériau : {t2} (matériau de la pièce) Double-clic pour renommer, clic droit pour les propriétés du corps"]
 ];
 for (const [en, fr] of TPL) {
   const rx = new RegExp('^' + en.split('${}').map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('([\\s\\S]*?)') + '$');
   RULES.push([rx, (m) => fr.replace(/\{([pt]?)(\d+)\}/g, (_, k, n) => (k === 'p' ? (Number(m[n]) >= 2 ? 's' : '') : k === 't' ? t(m[n]) : m[n]))]);
+}
+// Relevé à l'usage (outil de traduction, inactif par défaut) : i18nLog(true) l'active (mémorisé), i18nMiss() télécharge la
+// liste des textes affichés en anglais (nombre, conteneur, texte), i18nMissClear() la vide, i18nLog(false) le désactive.
+const LOG_KEY = 'rzc_i18n_log', MISS_KEY = 'rzc_i18n_miss';
+let logOn = false, missObs = null, missBuf = null, missTimer = 0, frSet = null, frDict = null;
+try { logOn = localStorage.getItem(LOG_KEY) === '1'; } catch { /* storage unavailable */ }
+const EN_W = /\b(the|an?|to|of|is|are|and|or|for|with|click|select|there|not|first|then|in|on|it|this|that|from|by|be|you|use|add|no|has|have|was|will|can|all|each|one|two|your)\b/gi;
+const FR_W = /\b(le|la|les|des|du|une?|et|ou|pour|dans|sur|avec|aucun|aucune|cliquez|sélectionnez|est|sont|pas|ce|cette|ces|vers|par)\b|[éèêàùçôî]/gi;
+function missCheck(s, el, attr) {
+  if (!s || lang === 'en' || !dict) return;
+  const core = s.trim();
+  if (core.length < 3 || !/[A-Za-z]{3}/.test(core) || t(core) !== core) return;
+  if (frDict !== dict) { frDict = dict; frSet = new Set(Object.values(dict)); }
+  if (frSet.has(core)) return;
+  if (lang === 'fr') for (const [re] of RULES) if (re.test(core)) return;
+  const en = (core.match(EN_W) || []).length, fr = (core.match(FR_W) || []).length;
+  if (fr > en || el.closest?.('textarea, code, [contenteditable]')) return;
+  const where = (el.closest?.('[id]')?.id || el.tagName) + (attr ? '@' + attr : '');
+  if (!missBuf) { try { missBuf = JSON.parse(localStorage.getItem(MISS_KEY) || '{}'); } catch { missBuf = {}; } }
+  const k = core.slice(0, 500);
+  if (!missBuf[k]) { if (Object.keys(missBuf).length >= 6000) return; missBuf[k] = [0, where]; }
+  missBuf[k][0]++;
+  clearTimeout(missTimer);
+  missTimer = setTimeout(() => { try { localStorage.setItem(MISS_KEY, JSON.stringify(missBuf)); } catch { /* full */ } }, 1500);
+}
+function missScan(n) {
+  if (n.nodeType === 3) { if (n.parentElement) missCheck(n.textContent, n.parentElement); }
+  else if (n.nodeType === 1) {
+    for (const a of ['title', 'placeholder']) missCheck(n.getAttribute(a), n, a);
+    n.childNodes.forEach(missScan);
+  }
+}
+function missStart() {
+  if (missObs || typeof document === 'undefined' || !document.body) return;
+  missObs = new MutationObserver((list) => {
+    for (const m of list) {
+      if (m.type === 'attributes') missCheck(m.target.getAttribute(m.attributeName), m.target, m.attributeName);
+      else if (m.type === 'characterData') { if (m.target.parentElement) missCheck(m.target.textContent, m.target.parentElement); }
+      else m.addedNodes.forEach(missScan);
+    }
+  });
+  missObs.observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['title', 'placeholder'] });
+  missScan(document.body);
+}
+if (typeof window !== 'undefined') {
+  window.i18nLog = (on = true) => {
+    logOn = !!on;
+    try { localStorage.setItem(LOG_KEY, logOn ? '1' : '0'); } catch { /* ignore */ }
+    if (logOn) missStart(); else if (missObs) { missObs.disconnect(); missObs = null; }
+    return logOn ? 'Relevé activé : utilisez RazorCAD normalement, puis i18nMiss()' : 'Relevé désactivé';
+  };
+  window.i18nMiss = () => {
+    try { if (missBuf) localStorage.setItem(MISS_KEY, JSON.stringify(missBuf)); else missBuf = JSON.parse(localStorage.getItem(MISS_KEY) || '{}'); } catch { /* ignore */ }
+    const rows = Object.entries(missBuf || {}).sort((a, b) => b[1][0] - a[1][0]);
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([rows.map(([k, [n, w]]) => n + '\t' + w + '\t' + k.replace(/\s+/g, ' ')).join('\r\n')], { type: 'text/plain;charset=utf-8' }));
+    a.download = 'releve_i18n.txt'; document.body.appendChild(a); a.click(); a.remove();
+    return rows.length + ' textes';
+  };
+  window.i18nMissClear = () => { missBuf = {}; try { localStorage.removeItem(MISS_KEY); } catch { /* ignore */ } return 'Relevé vidé'; };
+  window.addEventListener('razorcad-lang', () => { if (logOn) { missStart(); setTimeout(() => missScan(document.body), 800); } });
+  if (logOn) setTimeout(missStart, 0);
 }
 function trDom(s) {
   if (!s) return s;
@@ -682,9 +800,25 @@ function trNode(n) {
     n.childNodes.forEach(trNode);
   }
 }
+const OBS_SEL = '#pm, #toast, #status-msg, #vp-banner, #modal-root, #ctxmenu, #confirm-corner, #progress, #labels, #hud, #tree, #status-grid, #status-mode, #status-rebuild, #status-up, #status-units, #lp-tabs, #helppanel, #claude-panel, #cm-tabs, #cm-buttons, #dropdown';
+const inScope = (n) => { const e = n.nodeType === 1 ? n : n.parentElement; return !!e && (!!e.closest(OBS_SEL) || !e.closest('[id]')); };
+function trAttrs(e) {
+  for (const a of ['title', 'placeholder']) {
+    const old = e.getAttribute(a), v = trDom(old);
+    if (old && v !== old) e.setAttribute(a, v);
+  }
+}
 if (typeof document !== 'undefined') {
   new MutationObserver((list) => {
     if (!dict) return;
-    for (const m of list) if (m.target.closest?.('#pm, #toast, #status-msg, #vp-banner, #modal-root, #ctxmenu, #confirm-corner, #progress')) m.addedNodes.forEach(trNode);
-  }).observe(document.documentElement, { childList: true, subtree: true });
+    for (const m of list) {
+      if (m.type === 'attributes') trAttrs(m.target);
+      else if (inScope(m.target)) m.addedNodes.forEach(trNode);
+    }
+  }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['title', 'placeholder'] });
+  window.addEventListener('razorcad-lang', () => {
+    if (!dict) return;
+    document.querySelectorAll(OBS_SEL).forEach(trNode);
+    document.querySelectorAll('[title], [placeholder]').forEach(trAttrs);
+  });
 }

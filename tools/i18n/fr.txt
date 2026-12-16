@@ -4077,3 +4077,70 @@
 4077|Session précédente récupérée. Enregistrez-la pour la conserver (l'enregistrement automatique démarre dès qu'elle est enregistrée).
 4078|Sélectionnez d'abord une face plane du modèle, puis exportez-la en DXF
 4079|Export DXF…
+4080|Visibilité : cliquez pour masquer ce qui est coché (plans, esquisses, lignes de construction, axes, points, surfaces) ; clic droit pour choisir
+4081|Axes du monde : Y vers le haut (plan de dessus XZ, face XY, droite YZ) — cliquez pour changer
+4082|Axes du monde : Y vers le haut (plan de dessus XZ, face XY, droite YZ). Clic droit pour changer.
+4083|Unités : millimètres — cliquez pour changer
+4084|Fermer cet assemblage
+4085|Arbre des fonctions
+4086|Panneau des propriétés
+4087|Manuel d'utilisation (F1)
+4088|Réglages de Claude (clé API, modèle)
+4089|Envoyer
+4090|Avancer
+4091|Rechercher dans le manuel…
+4092|Ouvrir dans sa propre fenêtre (déplaçable partout, même sur un autre écran)
+4093|Fermer le manuel (vos fichiers restent ouverts)
+4094|Faites glisser pour élargir ou rétrécir le manuel
+4095|Arrêter cette opération (la fonction trop longue est désactivée)
+4096|Arrêter
+4097|Outils d'esquisse
+4098|Sur l'arête (projeté)
+4099|Coïncident (sur la courbe)
+4100|Fixe
+4101|Retirer de la sélection
+4102|Masqué (cliquez l'œil, ou clic droit ▸ Afficher)
+4103|Plan de face : le plan XY (Y vers le haut)
+4104|Plan de dessus : le plan XZ (Y vers le haut)
+4105|Plan de droite : le plan YZ (Y vers le haut)
+4106|Cliquez les arêtes où ajouter des bords (arêtes droites sur la face du dessus ou du dessous de la tôle)
+4107|Cliquez les arêtes où ajouter le bord (arêtes droites sur la face du dessus ou du dessous de la tôle)
+4108|Sélectionnez un plan ou une face plane pour y esquisser le profil ; la tôle de base continue quand vous quittez l'esquisse.
+4109|Dessinez le profil de la tôle de base, puis quittez l'esquisse : la tôle de base continue avec lui.
+4110|Analyse de dépouille : vert ≥ 1° de dépouille vers la direction de démoulage, rouge ≥ 1° dans l'autre sens, jaune : dépouille nécessaire. Cliquez de nouveau sur Analyse de dépouille pour la désactiver.
+4111|Relation horizontale ajoutée
+4112|Séparation des corps importés…
+4113|Maillage…
+4114|Fonctions désactivées
+4115|Par défaut
+4116|Jeu : nominal
+4117|Ajoutez d'abord des variables globales dans Équations (par ex.
+4118|), puis chaque configuration peut leur donner d'autres valeurs. Les configurations peuvent aussi désactiver des fonctions.
+4119|Commencez par
+4120| : la première pièce est fixée à l'origine ; insérez-en d'autres et utilisez
+4121|pour les positionner.
+4122|Plan de face de l'assemblage
+4123|Plan de dessus de l'assemblage
+4124|Plan de droite de l'assemblage
+4125|Propriétés du corps…
+4126|Barre ronde
+4127|Acier au carbone ordinaire
+4128|Inox AISI 304
+4129|Inox duplex S2205
+4130|Acier AS/NZS 3678 nuance 250
+4131|Acier AS/NZS 3678 nuance 350
+4132|Acier patinable Corten-O
+4133|Alliage d'aluminium 6061
+4134|Laiton
+4135|Cuivre
+4136|Plastique ABS
+4137|Plastique PLA
+4138|En haut à gauche
+4139|En haut au centre
+4140|En haut à droite
+4141|Au milieu à gauche
+4142|Au centre
+4143|Au milieu à droite
+4144|En bas à gauche
+4145|En bas au centre
+4146|En bas à droite
