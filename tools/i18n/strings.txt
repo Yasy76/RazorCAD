@@ -4144,3 +4144,232 @@ Middle right
 Bottom left
 Bottom centre
 Bottom right
+There is no body to intersect
+There is no body to cut
+Choose different entities for the sweep profile and path
+Choose different sources or entities for the sweep profile, path and guide
+Select a surface body, model face, plane or sketch as the splitting tool
+Select a splitting tool: a sketch, plane, model face or surface body
+Select at least one model edge for this profile
+Select one or more surface contours, or model edges
+Choose one path: a sketch or curve, or model edges
+Select Perpendicular, Parallel or Square to faces as the sweep orientation
+Select the faces the profile follows
+Select a vertex or reference point
+Select a surface (plane or flat model face)
+Pick a flat or cylindrical face
+Select a straight or circular edge
+Pick a line, circle or arc of the 3D sketch (or one of its points)
+Pick a line, circle or arc of the sketch (or one of its points)
+Select one connected path; this feature contains multiple paths
+Select a supported loft endpoint condition
+Click a straight edge on the model for the axis
+Select a straight or circular edge for the axis
+Click a cylindrical face on the model for the axis
+Select a supported bend calculation
+Pick corners on one sheet metal body at a time
+There is no sheet metal body — start with a Base Flange or Convert to Sheet Metal
+Select the sheet metal body
+Pick both entities of every mate
+Select the feature to pattern
+Select the features, faces or bodies to pattern
+Select a supported extrusion start
+Select a supported end for the second side
+Select a supported extrusion end
+Click the faces to blend: two (or more) faces that meet at edges
+Click the corners (vertices) to chamfer
+Select closed sketch profiles or a coplanar loop of model edges
+Select a surface sweep profile
+Click the edges round the hole to fill
+Select a supported patch continuity (G0, G1 or G2)
+Select a supported patch edge continuity (G0, G1 or G2)
+Choose the trim tool: a plane, a surface body or a sketch
+Click the pieces to keep (or to remove)
+Click on the surface bodies to trim
+Click the edges of a surface to extend
+There is no surface body to extend
+Click the faces to delete
+Click the face to reshape
+Click the fillet or chamfer faces
+Click the flat faces to replace
+Choose the replacement surface body
+Click the edges to rule from
+Choose the surface body to untrim (or click its faces)
+Select the faces to split
+Select Projection or Intersection as the split type
+Select the sketch to project
+Click the edges to join, end to end
+Select at least two curves in direction 1
+Select at least two curves in direction 2 (with curves in one direction only, use Lofted Surface)
+Click the faces the surface is to meet tangent (or with matching curvature)
+Click the faces to flatten
+Select two or more bodies that touch (none: every weldment member)
+Select the members to trim / extend
+Choose the boundary: a plane, a flat face (click it) or a body
+Click the end faces of hollow members
+Click two flat faces that meet at a corner (one on each member)
+Select a sketch or 3D sketch with the lines (and arcs) for the members
+Select the sketch or 3D sketch of the route (straight lines)
+Draw the route with straight lines: its corners get the elbows or bends
+Choose the point cloud to fit to
+Select the sketch or 3D sketch of the cable’s route
+Select faces on the model to offset
+Select faces on the model to copy
+Select the surface bodies to knit
+Select the surface bodies that enclose the volume
+Select the surface body (mesh) to repair
+Click the surface body to thicken
+Select a sketch with a circle (it sets the helix axis and diameter)
+Select a cylindrical face (a bore or a shaft)
+Choose a thread size
+Click the face to emboss or deboss onto
+Click the main body on the model (or choose it in the list)
+Select the bodies to combine with the main body
+Select the solid or surface bodies to split
+Select the bodies to move
+Select the two open profile sketches
+Select two different sketches
+There is no body to scale
+Click the flat faces to move
+Click the edge to turn the face about (an edge of the face)
+Click points on a flat face for them, or select a sketch with points on the face
+There is no body to put them on
+Choose the parting surface (a surface body reaching past the block all round)
+Click the faces of the undercut on the part
+Select the sketch of the runners (lines on the parting plane, or a 3D sketch)
+Click the flat rim face for the lip or groove
+Click the faces that fit against another part
+Click the straight edge the hinge turns about
+Choose the plane (or click a flat face) to split at
+There is no solid to change
+Click the flat face round the hole (the counterbore’s floor, printed facing down)
+No face lies on the bed in this build orientation (Place on Bed first)
+There is no body to put them in
+Choose a nut size
+Choose an insert size, or give its hole diameter and length
+Select a supported hole end
+Click the outside corner edges to rip (straight edges where two flat walls meet)
+Pick reliefs of one sheet metal body at a time
+Click a bend (its round face) where each gusset goes
+Click on a bend (its round face) of a sheet metal body
+Click the edge of the part that gets the tabs (where it meets the other part)
+Click a face on one side of the sheet (its top or bottom)
+Pick faces of one sheet metal body at a time
+There is no sheet metal body
+Click the flat faces of the sheet to cross break
+Select the sketch with the etch lines or text, drawn on a flat face of the sheet
+Select the sketch: an open chain of lines / arcs, or a circle
+Select the sketch with the axis line (or sketch one: bottom centre to top centre)
+Click the flat end face of the part (the end of its wall), and each piece of it for a part made in parts
+Click the edges to hem (straight edges on the top or bottom face of the sheet)
+No sheet metal body is unbent (use Unbend first)
+Click the face of the body that stays fixed (it becomes the flat reference)
+Pick a flat face of the sheet (not one of its edge faces)
+Select a straight or circular edge on the model
+Click a cylindrical or conical face on the model
+Select a sketch line
+Choose how to define the axis
+Select an edge on the model
+Select a circular edge (arc or circle)
+Choose how to define the point
+There is no body to export
+Select Orientation or Section size for the sweep guide
+Select C0, G1 or G2 guide continuity
+Select a flat face to export as DXF
+There is no body or surface for the sketch plane to cut
+There is no solid to export
+There is no solid to check
+Each flange is a flat ring of its own (a body: cut it from plate), its outer face at the end of the axis line. Slipped over the end, its opening is the outside of the part there and the clearance (half each side); the part goes through it to the offset from its face. A round flange has its holes evenly on the bolt circle, straddling X; a flat-sided one has them round its sides, at the corners and evenly between, at most the pitch apart.
+Each flange is a flat ring of its own (a body: cut it from plate), its outer face at the end of the axis line. On the end, its opening is the inside of the part there. A round flange has its holes evenly on the bolt circle, straddling X; a flat-sided one has them round its sides, at the corners and evenly between, at most the pitch apart.
+Select the sweep path
+— click a surface on the model —
+— click a sheet metal body on the model —
+— click a body on the model —
+No surface bodies before this feature
+No solid bodies before this feature
+There is no solid to defeature
+There is no body to split
+Draw the route first: a sketch or 3D sketch of straight lines
+Draw the route first: a sketch or 3D sketch
+<not specified>
+Tool:
+The 3D sketch tools are on the <b>Sketch</b> tab (Line, Centerline, Circle, arcs, Polygon, Point, Sketch Fillet, Dimension); the greyed ones are 2D only.
+Points snap to other points, to the <b>midpoints</b> of lines and arcs and <b>onto lines</b>. Lines snap along <b>X, Y or Z</b> from the last point in any view (Ctrl or Shift: free). Elsewhere they follow the drawing plane through the last point: <b>Tab</b> switches XY → YZ → ZX. Circles, arcs and polygons lie on the drawing plane. <b>Ctrl+click</b> a plane or flat face (or click a plane in the tree) to draw on it. Rotate the view with the middle mouse button.
+Yellow
+White / black
+Dark grey
+Light grey
+Light orange
+Light blue
+Pink
+Dashed
+Dash dot
+Dotted
+Outline (cut)
+Holes and cut-outs
+Bend lines — up
+Bend lines — down
+Bend region (hidden) lines
+Forming marks (cross breaks, forms)
+Bend notes and part info
+Bend lines (centre of each bend)
+Bend region lines (where each bend starts and ends, hidden line type)
+Part information (name, material, thickness, quantity, size)
+Flat pattern
+From the material
+Polished metal
+Brushed metal
+Cast / machined metal
+Gloss paint
+Powder coat (satin)
+Glossy plastic
+Matte plastic
+Rubber
+Glass
+Studio on white
+Soft gradient (infinity cove)
+Dark studio
+Showroom
+Night (blue)
+Outdoors: field, clear sky
+Outdoors: garden
+Forest (misty)
+Overcast (hillside)
+Sunset (waterfront)
+Workshop (machine shop)
+Warehouse
+Office
+Store (home décor)
+PLA, 0.4 mm nozzle
+PETG, 0.4 mm nozzle
+ABS, 0.4 mm nozzle
+Resin
+Printable as it stands: nothing over the profile’s limits
+AP242 (newest: model-based 3D engineering, with PMI)
+AP214 (automotive design: colours and layers)
+AP203 (configuration controlled design: geometry only)
+Nozzle diameter
+Nozzle diameter (mm)
+Extrusion width
+Extrusion width (mm)
+Layer height
+Layer height (mm)
+Overhang limit (from vertical)
+Overhang limit (from vertical) (°)
+Longest bridge
+Longest bridge (mm)
+Hole clearance (each side)
+Hole clearance (each side) (mm)
+Material density
+Material density (g/cm³)
+Filament diameter
+Filament diameter (mm)
+Smallest pin
+Smallest pin (mm)
+Smallest gap
+Smallest gap (mm)
+Click an edge on the model
+Click a vertex on the model
+Click a face (flat or curved) on the model
+UP 90° R2 (built in)
+Print it, then try each peg (left to right: press, snug, sliding, loose) in the holes. Set each fit to the gap of the peg that fitted that way (a peg's gap is (6 − its diameter) / 2): the profile's fits change, and Fit Clearance uses them.

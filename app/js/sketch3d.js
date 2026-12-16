@@ -35,6 +35,7 @@ import { splineGeom, splineBeziers, bezierCurvature, segEnds as segEndIds } from
 import { sketchDefined, sketchUnder } from './theme.js';
 import * as W from './wcs.js';
 import * as DIM from './dimids.js';
+import { t as trI18n } from './i18n.js';
 export { REL3D, normalize3d, solve3d, freedom3d, applicableRelations, getPt, getSeg, arcGeom, circleGeom } from './sketch3dmodel.js';
 
 // the Sketch tab's tools a 3D sketch has (the rest are 2D only), and their keys
@@ -1655,7 +1656,7 @@ export class Sketcher3D {
     root.appendChild(act);
     const st = !this.solveOk ? ['err', 'The relations and dimensions conflict: delete one of them.'] : this.dof === 0 ? ['ok', 'Fully defined'] : this.dof ? ['', `Under defined — ${this.dof} degree${this.dof === 1 ? '' : 's'} of freedom`] : ['', ''];
     if (f.pts.length) root.appendChild(el('div', { class: 'pm-msg ' + st[0] }, st[1]));
-    root.appendChild(el('div', { class: 'pm-hint s3-toolnote' }, `Tool: <b>${TOOL_NAMES[this.tool]}</b>. The 3D sketch tools are on the <b>Sketch</b> tab (Line, Centerline, Circle, arcs, Polygon, Point, Sketch Fillet, Dimension); the greyed ones are 2D only.`));
+    root.appendChild(el('div', { class: 'pm-hint s3-toolnote' }, `${trI18n('Tool:')} <b>${TOOL_NAMES[this.tool]}</b>. ${trI18n('The 3D sketch tools are on the <b>Sketch</b> tab (Line, Centerline, Circle, arcs, Polygon, Point, Sketch Fillet, Dimension); the greyed ones are 2D only.')}`));
 
     // the active tool's settings
     if (this.tool === 'sfillet' || this.tool === 'schamfer' || this.tool === 'polygon') {
@@ -1830,7 +1831,7 @@ export class Sketcher3D {
     }
     gp.appendChild(pr);
     if (this.custom) gp.appendChild(el('div', { class: 'pm-msg' }, `Drawing on <b>${esc(this.custom.name)}</b> (points get On Plane). Tab or Esc: back to XY / YZ / ZX.`));
-    gp.appendChild(el('div', { class: 'pm-hint' }, 'Points snap to other points, to the <b>midpoints</b> of lines and arcs and <b>onto lines</b>. Lines snap along <b>X, Y or Z</b> from the last point in any view (Ctrl or Shift: free). Elsewhere they follow the drawing plane through the last point: <b>Tab</b> switches XY → YZ → ZX. Circles, arcs and polygons lie on the drawing plane. <b>Ctrl+click</b> a plane or flat face (or click a plane in the tree) to draw on it. Rotate the view with the middle mouse button.'));
+    gp.appendChild(el('div', { class: 'pm-hint' }, trI18n('Points snap to other points, to the <b>midpoints</b> of lines and arcs and <b>onto lines</b>. Lines snap along <b>X, Y or Z</b> from the last point in any view (Ctrl or Shift: free). Elsewhere they follow the drawing plane through the last point: <b>Tab</b> switches XY → YZ → ZX. Circles, arcs and polygons lie on the drawing plane. <b>Ctrl+click</b> a plane or flat face (or click a plane in the tree) to draw on it. Rotate the view with the middle mouse button.')));
 
     const ge = ui.pmGroup(root, this.chain ? 'Next Point (from the last point)' : 'Point at', 's3:exact');
     const row = el('div', { class: 's3-xyz' });

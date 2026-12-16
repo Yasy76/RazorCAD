@@ -4144,3 +4144,232 @@
 4144|En bas à gauche
 4145|En bas au centre
 4146|En bas à droite
+4147|Il n'y a aucun corps à intersecter
+4148|Il n'y a aucun corps à couper
+4149|Choisissez des entités différentes pour le profil et la trajectoire du balayage
+4150|Choisissez des sources ou entités différentes pour le profil, la trajectoire et le guide du balayage
+4151|Sélectionnez un corps surfacique, une face du modèle, un plan ou une esquisse comme outil de division
+4152|Sélectionnez un outil de division : une esquisse, un plan, une face du modèle ou un corps surfacique
+4153|Sélectionnez au moins une arête du modèle pour ce profil
+4154|Sélectionnez un ou plusieurs contours de surface, ou des arêtes du modèle
+4155|Choisissez une seule trajectoire : une esquisse ou une courbe, ou des arêtes du modèle
+4156|Sélectionnez Perpendiculaire, Parallèle ou Carré aux faces comme orientation du balayage
+4157|Sélectionnez les faces suivies par le profil
+4158|Sélectionnez un sommet ou un point de référence
+4159|Sélectionnez une surface (plan ou face plane du modèle)
+4160|Choisissez une face plane ou cylindrique
+4161|Sélectionnez une arête droite ou circulaire
+4162|Choisissez une ligne, un cercle ou un arc de l'esquisse 3D (ou l'un de ses points)
+4163|Choisissez une ligne, un cercle ou un arc de l'esquisse (ou l'un de ses points)
+4164|Sélectionnez une seule trajectoire connexe ; cette fonction en contient plusieurs
+4165|Sélectionnez une condition d'extrémité de lissage prise en charge
+4166|Cliquez sur une arête droite du modèle pour l'axe
+4167|Sélectionnez une arête droite ou circulaire pour l'axe
+4168|Cliquez sur une face cylindrique du modèle pour l'axe
+4169|Sélectionnez un calcul de pliage pris en charge
+4170|Choisissez les coins d'un seul corps en tôlerie à la fois
+4171|Il n'y a aucun corps en tôlerie : commencez par une Tôle de base ou Convertir en tôlerie
+4172|Sélectionnez le corps en tôlerie
+4173|Choisissez les deux entités de chaque contrainte
+4174|Sélectionnez la fonction à répéter
+4175|Sélectionnez les fonctions, faces ou corps à répéter
+4176|Sélectionnez un début d'extrusion pris en charge
+4177|Sélectionnez une fin prise en charge pour le second côté
+4178|Sélectionnez une fin d'extrusion prise en charge
+4179|Cliquez sur les faces à raccorder : deux faces (ou plus) qui se rejoignent par des arêtes
+4180|Cliquez sur les coins (sommets) à chanfreiner
+4181|Sélectionnez des profils d'esquisse fermés ou une boucle coplanaire d'arêtes du modèle
+4182|Sélectionnez un profil de balayage surfacique
+4183|Cliquez sur les arêtes autour du trou à remplir
+4184|Sélectionnez une continuité de remplissage prise en charge (G0, G1 ou G2)
+4185|Sélectionnez une continuité d'arête de remplissage prise en charge (G0, G1 ou G2)
+4186|Choisissez l'outil d'ajustement : un plan, un corps surfacique ou une esquisse
+4187|Cliquez sur les morceaux à conserver (ou à supprimer)
+4188|Cliquez sur les corps surfaciques à ajuster
+4189|Cliquez sur les arêtes d'une surface à prolonger
+4190|Il n'y a aucun corps surfacique à prolonger
+4191|Cliquez sur les faces à supprimer
+4192|Cliquez sur la face à remodeler
+4193|Cliquez sur les faces de congé ou de chanfrein
+4194|Cliquez sur les faces planes à remplacer
+4195|Choisissez le corps surfacique de remplacement
+4196|Cliquez sur les arêtes de départ de la surface réglée
+4197|Choisissez le corps surfacique dont annuler l'ajustement (ou cliquez sur ses faces)
+4198|Sélectionnez les faces à diviser
+4199|Sélectionnez Projection ou Intersection comme type de division
+4200|Sélectionnez l'esquisse à projeter
+4201|Cliquez sur les arêtes à joindre, bout à bout
+4202|Sélectionnez au moins deux courbes dans la direction 1
+4203|Sélectionnez au moins deux courbes dans la direction 2 (avec des courbes dans une seule direction, utilisez Surface lissée)
+4204|Cliquez sur les faces auxquelles la surface doit être tangente (ou à courbure identique)
+4205|Cliquez sur les faces à mettre à plat
+4206|Sélectionnez deux corps ou plus qui se touchent (aucun : tous les éléments de la mécano-soudure)
+4207|Sélectionnez les éléments à ajuster / prolonger
+4208|Choisissez la limite : un plan, une face plane (cliquez dessus) ou un corps
+4209|Cliquez sur les faces d'extrémité des éléments creux
+4210|Cliquez sur deux faces planes qui se rejoignent en un coin (une sur chaque élément)
+4211|Sélectionnez une esquisse ou une esquisse 3D avec les lignes (et arcs) des éléments
+4212|Sélectionnez l'esquisse ou l'esquisse 3D du tracé (lignes droites)
+4213|Tracez le parcours en lignes droites : ses coins reçoivent les coudes ou les cintrages
+4214|Choisissez le nuage de points à ajuster
+4215|Sélectionnez l'esquisse ou l'esquisse 3D du tracé du câble
+4216|Sélectionnez les faces du modèle à décaler
+4217|Sélectionnez les faces du modèle à copier
+4218|Sélectionnez les corps surfaciques à coudre
+4219|Sélectionnez les corps surfaciques qui entourent le volume
+4220|Sélectionnez le corps surfacique (maillage) à réparer
+4221|Cliquez sur le corps surfacique à épaissir
+4222|Sélectionnez une esquisse avec un cercle (il définit l'axe et le diamètre de l'hélice)
+4223|Sélectionnez une face cylindrique (un alésage ou un arbre)
+4224|Choisissez une taille de filetage
+4225|Cliquez sur la face à graver en relief ou en creux
+4226|Cliquez sur le corps principal du modèle (ou choisissez-le dans la liste)
+4227|Sélectionnez les corps à combiner avec le corps principal
+4228|Sélectionnez les corps volumiques ou surfaciques à diviser
+4229|Sélectionnez les corps à déplacer
+4230|Sélectionnez les deux esquisses de profil ouvertes
+4231|Sélectionnez deux esquisses différentes
+4232|Il n'y a aucun corps à mettre à l'échelle
+4233|Cliquez sur les faces planes à déplacer
+4234|Cliquez sur l'arête autour de laquelle tourner la face (une arête de la face)
+4235|Cliquez sur des points d'une face plane, ou sélectionnez une esquisse avec des points sur la face
+4236|Il n'y a aucun corps où les placer
+4237|Choisissez la surface de joint (un corps surfacique dépassant du bloc tout autour)
+4238|Cliquez sur les faces de la contre-dépouille de la pièce
+4239|Sélectionnez l'esquisse des canaux (lignes dans le plan de joint, ou esquisse 3D)
+4240|Cliquez sur la face plane du bord pour la lèvre ou la rainure
+4241|Cliquez sur les faces qui s'ajustent contre une autre pièce
+4242|Cliquez sur l'arête droite autour de laquelle tourne la charnière
+4243|Choisissez le plan (ou cliquez sur une face plane) où diviser
+4244|Il n'y a aucun volume à modifier
+4245|Cliquez sur la face plane autour du trou (le fond du lamage, imprimé face vers le bas)
+4246|Aucune face ne repose sur le plateau dans cette orientation (Placer sur le plateau d'abord)
+4247|Il n'y a aucun corps où les mettre
+4248|Choisissez une taille d'écrou
+4249|Choisissez une taille d'insert, ou donnez le diamètre et la longueur de son trou
+4250|Sélectionnez une fin de trou prise en charge
+4251|Cliquez sur les arêtes de coin extérieures à déchirer (arêtes droites où deux parois planes se rejoignent)
+4252|Choisissez les dégagements d'un seul corps en tôlerie à la fois
+4253|Cliquez sur un pli (sa face ronde) où placer chaque gousset
+4254|Cliquez sur un pli (sa face ronde) d'un corps en tôlerie
+4255|Cliquez sur l'arête de la pièce qui reçoit les languettes (là où elle rencontre l'autre pièce)
+4256|Cliquez sur une face d'un côté de la tôle (dessus ou dessous)
+4257|Choisissez les faces d'un seul corps en tôlerie à la fois
+4258|Il n'y a aucun corps en tôlerie
+4259|Cliquez sur les faces planes de la tôle à marquer d'une croix de rigidité
+4260|Sélectionnez l'esquisse avec les lignes ou le texte de gravure, dessinée sur une face plane de la tôle
+4261|Sélectionnez l'esquisse : une chaîne ouverte de lignes / arcs, ou un cercle
+4262|Sélectionnez l'esquisse avec la ligne d'axe (ou esquissez-en une : du centre bas au centre haut)
+4263|Cliquez sur la face d'extrémité plane de la pièce (le bout de sa paroi), et sur chaque morceau pour une pièce faite de plusieurs parties
+4264|Cliquez sur les arêtes à ourler (arêtes droites sur la face supérieure ou inférieure de la tôle)
+4265|Aucun corps en tôlerie n'est déplié (utilisez d'abord Déplier)
+4266|Cliquez sur la face du corps qui reste fixe (elle devient la référence à plat)
+4267|Choisissez une face plane de la tôle (pas une face de chant)
+4268|Sélectionnez une arête droite ou circulaire du modèle
+4269|Cliquez sur une face cylindrique ou conique du modèle
+4270|Sélectionnez une ligne d'esquisse
+4271|Choisissez comment définir l'axe
+4272|Sélectionnez une arête du modèle
+4273|Sélectionnez une arête circulaire (arc ou cercle)
+4274|Choisissez comment définir le point
+4275|Il n'y a aucun corps à exporter
+4276|Sélectionnez Orientation ou Taille de section pour le guide de balayage
+4277|Sélectionnez la continuité du guide : C0, G1 ou G2
+4278|Sélectionnez une face plane à exporter en DXF
+4279|Il n'y a aucun corps ni surface à couper par le plan d'esquisse
+4280|Il n'y a aucun volume à exporter
+4281|Il n'y a aucun volume à vérifier
+4282|Chaque bride est un anneau plat indépendant (un corps : à découper dans une plaque), sa face extérieure à l'extrémité de la ligne d'axe. Enfilée sur l'extrémité, son ouverture est l'extérieur de la pièce à cet endroit, plus le jeu (moitié de chaque côté) ; la pièce la traverse jusqu'au décalage depuis sa face. Une bride ronde a ses trous répartis régulièrement sur le cercle de perçage, à cheval sur X ; une bride à côtés plats les a autour de ses côtés, aux coins et régulièrement entre eux, au plus un pas d'écart.
+4283|Chaque bride est un anneau plat indépendant (un corps : à découper dans une plaque), sa face extérieure à l'extrémité de la ligne d'axe. Sur l'extrémité, son ouverture est l'intérieur de la pièce à cet endroit. Une bride ronde a ses trous répartis régulièrement sur le cercle de perçage, à cheval sur X ; une bride à côtés plats les a autour de ses côtés, aux coins et régulièrement entre eux, au plus un pas d'écart.
+4284|Sélectionnez la trajectoire du balayage
+4285|— cliquez sur une surface du modèle —
+4286|— cliquez sur un corps en tôlerie du modèle —
+4287|— cliquez sur un corps du modèle —
+4288|Aucun corps surfacique avant cette fonction
+4289|Aucun corps volumique avant cette fonction
+4290|Il n'y a aucun volume à simplifier
+4291|Il n'y a aucun corps à diviser
+4292|Tracez d'abord le parcours : une esquisse ou une esquisse 3D de lignes droites
+4293|Tracez d'abord le parcours : une esquisse ou une esquisse 3D
+4294|<non précisé>
+4295|Outil :
+4296|Les outils d'esquisse 3D se trouvent dans l'onglet <b>Esquisse</b> (Ligne, Ligne d'axe, Cercle, arcs, Polygone, Point, Congé d'esquisse, Cote) ; les outils grisés sont réservés au 2D.
+4297|Les points s'accrochent aux autres points, aux <b>milieux</b> des lignes et des arcs et <b>sur les lignes</b>. Les lignes s'accrochent selon <b>X, Y ou Z</b> depuis le dernier point dans toute vue (Ctrl ou Maj : libre). Sinon, elles suivent le plan de dessin passant par le dernier point : <b>Tab</b> bascule XY → YZ → ZX. Les cercles, arcs et polygones sont dans le plan de dessin. <b>Ctrl+clic</b> sur un plan ou une face plane (ou clic sur un plan dans l'arbre) pour dessiner dessus. Faites pivoter la vue avec le bouton central de la souris.
+4298|Jaune
+4299|Blanc / noir
+4300|Gris foncé
+4301|Gris clair
+4302|Orange clair
+4303|Bleu clair
+4304|Rose
+4305|Tirets
+4306|Trait-point
+4307|Pointillé
+4308|Contour (découpe)
+4309|Trous et découpes
+4310|Lignes de pli — vers le haut
+4311|Lignes de pli — vers le bas
+4312|Lignes de zone de pli (cachées)
+4313|Marques de formage (croix de rigidité, formes)
+4314|Notes de pli et infos pièce
+4315|Lignes de pli (centre de chaque pli)
+4316|Lignes de zone de pli (début et fin de chaque pli, type de ligne cachée)
+4317|Informations pièce (nom, matériau, épaisseur, quantité, taille)
+4318|Développé
+4319|Selon le matériau
+4320|Métal poli
+4321|Métal brossé
+4322|Métal moulé / usiné
+4323|Peinture brillante
+4324|Peinture poudre (satinée)
+4325|Plastique brillant
+4326|Plastique mat
+4327|Caoutchouc
+4328|Verre
+4329|Studio sur fond blanc
+4330|Dégradé doux (cyclorama)
+4331|Studio sombre
+4332|Salle d'exposition
+4333|Nuit (bleu)
+4334|Extérieur : champ, ciel dégagé
+4335|Extérieur : jardin
+4336|Forêt (brumeuse)
+4337|Ciel couvert (colline)
+4338|Coucher de soleil (bord de mer)
+4339|Atelier (atelier d'usinage)
+4340|Entrepôt
+4341|Bureau
+4342|Magasin (décoration)
+4343|PLA, buse de 0.4 mm
+4344|PETG, buse de 0.4 mm
+4345|ABS, buse de 0.4 mm
+4346|Résine
+4347|Imprimable en l’état : rien ne dépasse les limites du profil
+4348|AP242 (le plus récent : ingénierie 3D basée sur le modèle, avec PMI)
+4349|AP214 (conception automobile : couleurs et calques)
+4350|AP203 (conception à configuration contrôlée : géométrie seule)
+4351|Diamètre de buse
+4352|Diamètre de buse (mm)
+4353|Largeur d'extrusion
+4354|Largeur d'extrusion (mm)
+4355|Hauteur de couche
+4356|Hauteur de couche (mm)
+4357|Limite de surplomb (par rapport à la verticale)
+4358|Limite de surplomb (par rapport à la verticale) (°)
+4359|Pont le plus long
+4360|Pont le plus long (mm)
+4361|Jeu des trous (de chaque côté)
+4362|Jeu des trous (de chaque côté) (mm)
+4363|Densité du matériau
+4364|Densité du matériau (g/cm³)
+4365|Diamètre du filament
+4366|Diamètre du filament (mm)
+4367|Plus petit ergot
+4368|Plus petit ergot (mm)
+4369|Plus petit intervalle
+4370|Plus petit intervalle (mm)
+4371|Cliquez sur une arête du modèle
+4372|Cliquez sur un sommet du modèle
+4373|Cliquez sur une face (plane ou courbe) du modèle
+4374|UP 90° R2 (intégré)
+4375|Imprimez-le, puis essayez chaque ergot (de gauche à droite : à force, serré, glissant, libre) dans les trous. Réglez chaque ajustement sur le jeu de l'ergot qui convenait ainsi (le jeu d'un ergot est (6 − son diamètre) / 2) : les ajustements du profil changent, et Jeu d'ajustement les utilise.
