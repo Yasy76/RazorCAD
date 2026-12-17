@@ -4373,3 +4373,18 @@ Click a vertex on the model
 Click a face (flat or curved) on the model
 UP 90° R2 (built in)
 Print it, then try each peg (left to right: press, snug, sliding, loose) in the holes. Set each fit to the gap of the peg that fitted that way (a peg's gap is (6 − its diameter) / 2): the profile's fits change, and Fit Clearance uses them.
+Density
+Center of mass
+Bounding box
+Mesh triangles
+API key
+Bend radius
+Overall size (flat)
+Flat area
+Cut length
+Quantity
+Flat pattern seen from
+Blank diameter
+Draw ratio
+Draws
+Drawn by

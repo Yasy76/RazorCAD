@@ -4373,3 +4373,18 @@
 4373|Cliquez sur une face (plane ou courbe) du modèle
 4374|UP 90° R2 (intégré)
 4375|Imprimez-le, puis essayez chaque ergot (de gauche à droite : à force, serré, glissant, libre) dans les trous. Réglez chaque ajustement sur le jeu de l'ergot qui convenait ainsi (le jeu d'un ergot est (6 − son diamètre) / 2) : les ajustements du profil changent, et Jeu d'ajustement les utilise.
+4376|Densité
+4377|Centre de masse
+4378|Boîte englobante
+4379|Triangles du maillage
+4380|Clé API
+4381|Rayon de pliage
+4382|Dimensions hors tout (à plat)
+4383|Aire à plat
+4384|Longueur de découpe
+4385|Quantité
+4386|Développé vu de
+4387|Diamètre du flan
+4388|Taux d'emboutissage
+4389|Passes d'emboutissage
+4390|Dessiné par
